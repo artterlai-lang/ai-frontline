@@ -25,6 +25,8 @@ for e in eps:
     if e.get("sources"):
         desc_html += "<p>資料來源：</p><ul>" + "".join(
             f'<li><a href="{esc(s["url"])}">{esc(s["title"])}</a></li>' for s in e["sources"]) + "</ul>"
+    if e.get("verification"):
+        desc_html += f"<p>{esc(e['verification'])}</p>"
     desc_html += f"<p>{esc(cfg['disclosure'])}</p>"
     items.append(f"""
     <item>
