@@ -1,0 +1,10 @@
+{
+  "title": "總務碎碎念｜AI 前線",
+  "description": "每天從國外挑一則最值得了解的 AI 訪談、影片或文章，用台灣口語消化成十幾分鐘的中文深度解讀，並附原始出處。由 AI 選題與整理，旁白以主持人的聲音經 AI 合成。",
+  "author": "總務碎碎念",
+  "email": "artterlai@gmail.com",
+  "base_url": "https://artterlai-lang.github.io/ai-frontline",
+  "guid_prefix": "zongwu-ai-frontline",
+  "keep": 60,
+  "disclosure": "本節目由 AI 選題、整理，旁白以主持人聲音經 AI 合成，內容僅供學習參考；重要資訊請以原始出處為準。"
+}
