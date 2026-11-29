@@ -31,5 +31,42 @@
   "file": "20261129.mp3",
   "bytes": 7053522,
   "duration_sec": 882
+ },
+ {
+  "id": "20261130",
+  "number": 2,
+  "title": "EP2｜2026.11.30｜AI 開始替人刷卡了：黑色星期五首度由購物代理人上陣，但真正由 AI 下單的不到百分之一",
+  "pub": "2026-11-30T18:00:00+08:00",
+  "description": "2026 年 11 月 24 日，沃爾瑪宣布開放 Meta 的 AI 代理人 Muse 直接購買黑色星期五優惠，並讓消費者設定消費上限與逐筆核准；亞馬遜則從 9 月起封鎖 Muse。11 月 26 日感恩節到 11 月 27 日黑色星期五，美國從 AI 導流的購物流量大增，但據貝恩估計，真正由 AI 代理人完成的交易只占全球電商交易約 0.4%。\n本集並陳正反看法：支持者認為這是網路購物的下一步；批評者擔心出錯（Visa 測試失敗率約四成）、責任歸屬不清、退款爭議與推薦偏差。\n最後從學校總務的角度談：授權額度、事前核准、留下紀錄，其實就是讓 AI 進入行政工作的三道門禁。",
+  "verification": "查證說明：沃爾瑪開放 Muse 購物（11/24）以沃爾瑪官方新聞稿為一手來源，並經富比士、Digital Trends 報導一致；Muse 於 9 月推出、亞馬遜 9 月封鎖 Muse，經 The Next Web（引述彭博社）、Digital Trends（引述華爾街日報）、富比士多方一致；感恩節線上消費 71 億美元與 AI 導流數據為 Adobe 統計，經雅虎財經與 The Next Web（引述美聯社）一致。單一來源並已在節目中註明出處者：Visa 購物測試失敗率、貝恩 0.4% 估計、AutoZone 取消訂單（皆據 The Next Web 轉述）、黑色星期五 131 億美元（富比士引述 Adobe）、Stripe 數據（Stripe 員工社群貼文，經 The Decoder 報導）、亞馬遜執行長賈西的用戶數（Digital Trends）。Meta 公布的一千萬使用者與 Forter 的「約一半」比例屬業者自有數據，節目已提醒無法獨立驗證。刻意排除：標題誇大的「AI 代理人替購物者花超過一萬美元」說法（原文僅指單筆金額範圍）、將 Forter 數據誤寫成「全部訂單過半」的報導，以及英國衛報與 CNN 原文（本次無法直接讀取，僅保留經其他媒體轉述的內容）。",
+  "sources": [
+   {
+    "title": "Walmart 官方新聞稿：Walmart’s Black Friday Deals Continue. Meta’s Muse Can Now Shop Them, Too.（2026-11-24）",
+    "url": "https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse"
+   },
+   {
+    "title": "The Next Web：Shoppers ask AI for Black Friday deals, but few let the bots pay（2026-11-27）",
+    "url": "https://thenextweb.com/news/ai-shopping-agents-black-friday-retailers-trust"
+   },
+   {
+    "title": "Forbes：Meta Muse’s Black Friday Test Shows AI Agents Need Retailer Approval（2026-11-29）",
+    "url": "https://www.forbes.com/sites/maureenkerr/2026/11/29/meta-muses-black-friday-test-shows-ai-agents-need-retailer-approval/"
+   },
+   {
+    "title": "Yahoo Finance：Black Friday's hottest new shopper? Artificial intelligence.（2026-11-28）",
+    "url": "https://finance.yahoo.com/markets/stocks/article/black-fridays-hottest-new-shopper-artificial-intelligence-153655882.html"
+   },
+   {
+    "title": "Digital Trends：Amazon is saying bye-bye to Muse while Walmart is rolling out the welcome mat（2026-11-01）",
+    "url": "https://www.digitaltrends.com/computing/amazon-is-saying-bye-bye-to-muse-while-walmart-is-rolling-out-the-welcome-mat-for-metas-shopping-agent/"
+   },
+   {
+    "title": "The Paypers：Black Friday 2026: when the shopper is an AI agent（2026-11-18）",
+    "url": "https://thepaypers.com/payments/expert-views/black-friday-2026-when-the-shopper-is-an-ai-agent"
+   }
+  ],
+  "file": "20261130.mp3",
+  "bytes": 6494710,
+  "duration_sec": 812
  }
 ]
