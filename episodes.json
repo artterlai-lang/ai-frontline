@@ -1,1 +1,34 @@
-[]
+[
+ {
+  "id": "20261129",
+  "number": 1,
+  "title": "EP1｜AI 該不該替人類做決定？Anthropic 執行長與業界的「自由意志」論戰",
+  "pub": "2026-11-29T18:00:00+08:00",
+  "description": "這個禮拜，美國 AI 圈吵得最兇的問題是：人類該不該把一部分的決定權交給 AI？\nAxios 報導指出 Anthropic 內部有「未來應把部分決策交給超級智慧」的看法，執行長阿莫迪當天發長文反駁，區分「把治理交給 AI」和「讓 AI 做好特定工作」；微軟 AI 執行長蘇萊曼也加入討論，說「口號不是護欄」。\n本集整理事件經過、各方說法與批評，最後談這個區分對學校現場的意義：讓 AI 幫忙做事，和讓 AI 替我們做決定，是兩回事。",
+  "sources": [
+   {
+    "title": "Yahoo 財經轉載 Axios：Anthropic CEO pushes back on Axios reporting on AI and free will（2026-11-25）",
+    "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-pushes-back-axios-184139218.html"
+   },
+   {
+    "title": "The Next Web：Anthropic’s Amodei hits back at Axios and rival CEOs over AI and free will",
+    "url": "https://thenextweb.com/news/amodei-free-will-ai-axios-vibes-rival-ceos-suleyman"
+   },
+   {
+    "title": "Mediaite：Anthropic CEO Denies Calling For World to ‘Surrender Human Free Will’ to AI",
+    "url": "https://www.mediaite.com/media/tech/anthropic-ceo-denies-calling-for-world-to-surrender-human-free-will-to-ai/"
+   },
+   {
+    "title": "Fortune：Amodei’s 20,000-word essay is a must-read（2026-01-27）",
+    "url": "https://fortune.com/2026/01/27/anthropic-ceo-dario-amodei-essay-warning-ai-adolescence-test-humanity-risks-remedies/"
+   },
+   {
+    "title": "Semafor：AI researchers say industry is ‘gambling with our lives’（2026-09-09）",
+    "url": "https://www.semafor.com/article/09/09/2026/ai-researchers-say-industry-is-gambling-with-our-lives"
+   }
+  ],
+  "file": "20261129.mp3",
+  "bytes": 7025727,
+  "duration_sec": 878
+ }
+]
