@@ -17,6 +17,51 @@
     <itunes:type>episodic</itunes:type>
     <copyright>總務碎碎念</copyright>
     <item>
+      <title>EP5｜2026.11.30｜Lauren Tan 特別企劃（三）：跟一群有名字的 AI 同事上班，她怎麼決定什麼可以放手？</title>
+      <description><![CDATA[<p>根據 2026 年 9 月 27 日 Behind the Craft 與 11 月 14 日 Lightcone 兩個節目的訪談：Lauren Tan 怎麼和幕僚長、私人助理、工程師等多個 AI 同事一起工作；訂機票這種大額支出，她仍要求 AI 先問她；信任要從觀察開始，一步步放手。</p><p>也並陳她自己的提醒：排程成本、AI 審查 AI 可能失準、還非常早期，以及節目中對「睡一覺就有完美成果」的懷疑。</p><p>最後整理給學校行政的三個建議。</p><p>資料來源：</p><ul><li><a href="https://realalpha.app/v/y1-9yeYLJUo/">Real Alpha：Lightcone — The Rise Of AI Coworkers（2026-11-14）</a></li><li><a href="https://realalpha.app/v/xZ5TEaleUdg/">Real Alpha：Behind the Craft — We Built Grok Bot. Here Are Our 14 Best Bots（2026-09-27）</a></li><li><a href="https://www.youtube.com/watch?v=y1-9yeYLJUo">YouTube：Lightcone — The Rise Of AI Coworkers</a></li><li><a href="https://www.youtube.com/watch?v=xZ5TEaleUdg">YouTube：Behind the Craft — Peng Zheng &amp; Lauren Tan</a></li></ul><p>查證說明：內容取自 Behind the Craft（2026-09-27，主持人 Peter Yang）與 Lightcone（2026-11-14，主持人 Garry Tan）兩集訪談的機器逐字稿（Real Alpha 網站整理），只採用逐字稿中可讀到的段落；逐字稿缺漏處（如「工程主管 AI」細節）與僅見於網站摘要的說法未採用。節目中一段對 AI 成果的懷疑，因逐字稿未標示說話者，未指名是誰所說。訪談內容屬當事人自述，無法獨立驗證。</p><p>本節目由 AI 選題、整理，旁白以主持人聲音經 AI 合成，內容僅供學習參考；重要資訊請以原始出處為準。</p>]]></description>
+      <itunes:summary>根據 2026 年 9 月 27 日 Behind the Craft 與 11 月 14 日 Lightcone 兩個節目的訪談：Lauren Tan 怎麼和幕僚長、私人助理、工程師等多個 AI 同事一起工作；訂機票這種大額支出，她仍要求 AI 先問她；信任要從觀察開始，一步步放手。
+也並陳她自己的提醒：排程成本、AI 審查 AI 可能失準、還非常早期，以及節目中對「睡一覺就有完美成果」的懷疑。
+最後整理給學校行政的三個建議。</itunes:summary>
+      <enclosure url="https://artterlai-lang.github.io/ai-frontline/audio/20261130d.mp3" length="4160617" type="audio/mpeg"/>
+      <guid isPermaLink="false">zongwu-ai-frontline-20261130d</guid>
+      <pubDate>Mon, 30 Nov 2026 18:30:00 +0800</pubDate>
+      <itunes:duration>520</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://artterlai-lang.github.io/ai-frontline/cover.jpg"/>
+    </item>
+    <item>
+      <title>EP4｜2026.11.30｜Lauren Tan 特別企劃（二）：一個月一萬一千個修改、撤回率千分之五？先修好基礎，再談自動化</title>
+      <description><![CDATA[<p>Lauren Tan 在 2026 年 11 月 AI Engineer CODE 大會演講的後半段（文字版 11 月 11 日公開）：AI 做完要交「驗證證據」，她們團隊上個月 11,000 個修改、撤回率約千分之五；以及她最重要的忠告——會產出垃圾的流程，自動化只會產出更多垃圾。</p><p>也拆解這些數字的限制：自我報告、撤回率不等於錯誤率、數量不等於價值。</p><p>最後談學校行政：用 AI 前先想好怎麼驗收，先整理流程再談自動化。</p><p>資料來源：</p><ul><li><a href="https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine">AI Engineer：All Code Is Slop (Except Mine) — Lauren Tan 演講頁面與逐字稿</a></li><li><a href="https://ai.engineer/code/2026/talks/lauren-tan">AI Engineer CODE 2026 演講文字版（2026-11-11）</a></li><li><a href="https://www.youtube.com/watch?v=O_zcc6Xl12g">YouTube：All Code Is Slop (Except Mine) — Lauren Tan</a></li><li><a href="https://aiinteldesk.substack.com/p/worth-watching-lauren-tan-on-why">AI Intel Desk：Worth Watching: Lauren Tan on Why All Code Is Slop（2026-11-19）</a></li><li><a href="https://finance.biggo.com/news/5a6129233f489c0e">BigGo Finance：11,000 Agent-Written PRs a Month, 0.5% Reverted（2026-11-14）</a></li></ul><p>查證說明：演講內容以 AI Engineer 大會官方公開的演講影片與逐字稿為一手來源，並與主辦單位 11 月 11 日公開的文字版、AI Intel Desk（11/19）與 BigGo Finance（11/14）的報導比對，關鍵數字（她個人上月 3,000 個修改、團隊上月 11,000 個修改、10 月 227 位貢獻者、撤回率約 0.5%）各來源一致。這些數字是講者團隊自行公布，非第三方稽核，節目中已說明。講者所屬單位各來源寫法不一（SpaceXSI、SpaceXAI、SpaceX），節目統稱「SpaceX 旗下 AI 團隊」。刻意排除：只出現在單一整理網站、無法對照逐字稿的說法（如「每月四千個修改」「React Compiler 共同作者」）。</p><p>本節目由 AI 選題、整理，旁白以主持人聲音經 AI 合成，內容僅供學習參考；重要資訊請以原始出處為準。</p>]]></description>
+      <itunes:summary>Lauren Tan 在 2026 年 11 月 AI Engineer CODE 大會演講的後半段（文字版 11 月 11 日公開）：AI 做完要交「驗證證據」，她們團隊上個月 11,000 個修改、撤回率約千分之五；以及她最重要的忠告——會產出垃圾的流程，自動化只會產出更多垃圾。
+也拆解這些數字的限制：自我報告、撤回率不等於錯誤率、數量不等於價值。
+最後談學校行政：用 AI 前先想好怎麼驗收，先整理流程再談自動化。</itunes:summary>
+      <enclosure url="https://artterlai-lang.github.io/ai-frontline/audio/20261130c.mp3" length="4872193" type="audio/mpeg"/>
+      <guid isPermaLink="false">zongwu-ai-frontline-20261130c</guid>
+      <pubDate>Mon, 30 Nov 2026 18:20:00 +0800</pubDate>
+      <itunes:duration>609</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://artterlai-lang.github.io/ai-frontline/cover.jpg"/>
+    </item>
+    <item>
+      <title>EP3｜2026.11.30｜Lauren Tan 特別企劃（一）：AI 寫的都是垃圾？SpaceX 工程師：每糾正一次，就變成一道自動檢查</title>
+      <description><![CDATA[<p>2026 年 11 月，SpaceX 旗下 AI 團隊工程師 Lauren Tan 在 AI Engineer CODE 大會發表演講〈所有程式碼都是垃圾，除了我的〉，主辦單位於 11 月 11 日公開文字版。三集特別企劃第一集：她的「倒過來的信任金字塔」——能用設計解決的不用規定，能自動檢查的不靠 AI 自律。</p><p>也並陳批評：她的團隊有專屬框架與資源，成果是自我報告；禁止註解、讓 AI 自行合併修改都有爭議。</p><p>最後談學校行政：與其一再提醒，不如把提醒變成檢核表與好範本。</p><p>資料來源：</p><ul><li><a href="https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine">AI Engineer：All Code Is Slop (Except Mine) — Lauren Tan 演講頁面與逐字稿</a></li><li><a href="https://ai.engineer/code/2026/talks/lauren-tan">AI Engineer CODE 2026 演講文字版（2026-11-11）</a></li><li><a href="https://www.youtube.com/watch?v=O_zcc6Xl12g">YouTube：All Code Is Slop (Except Mine) — Lauren Tan</a></li><li><a href="https://aiinteldesk.substack.com/p/worth-watching-lauren-tan-on-why">AI Intel Desk：Worth Watching: Lauren Tan on Why All Code Is Slop（2026-11-19）</a></li></ul><p>查證說明：演講內容以 AI Engineer 大會官方公開的演講影片與逐字稿為一手來源，並與主辦單位 11 月 11 日公開的文字版、AI Intel Desk（11/19）與 BigGo Finance（11/14）的報導比對，關鍵數字（她個人上月 3,000 個修改、團隊上月 11,000 個修改、10 月 227 位貢獻者、撤回率約 0.5%）各來源一致。這些數字是講者團隊自行公布，非第三方稽核，節目中已說明。講者所屬單位各來源寫法不一（SpaceXSI、SpaceXAI、SpaceX），節目統稱「SpaceX 旗下 AI 團隊」。刻意排除：只出現在單一整理網站、無法對照逐字稿的說法（如「每月四千個修改」「React Compiler 共同作者」）。</p><p>本節目由 AI 選題、整理，旁白以主持人聲音經 AI 合成，內容僅供學習參考；重要資訊請以原始出處為準。</p>]]></description>
+      <itunes:summary>2026 年 11 月，SpaceX 旗下 AI 團隊工程師 Lauren Tan 在 AI Engineer CODE 大會發表演講〈所有程式碼都是垃圾，除了我的〉，主辦單位於 11 月 11 日公開文字版。三集特別企劃第一集：她的「倒過來的信任金字塔」——能用設計解決的不用規定，能自動檢查的不靠 AI 自律。
+也並陳批評：她的團隊有專屬框架與資源，成果是自我報告；禁止註解、讓 AI 自行合併修改都有爭議。
+最後談學校行政：與其一再提醒，不如把提醒變成檢核表與好範本。</itunes:summary>
+      <enclosure url="https://artterlai-lang.github.io/ai-frontline/audio/20261130b.mp3" length="5251073" type="audio/mpeg"/>
+      <guid isPermaLink="false">zongwu-ai-frontline-20261130b</guid>
+      <pubDate>Mon, 30 Nov 2026 18:10:00 +0800</pubDate>
+      <itunes:duration>656</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://artterlai-lang.github.io/ai-frontline/cover.jpg"/>
+    </item>
+    <item>
       <title>EP2｜2026.11.30｜AI 開始替人刷卡了：黑色星期五首度由購物代理人上陣，但真正由 AI 下單的不到百分之一</title>
       <description><![CDATA[<p>2026 年 11 月 24 日，沃爾瑪宣布開放 Meta 的 AI 代理人 Muse 直接購買黑色星期五優惠，並讓消費者設定消費上限與逐筆核准；亞馬遜則從 9 月起封鎖 Muse。11 月 26 日感恩節到 11 月 27 日黑色星期五，美國從 AI 導流的購物流量大增，但據貝恩估計，真正由 AI 代理人完成的交易只占全球電商交易約 0.4%。</p><p>本集並陳正反看法：支持者認為這是網路購物的下一步；批評者擔心出錯（Visa 測試失敗率約四成）、責任歸屬不清、退款爭議與推薦偏差。</p><p>最後從學校總務的角度談：授權額度、事前核准、留下紀錄，其實就是讓 AI 進入行政工作的三道門禁。</p><p>資料來源：</p><ul><li><a href="https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse">Walmart 官方新聞稿：Walmart’s Black Friday Deals Continue. Meta’s Muse Can Now Shop Them, Too.（2026-11-24）</a></li><li><a href="https://thenextweb.com/news/ai-shopping-agents-black-friday-retailers-trust">The Next Web：Shoppers ask AI for Black Friday deals, but few let the bots pay（2026-11-27）</a></li><li><a href="https://www.forbes.com/sites/maureenkerr/2026/11/29/meta-muses-black-friday-test-shows-ai-agents-need-retailer-approval/">Forbes：Meta Muse’s Black Friday Test Shows AI Agents Need Retailer Approval（2026-11-29）</a></li><li><a href="https://finance.yahoo.com/markets/stocks/article/black-fridays-hottest-new-shopper-artificial-intelligence-153655882.html">Yahoo Finance：Black Friday&#x27;s hottest new shopper? Artificial intelligence.（2026-11-28）</a></li><li><a href="https://www.digitaltrends.com/computing/amazon-is-saying-bye-bye-to-muse-while-walmart-is-rolling-out-the-welcome-mat-for-metas-shopping-agent/">Digital Trends：Amazon is saying bye-bye to Muse while Walmart is rolling out the welcome mat（2026-11-01）</a></li><li><a href="https://thepaypers.com/payments/expert-views/black-friday-2026-when-the-shopper-is-an-ai-agent">The Paypers：Black Friday 2026: when the shopper is an AI agent（2026-11-18）</a></li></ul><p>查證說明：沃爾瑪開放 Muse 購物（11/24）以沃爾瑪官方新聞稿為一手來源，並經富比士、Digital Trends 報導一致；Muse 於 9 月推出、亞馬遜 9 月封鎖 Muse，經 The Next Web（引述彭博社）、Digital Trends（引述華爾街日報）、富比士多方一致；感恩節線上消費 71 億美元與 AI 導流數據為 Adobe 統計，經雅虎財經與 The Next Web（引述美聯社）一致。單一來源並已在節目中註明出處者：Visa 購物測試失敗率、貝恩 0.4% 估計、AutoZone 取消訂單（皆據 The Next Web 轉述）、黑色星期五 131 億美元（富比士引述 Adobe）、Stripe 數據（Stripe 員工社群貼文，經 The Decoder 報導）、亞馬遜執行長賈西的用戶數（Digital Trends）。Meta 公布的一千萬使用者與 Forter 的「約一半」比例屬業者自有數據，節目已提醒無法獨立驗證。刻意排除：標題誇大的「AI 代理人替購物者花超過一萬美元」說法（原文僅指單筆金額範圍）、將 Forter 數據誤寫成「全部訂單過半」的報導，以及英國衛報與 CNN 原文（本次無法直接讀取，僅保留經其他媒體轉述的內容）。</p><p>本節目由 AI 選題、整理，旁白以主持人聲音經 AI 合成，內容僅供學習參考；重要資訊請以原始出處為準。</p>]]></description>
       <itunes:summary>2026 年 11 月 24 日，沃爾瑪宣布開放 Meta 的 AI 代理人 Muse 直接購買黑色星期五優惠，並讓消費者設定消費上限與逐筆核准；亞馬遜則從 9 月起封鎖 Muse。11 月 26 日感恩節到 11 月 27 日黑色星期五，美國從 AI 導流的購物流量大增，但據貝恩估計，真正由 AI 代理人完成的交易只占全球電商交易約 0.4%。
