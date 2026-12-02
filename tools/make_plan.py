@@ -1,0 +1,28 @@
+#!/usr/bin/env python3
+"""把「標註稿」變成：逐字稿、混音計畫 plan.json、送去配音站的逐行工作檔與一鍵寫入指令。
+標註稿每行：  H|文字      主持人（皓韋複製聲音）
+              M|文字      第二聲音（只給短句：聽眾會問的問題、改寫引述的大意）
+行尾可加標記（可多個，用空白隔開）：@trans 轉場音效  @sting 提示音  @outro 收尾音效  @jingle 這行之前先播片頭音樂  @gap=0.5 前面停頓秒數
+用法：python3 make_plan.py <標註稿.txt> <YYYYMMDD> <輸出資料夾> [--seeds 56789,1337,777]
+輸出：<資料夾>/<date>.txt（逐字稿，一行一段）、plan.json、push_jobs.sh（在 Mac 上執行即建立待配音工作檔）
+"""
+import sys, re, json, os, argparse
+ap = argparse.ArgumentParser(); ap.add_argument("annot"); ap.add_argument("date"); ap.add_argument("out"); ap.add_argument("--seeds", default="56789,1337,777")
+a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
+seeds = a.seeds.split(","); plan = []; jobs = []
+for ln in open(a.annot, encoding="utf-8").read().splitlines():
+    if not ln.strip() or ln.startswith("#"): continue
+    m = re.match(r"^([HM])\|(.*)$", ln.strip()); assert m, f"格式錯誤（要 H| 或 M| 開頭）：{ln[:30]}"
+    v, txt = m.groups(); tags = re.findall(r"\s@(\S+)", " " + txt); txt = re.sub(r"\s@\S+", "", txt).strip()
+    i = len(plan) + 1; sfx = next((t for t in tags if t in ("trans", "sting", "outro")), None)
+    gap = next((float(t[4:]) for t in tags if t.startswith("gap=")), 0.0 if i == 1 else 0.35)
+    plan.append({"i": i, "v": v, "text": txt, "gap": gap, "sfx": sfx, "jingle": "jingle" in tags, "chars": len(txt)})
+    if v == "H": jobs.append((f"{a.date}_{i:02d}.haowei", txt))
+    else: jobs += [(f"{a.date}_{i:02d}_s{s}.mag{s}", txt) for s in seeds]
+json.dump(plan, open(f"{a.out}/plan.json", "w"), ensure_ascii=False, indent=1)
+open(f"{a.out}/{a.date}.txt", "w", encoding="utf-8").write("\n".join(x["text"] for x in plan) + "\n")
+sh = ['#!/bin/bash', 'D="$HOME/工具/ai-podcast/待配音"; mkdir -p "$D"']
+for name, txt in jobs: sh.append(f"cat > \"$D/{name}.txt\" <<'EOF_JOB'\n{txt}\nEOF_JOB")
+sh.append('touch "$D/.kick"; echo "已寫入 ' + str(len(jobs)) + ' 個工作檔"')
+open(f"{a.out}/push_jobs.sh", "w", encoding="utf-8").write("\n".join(sh) + "\n")
+print(f"{len(plan)} 行（H {sum(x['v']=='H' for x in plan)}、M {sum(x['v']=='M' for x in plan)}），{len(jobs)} 個配音工作")

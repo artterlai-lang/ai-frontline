@@ -7,5 +7,5 @@ R=https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models
 for n in sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17 sherpa-onnx-paraformer-zh-2024-03-09; do
   [ -d "$n" ] || { curl -sL "$R/$n.tar.bz2" | tar xj; }
 done
-cp "$(dirname "$0")"/listen_check.py "$(dirname "$0")"/splice.py "$D"/
+cp "$(dirname "$0")"/*.py "$D"/
 echo "聽寫員就緒：$D"
