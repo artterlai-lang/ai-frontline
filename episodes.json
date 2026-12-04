@@ -303,5 +303,42 @@
     "file": "20261204.mp3",
     "bytes": 7924864,
     "duration_sec": 660
+  },
+  {
+    "id": "20261205",
+    "number": 10,
+    "title": "EP10｜2026.12.05｜Amazon 下架大部分兒童 AI 玩具、賣家須先通過核准：五款受測玩具全數未過關，但 PIRG 說這離系統性解方還很遠",
+    "pub": "2026-12-05T06:00:00+08:00",
+    "description": "2026 年 12 月 2 日，兒童權益團體 Fairplay 表示，Amazon 已下架大部分賣給兒童的 AI 聊天玩具；Amazon 並表示，賣家今後須事先通過核准、符合額外的安全與隱私要求（The Next Web 12/2、Malwarebytes 12/4、ConsumerAffairs 12/4）。\n背景是 Common Sense Media 旗下 Youth AI Safety Institute 11 月 24 日公布的測試：五款在 Amazon 販售的 AI 玩具、六百多次對話，全數未通過安全檢查，Amazon 五天內全數下架；US PIRG 也測出兩款玩具防護失靈，11 月 23 日更有 150 個以上團體與專家聯名要求 Amazon 與 eBay 暫停銷售。\n不同看法：PIRG 說下架是好的一步，但遠非系統性解方；Malwarebytes 指出核准制不等於安全保證；紐約州 11 月 24 日則簽署五年禁令。最後談對學校的三點想法：家長溝通、採購規格與驗收、別把通路核准當成安全認證。",
+    "verification": "查證說明：Amazon 下架與核准制的主軸事實，經 Fairplay 12/2 說法（經 Malwarebytes、ConsumerAffairs、Data Phoenix 轉述）、The Next Web（12/2，引述 Amazon 向 Mashable 的證實）、PIRG 新聞稿三方一致；Common Sense Media 的測試結果以其自家文章（12/3）為一手來源，並與 Data Phoenix（12/3）、ConsumerAffairs（12/4）交叉確認五款玩具、六百次對話與五天內下架；紐約五年禁令以州長辦公室新聞稿確認（11/24 簽署、九十天後生效）。單一來源的說法（加州類似法律一月生效、家長調查比例、各玩具的個別回應細節）在稿中明講出處或請聽眾當參考。Amazon 的詳細規則（生效日期、執行方式）未見其公開政策全文，僅來自媒體整理，稿中已說明。本次無法直接開啟 The Verge、NBC News、Mashable、Fairplay 原文與 Data Phoenix 以外的部分頁面（Quartz 無法讀取），屬二手引用。11 月 23 日聯名信團體數，各報有「150 個以上」「155 個以上」兩種寫法，稿中採保守的「一百五十個以上」。未找到玩具業者的公開回應，稿中已註明。Data Phoenix 原文：https://dataphoenix.info/news/amazon-ai-enabled-toy-preapproval 。刻意排除：內容聚合站、廣告導購與投資財經站的評論。",
+    "sources": [
+      {
+        "title": "Common Sense Media：These AI toys are no Care Bears（2026-12-03）",
+        "url": "https://commonsenseorg.substack.com/p/these-ai-toys-are-no-care-bears"
+      },
+      {
+        "title": "US PIRG Education Fund：Major retailers to stop sales of problematic AI toys",
+        "url": "https://pirg.org/edfund/media-center/retailers-stop-ai-toy-sales/"
+      },
+      {
+        "title": "The Next Web：Amazon removes AI toys from unapproved brands after safety tests（2026-12-02）",
+        "url": "https://thenextweb.com/news/amazon-removes-ai-toys-unapproved-brands-safety"
+      },
+      {
+        "title": "ConsumerAffairs：Amazon pulls most children's AI toys and tightens rules for sellers（2026-12-04）",
+        "url": "https://www.consumeraffairs.com/news/amazon-pulls-most-childrens-ai-toys-and-tightens-rules-for-sellers-120426.html"
+      },
+      {
+        "title": "Malwarebytes：Amazon cracks down on kids' AI toys（2026-12-04）",
+        "url": "https://www.malwarebytes.com/blog/ai/2026/12/sex-drugs-and-knives-amazon-cracks-down-on-kids-ai-toys"
+      },
+      {
+        "title": "紐約州政府：Governor Hochul signs five-year ban on AI chatbot toys（2026-11-24）",
+        "url": "https://governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
+      }
+    ],
+    "file": "20261205.mp3",
+    "bytes": 7803238,
+    "duration_sec": 650
   }
 ]
