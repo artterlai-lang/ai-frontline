@@ -377,5 +377,42 @@
   "file": "20261206.mp3",
   "bytes": 6646849,
   "duration_sec": 554
+ },
+ {
+  "id": "20261207",
+  "number": 12,
+  "title": "EP12｜2026.12.07｜兩家 AI 公司說 AI 找到了加密數學的弱點：美國 NSA 呼籲立刻改用抗量子加密，但細節沒公開、外界無法驗證",
+  "pub": "2026-12-07T06:00:00+08:00",
+  "description": "十二月二日，美國國家安全局（NSA）要求國家安全系統加快改用抗量子加密，並提到前沿 AI 公司最近揭露的發現；同一天，Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracle 九家公司發表聯合聲明支持。十二月五日，Anthropic 與 OpenAI 聯合聲明，說測試模型時發現密碼學上的數學弱點，已通報美國政府，並把自家系統的轉換提前到二〇二七年上半年。\n\n這一集整理官方與公司的說法，也整理「細節未公開、外界無法獨立驗證」「不代表加密一夜被破解」「有密碼學家推測更嚴重」等不同聲音，最後談對學校資料保存與採購的意義（個人想法，非法律意見）。\n\n揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而 Anthropic 正是本集主角之一，請讀者自行判斷。",
+  "verification": "一手來源：九家公司聯合聲明（OpenAI 官網頁面，十二月二日）確認存在。主軸事實（NSA 十二月二日通告、九家公司聯合聲明、十二月五日 Anthropic 與 OpenAI 聯合聲明、二〇二七年上半年完成自家遷移、不是立即威脅）經 Al Jazeera（引述美聯社與路透社）、Fox Business、CSO Online、MacRumors 等彼此獨立的報導交叉一致。單一來源：Filippo Valsorda 的推測（僅 CSO Online 轉述，NSA 未證實，稿中已標明為個人解讀）、UCSD Daniele Micciancio 與英國 NCSC 的說法（僅 Al Jazeera）、Huntress 與 Exabeam 的評論（僅 CSO Online），稿中均講明出處。未能取得：弱點的技術細節（公司刻意未公開）、NSA 原始通告全文，因此沒有任何報導能獨立驗證弱點本身。刻意排除：無作者的內容農場轉載與加密貨幣站轉載、只有標題的聚合頁。BleepingComputer 與 CNBC 頁面無法讀取，未引用其內文。",
+  "sources": [
+   {
+    "title": "Al Jazeera：OpenAI, Anthropic say speeding up efforts to upgrade encryption systems（2026-12-06）",
+    "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems"
+   },
+   {
+    "title": "Fox Business：OpenAI, Anthropic accelerate encryption overhaul to 2027（2026-12-06）",
+    "url": "https://www.foxbusiness.com/fox-news-tech/openai-anthropic-accelerate-encryption-overhaul-2027-ai-models-uncover-security-flaws"
+   },
+   {
+    "title": "CSO Online：NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs（2026-12-03）",
+    "url": "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html"
+   },
+   {
+    "title": "MacRumors：Apple Backs US Warning Over AI Threat to Encryption（2026-12-03）",
+    "url": "https://www.macrumors.com/2026/12/03/apple-backs-warning-ai-threat-encryption/"
+   },
+   {
+    "title": "Al Jazeera：Tech giants sound alarm over AI threat to encryption（2026-12-04）",
+    "url": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know"
+   },
+   {
+    "title": "OpenAI：Joint statement on post-quantum cryptography（2026-12-02）",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+   }
+  ],
+  "file": "20261207.mp3",
+  "bytes": 7254040,
+  "duration_sec": 604
  }
 ]
