@@ -40,7 +40,7 @@ for e in eps:
       <itunes:episode>{e['number']}</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="{base}/cover.jpg"/>
+      <itunes:image href="{base}/{e.get('cover') or 'cover.jpg'}"/>
     </item>""")
 
 feed = f"""<?xml version="1.0" encoding="UTF-8"?>
