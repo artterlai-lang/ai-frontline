@@ -21,7 +21,7 @@ for ln in open(a.annot, encoding="utf-8").read().splitlines():
     else: jobs += [(f"{a.date}_{i:02d}_s{s}.mag{s}", txt) for s in seeds]
 json.dump(plan, open(f"{a.out}/plan.json", "w"), ensure_ascii=False, indent=1)
 open(f"{a.out}/{a.date}.txt", "w", encoding="utf-8").write("\n".join(x["text"] for x in plan) + "\n")
-sh = ['#!/bin/bash', 'D="$HOME/工具/ai-podcast/待配音"; mkdir -p "$D"']
+sh = ['#!/bin/bash', 'if [ -d "$HOME/mnt/工具/ai-podcast" ]; then D="$HOME/mnt/工具/ai-podcast/待配音"; else D="$HOME/工具/ai-podcast/待配音"; fi; mkdir -p "$D"']
 for name, txt in jobs: sh.append(f"cat > \"$D/{name}.txt\" <<'EOF_JOB'\n{txt}\nEOF_JOB")
 sh.append('touch "$D/.kick"; echo "已寫入 ' + str(len(jobs)) + ' 個工作檔"')
 open(f"{a.out}/push_jobs.sh", "w", encoding="utf-8").write("\n".join(sh) + "\n")
