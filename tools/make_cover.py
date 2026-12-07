@@ -160,7 +160,7 @@ def put_logo(img, d, pal, corner):
     p = Path(__file__).resolve().parent.parent / "logo.png"
     if p.exists():
         lg = Image.open(p).convert("RGBA")
-        h = 260
+        h = 380
         lg = lg.resize((int(lg.width * h / lg.height), h))
         x = pad if corner == "left" else S - pad - lg.width
         img.paste(lg, (x, pad), lg)
