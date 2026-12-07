@@ -414,5 +414,35 @@
   "file": "20261207.mp3",
   "bytes": 7254040,
   "duration_sec": 604
+ },
+ {
+  "id": "20261208",
+  "number": 13,
+  "title": "EP13｜2026.12.08｜Claude 新版專案：交代一次，AI 分頭做——怎麼開始、學校行政怎麼用、限制在哪（附一位作者的十分鐘實測）",
+  "pub": "2026-12-08T06:00:00+08:00",
+  "description": "十一月三十日，Anthropic 公布 Claude 專案功能改版（測試版）：每個新專案有一個「協調員」主聊天室，你交代一次，Claude 把工作拆成好幾條工作線同時進行。十二月七日，作者 Michael MacLennan 發表初步實測，三件互不相關的工作約十分鐘一起回來。\n\n這一集是新方向的第一集：講怎麼開始、怎麼寫專案說明、學校行政怎麼用（製作人的想法，非官方做法），也講限制：額度用得更快、專案不能分享、部分組織不能用、不要貼入學生個資或未去識別的公文。Team 方案預設開啟日，官方公告寫十二月九日，最新說明文件寫十二月十七日，兩者並陳，請管理者看組織設定。沒有查台灣法規。\n\n揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而本集談的正是 Anthropic 的產品，請讀者自行判斷。",
+  "verification": "一手來源：Anthropic 公告（claude.com，十一月三十日）、Claude 說明中心「Turn on the new version of projects」、Claude Code 文件「Let Claude coordinate ongoing work with Projects」，三份官方頁面對功能、設定與限制的描述一致。日期矛盾：公告與第三方皆寫 Team 預設十二月九日，說明中心（標示本週更新）寫十二月十七日，稿中兩者並陳。使用者實測為單一獨立來源（Comms With AI 的 Michael MacLennan，十二月七日，自述「第一眼」、未完成），稿中明講是初步經驗。新建專案欄位與專案說明上限（一萬六千字元）來自 Claude Code 文件，該文件偏 Code 分頁情境。二手參考（clauding.de、kju.ai、tutkit.com）只用於交叉確認，其中 kju.ai 自稱銷售培訓，非中立。claude.com 更新日誌頁本次無法直接開啟，改以第三方彙整頁輔助確認日期。學校行政的例子是製作人的建議，非官方做法。未查台灣法規。",
+  "sources": [
+   {
+    "title": "Anthropic：Claude projects now in beta on Team and Enterprise plans（2026-11-30）",
+    "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+   },
+   {
+    "title": "Claude 說明中心：Turn on the new version of projects for your Team or Enterprise organization",
+    "url": "https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization"
+   },
+   {
+    "title": "Claude Code 文件：Let Claude coordinate ongoing work with Projects",
+    "url": "https://code.claude.com/docs/en/claude-projects"
+   },
+   {
+    "title": "Comms With AI（Michael MacLennan）：Claude Projects coordinator: first look for comms teams（2026-12-07）",
+    "url": "https://www.commswith.ai/applied/claude-projects-coordinator-first-look/"
+   }
+  ],
+  "file": "20261208.mp3",
+  "bytes": 8063104,
+  "duration_sec": 672,
+  "cover": "covers/20261208.jpg"
  }
 ]
