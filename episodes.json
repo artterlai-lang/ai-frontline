@@ -482,5 +482,43 @@
     "bytes": 7865932,
     "duration_sec": 655,
     "cover": "covers/20261209.jpg"
+  },
+  {
+    "id": "20261210",
+    "number": 15,
+    "title": "EP15｜2026.12.10｜Claude 成果可以安裝成電腦小程式：怎麼做、學校行政怎麼用，以及哪些權限不能亂給",
+    "pub": "2026-12-10T06:00:00+08:00",
+    "description": "十一月二十四日，Anthropic 在官方文章宣布：Claude 桌面版（Mac 與 Windows）新增測試版功能「Install as app」，可以把對話裡做出的成果（Artifacts）安裝成電腦上有自己圖示與視窗的小程式。\n這一集講它是什麼、官方說明中心列的安裝步驟、五種權限（尤其是最高的「完整存取」可以執行程式、修改與刪除檔案）、學校行政可以怎麼用（製作人的想法，非官方做法：會議計時器、案件倒數提醒、活動檢核清單），以及限制與隱私：用量計入方案額度、要連網登入、範本類成果不能安裝、Anthropic 不審查小程式、教育與 K-12 組織可能沒有完整存取，不要放學生個資與未去識別的公文。\n不同看法：外部載入的程式碼可不經新提示改變、完整存取沒有逐項確認；很多需求用手機鬧鐘或行事曆就夠。沒有查台灣法規。\n揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而本集談的正是 Anthropic 的產品，請讀者自行判斷。",
+    "verification": "一手來源：Anthropic 官方文章「Turn artifacts into Mac and Windows apps」（claude.com，十一月二十四日）與 Claude 說明中心「Install an artifact as an app」兩份官方頁面，對功能、安裝步驟、五種權限、權限只適用單一版本、不審查小程式、不可安裝的成果類型與用量計算的描述一致；功能名稱、選單名稱、權限名稱與限制都取自這兩份頁面，找不到的不寫。二手來源（只用於交叉確認）：MacRumors（十一月二十五日）與官方一致；Neowin（無日期）與官方一致；BetaNews（署名不明確）寫推出為分批、Free 稍後，與說明中心寫的「Free 到 Enterprise 皆為測試版」略有出入，稿中兩者並陳；DEV Community 作者 kargatharaaakash 的教學，其「請 Claude 把程式碼寫在小程式內」是作者個人建議，稿中已註明。單一來源或找不到：小程式輸入的資料存在哪裡，官方文件找不到說明，稿中明講並建議不放敏感資料。沒有找到具名使用者的完整工作流程，所以本集是功能教學型。學校行政的例子與「動檔案的工具可能需要最高權限」的推測是製作人的想法，非官方做法。未查台灣法規；claude.com 更新日誌總頁無法直接開啟，改以第三方彙整頁輔助確認日期。刻意排除：聚合站與無法確認內容的頁面。",
+    "sources": [
+      {
+        "title": "Anthropic：Turn artifacts into Mac and Windows apps（2026-11-24）",
+        "url": "https://claude.com/resources/articles/install-as-app"
+      },
+      {
+        "title": "Claude 說明中心：Install an artifact as an app",
+        "url": "https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app"
+      },
+      {
+        "title": "MacRumors：Claude Now Lets You Install Artifacts as Desktop Apps（2026-11-25）",
+        "url": "https://www.macrumors.com/2026/11/25/claude-install-artifacts-desktop-apps/"
+      },
+      {
+        "title": "BetaNews：Claude artifacts can now install as Mac and Windows apps",
+        "url": "https://betanews.com/article/claude-artifacts-mac-windows-apps/"
+      },
+      {
+        "title": "Neowin：Anthropic now allows users to convert their Claude artifacts as Mac and Windows apps",
+        "url": "https://www.neowin.net/news/anthropic-now-allows-users-to-convert-their-claude-artifacts-as-mac-and-windows-apps/"
+      },
+      {
+        "title": "DEV Community：How to turn a Claude artifact into a Mac or Windows app, and lock down its permissions",
+        "url": "https://dev.to/kargatharaaakash/how-to-turn-a-claude-artifact-into-a-mac-or-windows-app-and-lock-down-its-permissions-4fb0"
+      }
+    ],
+    "file": "20261210.mp3",
+    "bytes": 9248018,
+    "duration_sec": 771,
+    "cover": "covers/20261210.jpg"
   }
 ]
