@@ -1,0 +1,52 @@
+# 把 Podcast 音檔上傳到 GitHub Releases，mp3 不進 main 的 git 歷史。
+#
+# 每日新集數：雲端 Claude 用 tools/push_inbox.sh 把 mp3 推到「audio-inbox」暫存分支
+#    （孤兒分支，跟 main 沒有共同歷史；裡面帶一份本檔，push 才會觸發）。這個 workflow 會把它上傳成 release ep-<id>，
+#    下載檢查通過後，刪掉 audio-inbox 分支。
+name: 上傳音檔到 Releases
+
+on:
+  push:
+    branches: [audio-inbox]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-audio
+  cancel-in-progress: false
+
+jobs:
+  inbox:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: 取得 main 的工具
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: site
+      - name: 取得暫存的音檔
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          path: inbox
+      - name: 上傳並檢查
+        run: |
+          set -euo pipefail
+          cd inbox
+          id=$(python3 -c "import json;print(json.load(open('inbox.json'))['id'])")
+          file=$(python3 -c "import json;print(json.load(open('inbox.json'))['file'])")
+          title=$(python3 -c "import json;print(json.load(open('inbox.json'))['title'])")
+          python3 ../site/tools/upload_audio.py one "$file" "$id" "$title"
+      - name: 刪掉暫存分支
+        if: success()
+        run: |
+          # 只在分支仍指向這次的 commit 時刪除，避免刪到下一集剛推上來的音檔
+          cur=$(gh api "repos/${GITHUB_REPOSITORY}/git/ref/heads/audio-inbox" --jq .object.sha || true)
+          if [ "$cur" = "${GITHUB_SHA}" ]; then
+            gh api -X DELETE "repos/${GITHUB_REPOSITORY}/git/refs/heads/audio-inbox"
+          else
+            echo "audio-inbox 已被新的 commit 更新，保留不刪"
+          fi

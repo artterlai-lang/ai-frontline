@@ -1,2 +1,6 @@
 __pycache__/
 *.pyc
+
+# Podcast 音檔放 GitHub Releases，不進 git（2026-12-10 起；見 每日流程.md 步驟 5）
+audio/*.mp3
+inbox/
