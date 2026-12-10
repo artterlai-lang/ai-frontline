@@ -15,12 +15,13 @@ base = cfg["base_url"].rstrip("/")
 TW = timezone(timedelta(hours=8))
 esc = lambda s: html.escape(s or "", quote=True)
 
-def audio_url(e, rel=False):
-    """音檔網址：已搬到 GitHub Releases 的集數（audio="release"）指向 release 附件，
-    其餘沿用舊的 GitHub Pages 路徑 audio/<file>。"""
+def audio_url(e):
+    """音檔網址：audio="release" 的集數指向 GitHub Releases 附件。
+    EP1～EP15 是舊的 GitHub Pages 路徑，2026-12-10 起 mp3 已刪除（YouTube 已收錄，皓韋決定不留存）；
+    RSS 項目仍保留，避免影響 YouTube 上已收錄的集數。"""
     if e.get("audio") == "release":
         return f"{cfg['release_base'].rstrip('/')}/ep-{e['id']}/{e['file']}"
-    return f"audio/{e['file']}" if rel else f"{base}/audio/{e['file']}"
+    return f"{base}/audio/{e['file']}"
 
 def rfc822(s):
     return format_datetime(datetime.fromisoformat(s).astimezone(TW))
@@ -73,8 +74,13 @@ feed = f"""<?xml version="1.0" encoding="UTF-8"?>
 """
 (root / "feed.xml").write_text(feed, encoding="utf-8")
 
+def player(e):
+    if e.get("audio") == "release":
+        return f"<audio controls preload='none' src='{esc(audio_url(e))}'></audio>"
+    return "<small>（音檔已下架，請到 YouTube「總務碎碎念」頻道收聽）</small>"
+
 rows = "".join(
-    f"<li><b>{esc(e['title'])}</b>（{e['pub'][:10]}）<br><audio controls preload='none' src='{esc(audio_url(e, rel=True))}'></audio></li>"
+    f"<li><b>{esc(e['title'])}</b>（{e['pub'][:10]}）<br>{player(e)}</li>"
     for e in eps)
 (root / "index.html").write_text(f"""<!doctype html><html lang="zh-Hant"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(cfg['title'])}</title>

@@ -7,7 +7,6 @@
 
 用法：
   python3 tools/upload_audio.py one <mp3 路徑> <id> "<release 標題>"
-  python3 tools/upload_audio.py backfill        # 依 episodes.json，把 audio/ 裡還沒搬的集數全部上傳
 
 - 需要 gh 與環境變數 GH_TOKEN、GITHUB_REPOSITORY（Actions 內建）。
 - 可重複執行：release 已存在就沿用；同名附件大小相同就跳過，不同就刪掉重傳。
@@ -81,18 +80,7 @@ def upload(mp3, ep_id, title):
 
 def main():
     a = sys.argv[1:]
-    if a == ["backfill"]:
-        eps = json.loads((ROOT / "episodes.json").read_text(encoding="utf-8"))
-        for e in sorted(eps, key=lambda x: x["pub"]):
-            if e.get("audio") == "release":
-                continue
-            src = ROOT / "audio" / e["file"]
-            if not src.exists():
-                raise SystemExit(f"找不到 {src}")
-            size = upload(src, e["id"], e["title"])
-            if size != e["bytes"]:
-                raise SystemExit(f"{e['id']}：episodes.json bytes={e['bytes']} 與檔案 {size} 不符")
-    elif len(a) == 4 and a[0] == "one":
+    if len(a) == 4 and a[0] == "one":
         upload(a[1], a[2], a[3])
     else:
         raise SystemExit(__doc__)

@@ -1,22 +1,13 @@
 # 把 Podcast 音檔上傳到 GitHub Releases，mp3 不進 main 的 git 歷史。
 #
-# 1. 每日新集數：雲端 Claude 用 tools/push_inbox.sh 把 mp3 推到「audio-inbox」暫存分支
+# 每日新集數：雲端 Claude 用 tools/push_inbox.sh 把 mp3 推到「audio-inbox」暫存分支
 #    （孤兒分支，跟 main 沒有共同歷史；裡面帶一份本檔，push 才會觸發）。這個 workflow 會把它上傳成 release ep-<id>，
 #    下載檢查通過後，刪掉 audio-inbox 分支。
-# 2. 補傳舊集數：main 每次 push 都會自動執行（合併本 PR 就會跑），
-#    也可在 Actions 頁面手動執行（mode=backfill）。會把 audio/ 裡還沒搬的集數全部上傳，可重複執行。
 name: 上傳音檔到 Releases
 
 on:
   push:
-    branches: [audio-inbox, main]
-    # main 每次 push 都會檢查一次：還沒標 audio=release 的舊集數就補傳（已標的直接略過）
-  workflow_dispatch:
-    inputs:
-      mode:
-        description: "backfill＝把 audio/ 裡還沒搬的集數全部上傳"
-        required: true
-        default: backfill
+    branches: [audio-inbox]
 
 permissions:
   contents: write
@@ -27,7 +18,6 @@ concurrency:
 
 jobs:
   inbox:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/audio-inbox'
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ github.token }}
@@ -60,17 +50,3 @@ jobs:
           else
             echo "audio-inbox 已被新的 commit 更新，保留不刪"
           fi
-
-  backfill:
-    if: >-
-      (github.event_name == 'workflow_dispatch' && inputs.mode == 'backfill') ||
-      (github.event_name == 'push' && github.ref == 'refs/heads/main')
-    runs-on: ubuntu-latest
-    env:
-      GH_TOKEN: ${{ github.token }}
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-      - name: 補傳 audio/ 裡的舊集數
-        run: python3 tools/upload_audio.py backfill
