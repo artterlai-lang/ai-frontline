@@ -15,6 +15,13 @@ base = cfg["base_url"].rstrip("/")
 TW = timezone(timedelta(hours=8))
 esc = lambda s: html.escape(s or "", quote=True)
 
+def audio_url(e, rel=False):
+    """音檔網址：已搬到 GitHub Releases 的集數（audio="release"）指向 release 附件，
+    其餘沿用舊的 GitHub Pages 路徑 audio/<file>。"""
+    if e.get("audio") == "release":
+        return f"{cfg['release_base'].rstrip('/')}/ep-{e['id']}/{e['file']}"
+    return f"audio/{e['file']}" if rel else f"{base}/audio/{e['file']}"
+
 def rfc822(s):
     return format_datetime(datetime.fromisoformat(s).astimezone(TW))
 
@@ -33,7 +40,7 @@ for e in eps:
       <title>{esc(e['title'])}</title>
       <description><![CDATA[{desc_html}]]></description>
       <itunes:summary>{esc(e['description'])}</itunes:summary>
-      <enclosure url="{base}/audio/{e['file']}" length="{e['bytes']}" type="audio/mpeg"/>
+      <enclosure url="{esc(audio_url(e))}" length="{e['bytes']}" type="audio/mpeg"/>
       <guid isPermaLink="false">{esc(cfg['guid_prefix'])}-{e['id']}</guid>
       <pubDate>{rfc822(e['pub'])}</pubDate>
       <itunes:duration>{e['duration_sec']}</itunes:duration>
@@ -67,7 +74,7 @@ feed = f"""<?xml version="1.0" encoding="UTF-8"?>
 (root / "feed.xml").write_text(feed, encoding="utf-8")
 
 rows = "".join(
-    f"<li><b>{esc(e['title'])}</b>（{e['pub'][:10]}）<br><audio controls preload='none' src='audio/{esc(e['file'])}'></audio></li>"
+    f"<li><b>{esc(e['title'])}</b>（{e['pub'][:10]}）<br><audio controls preload='none' src='{esc(audio_url(e, rel=True))}'></audio></li>"
     for e in eps)
 (root / "index.html").write_text(f"""<!doctype html><html lang="zh-Hant"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(cfg['title'])}</title>
