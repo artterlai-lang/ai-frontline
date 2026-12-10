@@ -5,6 +5,7 @@
   "email": "artterlai@gmail.com",
   "base_url": "https://artterlai-lang.github.io/ai-frontline",
   "guid_prefix": "zongwu-ai-frontline",
+  "release_base": "https://github.com/artterlai-lang/ai-frontline/releases/download",
   "keep": 60,
   "disclosure": "本節目由 AI 選題、整理，旁白以主持人聲音經 AI 合成，內容僅供學習參考；重要資訊請以原始出處為準。"
 }
