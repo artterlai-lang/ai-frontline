@@ -1,524 +1,559 @@
 [
-  {
-    "id": "20261129",
-    "number": 1,
-    "title": "EP1｜2026.11.29｜AI 該替人類做決定嗎？Anthropic 執行長：讓 AI 做事可以，交出決定權不行",
-    "pub": "2026-11-29T18:00:00+08:00",
-    "description": "2026 年 11 月 25 日，美國媒體 Axios 報導 Anthropic 內部有「未來應把部分決策交給超級智慧」的看法；執行長阿莫迪當天發長文反駁，主張要區分「把治理交給 AI」和「讓 AI 做好特定工作」，並說不應為了效率或安全犧牲正當性。\n微軟 AI 執行長蘇萊曼表態支持（據 The Next Web 報導）；本集也並陳批評：AI 公司談安全，是否也是品牌與上市的需要。\n最後提供三個問題，幫你判斷工作上哪些事可以交給 AI、哪些應該由人決定。",
-    "sources": [
-      {
-        "title": "Yahoo 財經轉載 Axios：Anthropic CEO pushes back on Axios reporting on AI and free will（2026-11-25）",
-        "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-pushes-back-axios-184139218.html"
-      },
-      {
-        "title": "The Next Web：Anthropic’s Amodei hits back at Axios and rival CEOs over AI and free will",
-        "url": "https://thenextweb.com/news/amodei-free-will-ai-axios-vibes-rival-ceos-suleyman"
-      },
-      {
-        "title": "Mediaite：Anthropic CEO Denies Calling For World to ‘Surrender Human Free Will’ to AI",
-        "url": "https://www.mediaite.com/media/tech/anthropic-ceo-denies-calling-for-world-to-surrender-human-free-will-to-ai/"
-      },
-      {
-        "title": "Fortune：Amodei’s 20,000-word essay is a must-read（2026-01-27）",
-        "url": "https://fortune.com/2026/01/27/anthropic-ceo-dario-amodei-essay-warning-ai-adolescence-test-humanity-risks-remedies/"
-      },
-      {
-        "title": "Semafor：AI researchers say industry is ‘gambling with our lives’（2026-09-09）",
-        "url": "https://www.semafor.com/article/09/09/2026/ai-researchers-say-industry-is-gambling-with-our-lives"
-      }
-    ],
-    "verification": "查證說明：事件主軸（Axios 報導與阿莫迪的回應、引言「不應為了效率或安全犧牲正當性」）經 Axios（雅虎財經轉載）、The Next Web、Mediaite 等多家媒體交叉比對一致。蘇萊曼的發言、亞歷山大．汪與奧特曼的立場目前僅見 The Next Web 轉述 Axios，節目中已註明來源。未採用：僅單一來源的馬斯克留言，以及網域名稱模仿名人、可信度可疑的網站 petertheil.com。",
-    "file": "20261129.mp3",
-    "bytes": 7053522,
-    "duration_sec": 882
-  },
-  {
-    "id": "20261130",
-    "number": 2,
-    "title": "EP2｜2026.11.30｜AI 開始替人刷卡了：黑色星期五首度由購物代理人上陣，但真正由 AI 下單的不到百分之一",
-    "pub": "2026-11-30T18:00:00+08:00",
-    "description": "2026 年 11 月 24 日，沃爾瑪宣布開放 Meta 的 AI 代理人 Muse 直接購買黑色星期五優惠，並讓消費者設定消費上限與逐筆核准；亞馬遜則從 9 月起封鎖 Muse。11 月 26 日感恩節到 11 月 27 日黑色星期五，美國從 AI 導流的購物流量大增，但據貝恩估計，真正由 AI 代理人完成的交易只占全球電商交易約 0.4%。\n本集並陳正反看法：支持者認為這是網路購物的下一步；批評者擔心出錯（Visa 測試失敗率約四成）、責任歸屬不清、退款爭議與推薦偏差。\n最後從學校總務的角度談：授權額度、事前核准、留下紀錄，其實就是讓 AI 進入行政工作的三道門禁。",
-    "verification": "查證說明：沃爾瑪開放 Muse 購物（11/24）以沃爾瑪官方新聞稿為一手來源，並經富比士、Digital Trends 報導一致；Muse 於 9 月推出、亞馬遜 9 月封鎖 Muse，經 The Next Web（引述彭博社）、Digital Trends（引述華爾街日報）、富比士多方一致；感恩節線上消費 71 億美元與 AI 導流數據為 Adobe 統計，經雅虎財經與 The Next Web（引述美聯社）一致。單一來源並已在節目中註明出處者：Visa 購物測試失敗率、貝恩 0.4% 估計、AutoZone 取消訂單（皆據 The Next Web 轉述）、黑色星期五 131 億美元（富比士引述 Adobe）、Stripe 數據（Stripe 員工社群貼文，經 The Decoder 報導）、亞馬遜執行長賈西的用戶數（Digital Trends）。Meta 公布的一千萬使用者與 Forter 的「約一半」比例屬業者自有數據，節目已提醒無法獨立驗證。刻意排除：標題誇大的「AI 代理人替購物者花超過一萬美元」說法（原文僅指單筆金額範圍）、將 Forter 數據誤寫成「全部訂單過半」的報導，以及英國衛報與 CNN 原文（本次無法直接讀取，僅保留經其他媒體轉述的內容）。",
-    "sources": [
-      {
-        "title": "Walmart 官方新聞稿：Walmart’s Black Friday Deals Continue. Meta’s Muse Can Now Shop Them, Too.（2026-11-24）",
-        "url": "https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse"
-      },
-      {
-        "title": "The Next Web：Shoppers ask AI for Black Friday deals, but few let the bots pay（2026-11-27）",
-        "url": "https://thenextweb.com/news/ai-shopping-agents-black-friday-retailers-trust"
-      },
-      {
-        "title": "Forbes：Meta Muse’s Black Friday Test Shows AI Agents Need Retailer Approval（2026-11-29）",
-        "url": "https://www.forbes.com/sites/maureenkerr/2026/11/29/meta-muses-black-friday-test-shows-ai-agents-need-retailer-approval/"
-      },
-      {
-        "title": "Yahoo Finance：Black Friday's hottest new shopper? Artificial intelligence.（2026-11-28）",
-        "url": "https://finance.yahoo.com/markets/stocks/article/black-fridays-hottest-new-shopper-artificial-intelligence-153655882.html"
-      },
-      {
-        "title": "Digital Trends：Amazon is saying bye-bye to Muse while Walmart is rolling out the welcome mat（2026-11-01）",
-        "url": "https://www.digitaltrends.com/computing/amazon-is-saying-bye-bye-to-muse-while-walmart-is-rolling-out-the-welcome-mat-for-metas-shopping-agent/"
-      },
-      {
-        "title": "The Paypers：Black Friday 2026: when the shopper is an AI agent（2026-11-18）",
-        "url": "https://thepaypers.com/payments/expert-views/black-friday-2026-when-the-shopper-is-an-ai-agent"
-      }
-    ],
-    "file": "20261130.mp3",
-    "bytes": 6508503,
-    "duration_sec": 813
-  },
-  {
-    "id": "20261130b",
-    "number": 3,
-    "title": "EP3｜2026.11.30｜Lauren Tan 特別企劃（一）：AI 寫的都是垃圾？SpaceX 工程師：每糾正一次，就變成一道自動檢查",
-    "pub": "2026-11-30T18:10:00+08:00",
-    "description": "2026 年 11 月，SpaceX 旗下 AI 團隊工程師 Lauren Tan 在 AI Engineer CODE 大會發表演講〈所有程式碼都是垃圾，除了我的〉，主辦單位於 11 月 11 日公開文字版。三集特別企劃第一集：她的「倒過來的信任金字塔」——能用設計解決的不用規定，能自動檢查的不靠 AI 自律。\n也並陳批評：她的團隊有專屬框架與資源，成果是自我報告；禁止註解、讓 AI 自行合併修改都有爭議。\n最後談學校行政：與其一再提醒，不如把提醒變成檢核表與好範本。",
-    "verification": "查證說明：演講內容以 AI Engineer 大會官方公開的演講影片與逐字稿為一手來源，並與主辦單位 11 月 11 日公開的文字版、AI Intel Desk（11/19）與 BigGo Finance（11/14）的報導比對，關鍵數字（她個人上月 3,000 個修改、團隊上月 11,000 個修改、10 月 227 位貢獻者、撤回率約 0.5%）各來源一致。這些數字是講者團隊自行公布，非第三方稽核，節目中已說明。講者所屬單位各來源寫法不一（SpaceXSI、SpaceXAI、SpaceX），節目統稱「SpaceX 旗下 AI 團隊」。刻意排除：只出現在單一整理網站、無法對照逐字稿的說法（如「每月四千個修改」「React Compiler 共同作者」）。",
-    "sources": [
-      {
-        "title": "AI Engineer：All Code Is Slop (Except Mine) — Lauren Tan 演講頁面與逐字稿",
-        "url": "https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine"
-      },
-      {
-        "title": "AI Engineer CODE 2026 演講文字版（2026-11-11）",
-        "url": "https://ai.engineer/code/2026/talks/lauren-tan"
-      },
-      {
-        "title": "YouTube：All Code Is Slop (Except Mine) — Lauren Tan",
-        "url": "https://www.youtube.com/watch?v=O_zcc6Xl12g"
-      },
-      {
-        "title": "AI Intel Desk：Worth Watching: Lauren Tan on Why All Code Is Slop（2026-11-19）",
-        "url": "https://aiinteldesk.substack.com/p/worth-watching-lauren-tan-on-why"
-      }
-    ],
-    "file": "20261130b.mp3",
-    "bytes": 5251073,
-    "duration_sec": 656
-  },
-  {
-    "id": "20261130c",
-    "number": 4,
-    "title": "EP4｜2026.11.30｜Lauren Tan 特別企劃（二）：一個月一萬一千個修改、撤回率千分之五？先修好基礎，再談自動化",
-    "pub": "2026-11-30T18:20:00+08:00",
-    "description": "Lauren Tan 在 2026 年 11 月 AI Engineer CODE 大會演講的後半段（文字版 11 月 11 日公開）：AI 做完要交「驗證證據」，她們團隊上個月 11,000 個修改、撤回率約千分之五；以及她最重要的忠告——會產出垃圾的流程，自動化只會產出更多垃圾。\n也拆解這些數字的限制：自我報告、撤回率不等於錯誤率、數量不等於價值。\n最後談學校行政：用 AI 前先想好怎麼驗收，先整理流程再談自動化。",
-    "verification": "查證說明：演講內容以 AI Engineer 大會官方公開的演講影片與逐字稿為一手來源，並與主辦單位 11 月 11 日公開的文字版、AI Intel Desk（11/19）與 BigGo Finance（11/14）的報導比對，關鍵數字（她個人上月 3,000 個修改、團隊上月 11,000 個修改、10 月 227 位貢獻者、撤回率約 0.5%）各來源一致。這些數字是講者團隊自行公布，非第三方稽核，節目中已說明。講者所屬單位各來源寫法不一（SpaceXSI、SpaceXAI、SpaceX），節目統稱「SpaceX 旗下 AI 團隊」。刻意排除：只出現在單一整理網站、無法對照逐字稿的說法（如「每月四千個修改」「React Compiler 共同作者」）。",
-    "sources": [
-      {
-        "title": "AI Engineer：All Code Is Slop (Except Mine) — Lauren Tan 演講頁面與逐字稿",
-        "url": "https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine"
-      },
-      {
-        "title": "AI Engineer CODE 2026 演講文字版（2026-11-11）",
-        "url": "https://ai.engineer/code/2026/talks/lauren-tan"
-      },
-      {
-        "title": "YouTube：All Code Is Slop (Except Mine) — Lauren Tan",
-        "url": "https://www.youtube.com/watch?v=O_zcc6Xl12g"
-      },
-      {
-        "title": "AI Intel Desk：Worth Watching: Lauren Tan on Why All Code Is Slop（2026-11-19）",
-        "url": "https://aiinteldesk.substack.com/p/worth-watching-lauren-tan-on-why"
-      },
-      {
-        "title": "BigGo Finance：11,000 Agent-Written PRs a Month, 0.5% Reverted（2026-11-14）",
-        "url": "https://finance.biggo.com/news/5a6129233f489c0e"
-      }
-    ],
-    "file": "20261130c.mp3",
-    "bytes": 4872193,
-    "duration_sec": 609
-  },
-  {
-    "id": "20261130d",
-    "number": 5,
-    "title": "EP5｜2026.11.30｜Lauren Tan 特別企劃（三）：跟一群有名字的 AI 同事上班，她怎麼決定什麼可以放手？",
-    "pub": "2026-11-30T18:30:00+08:00",
-    "description": "根據 2026 年 9 月 27 日 Behind the Craft 與 11 月 14 日 Lightcone 兩個節目的訪談：Lauren Tan 怎麼和幕僚長、私人助理、工程師等多個 AI 同事一起工作；訂機票這種大額支出，她仍要求 AI 先問她；信任要從觀察開始，一步步放手。\n也並陳她自己的提醒：排程成本、AI 審查 AI 可能失準、還非常早期，以及節目中對「睡一覺就有完美成果」的懷疑。\n最後整理給學校行政的三個建議。",
-    "verification": "查證說明：內容取自 Behind the Craft（2026-09-27，主持人 Peter Yang）與 Lightcone（2026-11-14，主持人 Garry Tan）兩集訪談的機器逐字稿（Real Alpha 網站整理），只採用逐字稿中可讀到的段落；逐字稿缺漏處（如「工程主管 AI」細節）與僅見於網站摘要的說法未採用。節目中一段對 AI 成果的懷疑，因逐字稿未標示說話者，未指名是誰所說。訪談內容屬當事人自述，無法獨立驗證。",
-    "sources": [
-      {
-        "title": "Real Alpha：Lightcone — The Rise Of AI Coworkers（2026-11-14）",
-        "url": "https://realalpha.app/v/y1-9yeYLJUo/"
-      },
-      {
-        "title": "Real Alpha：Behind the Craft — We Built Grok Bot. Here Are Our 14 Best Bots（2026-09-27）",
-        "url": "https://realalpha.app/v/xZ5TEaleUdg/"
-      },
-      {
-        "title": "YouTube：Lightcone — The Rise Of AI Coworkers",
-        "url": "https://www.youtube.com/watch?v=y1-9yeYLJUo"
-      },
-      {
-        "title": "YouTube：Behind the Craft — Peng Zheng & Lauren Tan",
-        "url": "https://www.youtube.com/watch?v=xZ5TEaleUdg"
-      }
-    ],
-    "file": "20261130d.mp3",
-    "bytes": 4160617,
-    "duration_sec": 520
-  },
-  {
-    "id": "20261201",
-    "number": 6,
-    "title": "EP6｜2026.12.01｜難題面前，AI 家教讓學生更拚、真人老師讓學生更安心：Cambridge 大學一百四十九位學生的實驗",
-    "pub": "2026-12-01T18:00:00+08:00",
-    "description": "英國 BBC 於 2026 年 11 月 28 日、Digital Trends 於 11 月 29 日報導，Cambridge 大學並於 11 月 30 日發布研究新聞：149 位 16～18 歲學生做超過 A Level 程度的數學難題，分別由真人老師、AI 家教 Khanmigo Lite 或自行上網協助。AI 組自評最努力，真人老師組覺得題目變簡單最多、壓力最低（有壓力比例 5.8%，AI 組 19.2%，上網組 32%）。\n也並陳不同觀點：研究規模小、未測學習成效；「更努力」可能是好事；Khan Academy 自稱持續改進；美國 Tennessee 州研究發現學生其實不太用 AI 家教。\n最後談對台灣補救教學、數位學習工具採購與家長的意義。",
-    "verification": "查證說明：研究的核心事實（149 位 16～18 歲學生、三組隨機分派、題目超過 A Level、AI 組自評努力較高、壓力比例 5.8%／19.2%／32%、刊於 British Journal of Educational Technology）由 Cambridge 大學官網研究新聞與教育學院頁面（一手來源）及 BBC（11/28）交叉確認；Digital Trends（11/29）獨立報導，確認樣本、分組、不給答案的設定與努力程度結果，並補充研究限制（單一學校、單一老師、未測答對率與學習成效）。BBC 稱真人組「解出更多題」，但 Digital Trends 指研究未測答對率、校方頁面只寫「嘗試題數較多」，稿中採保守的「嘗試題數較多」。Khan Academy 改進數據為其官方部落格自述（2026/5），稿中註明無法獨立驗證；Tennessee 州實驗依 Hechinger Report（2026/9）報導、Stanford 學者看法依 The 74 報導，均註明出處。未直接讀到論文全文（出版社網站無法連線）；僅有 AI 摘要的聚合網站（如 hn.today、superpowerdaily 等）未採用為依據。",
-    "sources": [
-      {
-        "title": "University of Cambridge：AI tutor kept students working on difficult maths – but real teachers made it feel easier（2026-11-30）",
-        "url": "https://www.cam.ac.uk/research/news/ai-tutor-kept-students-working-on-difficult-maths-but-real-teachers-made-it-feel-easier"
-      },
-      {
-        "title": "BBC：Human tutors beat AI at difficult maths teaching（2026-11-28）",
-        "url": "https://www.bbc.com/news/articles/c6pw47q19kngo"
-      },
-      {
-        "title": "Digital Trends：Human teachers beat AI tutors at helping students through difficult maths（2026-11-29）",
-        "url": "https://www.digitaltrends.com/computing/human-teachers-beat-ai-tutors/"
-      },
-      {
-        "title": "論文：British Journal of Educational Technology（DOI 10.1111/bjet.70100）",
-        "url": "https://doi.org/10.1111/bjet.70100"
-      },
-      {
-        "title": "Hechinger Report／KQED：Students Didn't Get Answers From Khanmigo. They Didn't Want Its Questions, Either（2026-09-21）",
-        "url": "https://www.kqed.org/mindshift/66662/students-didnt-get-answers-from-khanmigo-they-didnt-want-its-questions-either"
-      },
-      {
-        "title": "Khan Academy Blog：How Khan Academy Is Building a Better AI Tutor（2026-05-01）",
-        "url": "https://blog.khanacademy.org/how-khan-academy-is-building-a-better-ai-tutor-our-most-recent-learnings/"
-      }
-    ],
-    "file": "20261201.mp3",
-    "bytes": 5992115,
-    "duration_sec": 749
-  },
-  {
-    "id": "20261202b",
-    "number": 7,
-    "title": "EP7｜2026.12.02｜AI 兩強同一天喊踩煞車：Anthropic 延後新模型至少六週、OpenAI 主張替超級智慧設限，是真心還是策略？",
-    "pub": "2026-12-02T13:20:00+08:00",
-    "description": "2026 年 11 月 30 日（美國時間），Anthropic 執行長 Dario Amodei 發表長文〈We Must Pace the Frontier, Part 2〉，宣布下一代模型預訓練延後至少六週（11 月延到明年 1 月），調動上百位技術人員轉做安全，並提出五項聯邦立法原則，包括 60～90 天的「自我改進速限」。同一天，OpenAI 的 Sam Altman 與 Greg Brockman 也發文主張替超級智慧設下限制。\n本集並陳批評：Center for AI Safety 聯署聲明（11/18）指 Anthropic 說一套做一套；METR 評估 Anthropic 研發速度約為一年前兩倍（AP 11/5）；分析師與前官員質疑這是講給投資人聽、替大公司築護城河、稽核規則自己訂。\n最後談對台灣學校導入 AI 工具的三點啟示：先評估再上線、不只聽廠商自評、留給人看懂的緩衝期。本集整理工具包含 Anthropic 的 Claude。",
-    "verification": "查證說明：主軸事實（11/30 發文、預訓練延後至少六週由 11 月延至 1 月、非因安全事故、可能再延、數十人轉調且將再調 100 多人、修復逾 18,000 個資安問題、自訂 14 天規則、五項立法原則含 60～90 天等待期）由 Amodei 原文（一手來源）確認，並經財星雜誌（Fortune，11/30）與 The Next Web（11/30）兩家獨立媒體一致報導；OpenAI 同日發文及內容由 OpenAI 官網原文確認，Insurance Journal（12/1）亦報導兩家同日發文。股價漲幅兩家說法不同（Fortune：開盤約 7%；Insurance Journal：當日逾 10%），稿中並列並註明出處。Google DeepMind 負責人談自我改進一事為 The Next Web 轉述 Financial Times，稿中註明出處；Amodei 支持三項晶片出口管制法案依 Insurance Journal 報導並與原文提及 MATCH 等法案相符。批評部分：CAIS 聲明依 The Next Web（11/19）、METR 評估依美聯社（11/5）、Rolfes 與 Stosz 看法依美聯社（9/27）、Albergotti 評論依 Semafor（9/16），皆在稿中註明出處；抗議與研究人員離職依 Fortune。刻意排除：加密貨幣新聞站轉載的創投人士批評（原始出處非主流媒體且無直接引言）、各類 AI 摘要聚合站與內容農場（如 newsy-today、que.com 等），以及週末流傳的「AI 破解加密」傳言（未獲證實，與本集主軸無關）。TechCrunch 原文無法連線讀取，未採用。",
-    "sources": [
-      {
-        "title": "Dario Amodei：We Must Pace the Frontier, Part 2（2026-11-30）",
-        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
-      },
-      {
-        "title": "OpenAI：People must remain in control of the future（2026-11-30）",
-        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
-      },
-      {
-        "title": "Fortune：Anthropic delays next AI model for safety, shares rise（2026-11-30）",
-        "url": "https://fortune.com/2026/11/30/anthropic-delays-next-ai-model-safety-shares-rise-dario-amodei/"
-      },
-      {
-        "title": "The Next Web：Anthropic delays its next model and asks Congress for an AI speed limit（2026-11-30）",
-        "url": "https://thenextweb.com/news/anthropic-next-model-delay-amodei-speed-limit-congress"
-      },
-      {
-        "title": "Insurance Journal：Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems（2026-12-01）",
-        "url": "https://www.insurancejournal.com/news/national/2026/12/01/893999.htm"
-      },
-      {
-        "title": "AP：Anthropic and OpenAI sound the alarm on AI safety — and seek to shape how it's controlled（2026-09-27）",
-        "url": "https://www.hawaiinewsnow.com/2026/09/27/anthropic-openai-sound-alarm-ai-safety-seek-shape-how-its-controlled/"
-      }
-    ],
-    "file": "20261202b.mp3",
-    "bytes": 6427107,
-    "duration_sec": 536
-  },
-  {
-    "id": "20261203",
-    "number": 8,
-    "title": "EP8｜2026.12.03｜微軟 AI 掌門人畫兩條紅線：管不住的 AI 不要做、別讓 AI 以為自己有感覺，還點名 Anthropic「非常危險」",
-    "pub": "2026-12-03T06:00:00+08:00",
-    "description": "2026 年 12 月 1 日，微軟 AI 執行長 Mustafa Suleyman 接連在 The Axios Show（主持人 Ina Fried）與 Forward Future（主持人 Matthew Berman）兩段專訪中表示：「如果沒辦法讓它對齊，就不應該做」，主張先圍堵、再對齊，模型上線前要由技術型監管單位測試，並說 AI 協助研發下一代 AI 的循環「絕對已經開始」。\n他也批評 Anthropic 照顧 Claude「福祉」的做法（憲法中的道德地位不確定、可當良心拒絕者、Opus 3 退役訪談、11/12 起禁止持續辱罵 Claude 的使用政策）「完全誤入歧途、非常危險」，認為會讓 AI 更難控制。本集並陳 Anthropic 的立場：從未宣稱 Claude 有意識，而是在不確定下採取預防措施；並提到 Suleyman 本身是競爭對手、開源社群對其開放權重主張的批評，以及他承認未來五到十年貧富差距可能惡化。\n最後談對學校的三點啟示：導入 AI 先確認關得住（權限、停用、紀錄）、教孩子分辨 AI 很會說話不等於有人在乎、要求第三方檢驗。本集整理工具包含 Anthropic 的 Claude。",
-    "verification": "查證說明：主軸內容直接取自兩段一手影片的字幕逐字稿——Axios 官方 YouTube 頻道的 The Axios Show 專訪（Axios 網站 12/1 刊出、YouTube 12/2 上架）與 Forward Future／Matthew Berman 公開版訪談（YouTube 標示 12/1；另有 11 月下旬的頻道會員搶先版），「If we can't align it, we should not build it」「Not while I'm around」「completely misguided／very dangerous」「seeing demons in the models」「10 times harder to turn off」等引言均與逐字稿核對無誤。主軸事實經 Business Insider（12/1，經 AOL 轉載）、The Next Web（12/2）、Windows Latest（12/2）三家獨立媒體一致報導。Anthropic 一方的說法以一手來源核對：Claude 憲法原文（道德地位「deeply uncertain」、可作為 conscientious objector、提及 compensation 與 consent、退役訪談承諾）；11/12 生效的使用政策依 The Register（10/9）報導，並與 Business Insider、Windows Latest 描述一致。Suleyman 9/18 的 Project Syndicate 評論以原文確認。單一來源者在稿中註明出處：微軟與 OpenAI 已公開能力指標一事為 Suleyman 本人說法；網友對開放權重的批評依 Windows Latest 整理；Amanda Askell 的說法依 Business Insider。刻意排除：訪談中提到但未另行查證的事件（Hugging Face 事件、PHP 漏洞修補、Nvidia 執行長去留）不在稿中陳述；加密貨幣新聞站、AI 摘要聚合站與內容農場（如 newsy-today、archynewsy、world-today-journal、cryptopolitan、coinotag 等）的轉述不採用；Axios 網站文字頁因安全驗證無法讀取，改以 Axios 官方影片逐字稿為準。",
-    "sources": [
-      {
-        "title": "The Axios Show：Microsoft AI CEO Mustafa Suleyman（YouTube，2026-12-02 上架）",
-        "url": "https://www.youtube.com/watch?v=-IHgoWzVN2U"
-      },
-      {
-        "title": "Forward Future：Microsoft AI Chief: AI Self-Improvement, Anthropic Competition, Risks, and more（2026-12-01）",
-        "url": "https://www.youtube.com/watch?v=DWQWq-mfA7Q"
-      },
-      {
-        "title": "Business Insider（AOL 轉載）：Microsoft's AI CEO says Anthropic's efforts to protect Claude's feelings are 'very dangerous'（2026-12-01）",
-        "url": "https://www.aol.com/articles/microsoft-ai-ceo-says-anthropic-051101000.html"
-      },
-      {
-        "title": "The Next Web：Microsoft's Suleyman calls Anthropic's Claude welfare work 'very dangerous'（2026-12-02）",
-        "url": "https://thenextweb.com/news/suleyman-anthropic-claude-welfare-very-dangerous"
-      },
-      {
-        "title": "Anthropic：Claude's Constitution",
-        "url": "https://www.anthropic.com/constitution"
-      },
-      {
-        "title": "The Register：Anthropic asks users to stop being mean to Claude（2026-10-09）",
-        "url": "https://www.theregister.com/ai-and-ml/2026/10/09/anthropic-asks-users-to-stop-being-mean-to-claude/5302218"
-      }
-    ],
-    "file": "20261203.mp3",
-    "bytes": 8526098,
-    "duration_sec": 710
-  },
-  {
-    "id": "20261204",
-    "number": 9,
-    "title": "EP9｜2026.12.04｜微軟邀請六萬人離職、美國員工十二月九日截止：微軟說跟 AI 無關，Nadella 卻說人人都將管理 AI；李開復則說，四成「非常保守」",
-    "pub": "2026-12-04T06:00:00+08:00",
-    "description": "2026 年 10 月 26 日，微軟人力長 Amy Coleman 宣布「自願離職方案」，約 6 萬名員工（約占全球 22.3 萬人的 27%，涵蓋美國、英國、加拿大、印度）符合資格；非美國員工 12 月 1 日截止，美國員工 12 月 9 日截止，接受者 12 月 31 日離開。據 CNBC，微軟預期接受者不到 5%（不到三千人）；4 月的提前退休方案則約三成符合資格者接受。\n微軟否認此方案由 AI 造成；執行長 Nadella 11 月中旬在 DealBook 高峰會說，採自願方式是為了讓人有主導權，並預測未來每位用電腦工作的人都會變成管理 AI 代理人的人；Gartner 認為是把人才與資金導向 AI，The Register 則暗示偏向成本考量。\n另依 Fortune 報導（單一來源，本集明講），李開復 12 月 2 日在澳門 Brainstorm Tech International 的預錄訪談中表示，他 2019 年預測的「十五年內取代全球約四成工作」現在看來「非常保守」，並強調 AI 無法負責，重要工作必須有人監督；麥肯錫九月報告（經 Fortune 引述）則估計美國 2035 年前新增約 4,100 萬個工作、被取代約 3,600 萬個，但被取代者僅約七分之一能順利轉職。最後談對學校行政的三點啟示：重新設計職務、簽章與責任留在人身上、顧及同仁的焦慮。",
-    "verification": "查證說明：微軟離職方案的主軸事實（10/26 公布、約六萬人、美英加印、副總裁以下、各部門自行決定是否參加、條件近似標準資遣、微軟否認與 AI 有關、4 月提前退休方案、七月裁員約 4,800 人、六月底員工約 22.3 萬人）經三家彼此獨立的媒體一致報導：The Register（10/26）、KUOW／OPB（10/26–27）、CNBC（10/26 與 12/3，經 StockAnalysis 12/3 整理引用）；GeekWire 的內容亦經上述報導引用。12/9 美國員工截止、不到 5% 預期接受率、各部門名單與 Gartner 評論、Amy Coleman 「補人或重新設計職務」的說法，來源為 CNBC 12/3 報導，本次因 CNBC 頁面無法直接開啟，改依 StockAnalysis 對該報導的整理，屬二手引用，稿中均註明「根據 CNBC」。Nadella 在 DealBook 的說法依 Moneywise（Yahoo Finance 11/20 轉載，引用 TechCrunch 11/18）報導，未能直接查看影片，稿中註明出處。李開復的說法目前只有 Fortune（12/2）一家原創報導，其他網站皆為轉載或聚合摘要，且找不到完整影片，因此在稿中明講「只有 Fortune 報導、請當成轉述」；麥肯錫數據亦是經 Fortune 引述，未直接核對原報告。刻意排除：內容聚合與轉載站、加密貨幣與股市分析站的評論，以及任何股價或投資判斷。",
-    "sources": [
-      {
-        "title": "The Register：Microsoft offers parachutes to 60K employees（2026-10-26）",
-        "url": "https://theregister.com/cxo/2026/10/26/microsoft-offers-parachutes-to-60k-employees-if-they-jump-by-the-end-of-the-year/5305538"
-      },
-      {
-        "title": "KUOW／OPB：Microsoft offers voluntary buyouts to a quarter of its workforce（2026-10-27）",
-        "url": "https://www.opb.org/article/2026/10/27/microsoft-offers-voluntary-buyouts-to-quarter-of-its-workforce/"
-      },
-      {
-        "title": "StockAnalysis（整理 CNBC 12/3 報導）：Microsoft's buyout offer closes December 9 in the US（2026-12-03）",
-        "url": "https://stockanalysis.com/news/microsoft-buyout-offer-deadline-60000-employees/"
-      },
-      {
-        "title": "Moneywise／Yahoo Finance：Microsoft CEO explains why the company asked 60K workers to quit（2026-11-20）",
-        "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-explains-why-company-100000431.html"
-      },
-      {
-        "title": "Fortune：Kai-Fu Lee now thinks AI will take far more than 40% of jobs（2026-12-02）",
-        "url": "https://fortune.com/2026/12/02/kai-fu-lee-ai-take-more-than-40-percent-of-jobs/"
-      }
-    ],
-    "file": "20261204.mp3",
-    "bytes": 7924864,
-    "duration_sec": 660
-  },
-  {
-    "id": "20261205",
-    "number": 10,
-    "title": "EP10｜2026.12.05｜Amazon 下架大部分兒童 AI 玩具、賣家須先通過核准：五款受測玩具全數未過關，但 PIRG 說這離系統性解方還很遠",
-    "pub": "2026-12-05T06:00:00+08:00",
-    "description": "2026 年 12 月 2 日，兒童權益團體 Fairplay 表示，Amazon 已下架大部分賣給兒童的 AI 聊天玩具；Amazon 並表示，賣家今後須事先通過核准、符合額外的安全與隱私要求（The Next Web 12/2、Malwarebytes 12/4、ConsumerAffairs 12/4）。\n背景是 Common Sense Media 旗下 Youth AI Safety Institute 11 月 24 日公布的測試：五款在 Amazon 販售的 AI 玩具、六百多次對話，全數未通過安全檢查，Amazon 五天內全數下架；US PIRG 也測出兩款玩具防護失靈，11 月 23 日更有 150 個以上團體與專家聯名要求 Amazon 與 eBay 暫停銷售。\n不同看法：PIRG 說下架是好的一步，但遠非系統性解方；Malwarebytes 指出核准制不等於安全保證；紐約州 11 月 24 日則簽署五年禁令。最後談對學校的三點想法：家長溝通、採購規格與驗收、別把通路核准當成安全認證。",
-    "verification": "查證說明：Amazon 下架與核准制的主軸事實，經 Fairplay 12/2 說法（經 Malwarebytes、ConsumerAffairs、Data Phoenix 轉述）、The Next Web（12/2，引述 Amazon 向 Mashable 的證實）、PIRG 新聞稿三方一致；Common Sense Media 的測試結果以其自家文章（12/3）為一手來源，並與 Data Phoenix（12/3）、ConsumerAffairs（12/4）交叉確認五款玩具、六百次對話與五天內下架；紐約五年禁令以州長辦公室新聞稿確認（11/24 簽署、九十天後生效）。單一來源的說法（加州類似法律一月生效、家長調查比例、各玩具的個別回應細節）在稿中明講出處或請聽眾當參考。Amazon 的詳細規則（生效日期、執行方式）未見其公開政策全文，僅來自媒體整理，稿中已說明。本次無法直接開啟 The Verge、NBC News、Mashable、Fairplay 原文與 Data Phoenix 以外的部分頁面（Quartz 無法讀取），屬二手引用。11 月 23 日聯名信團體數，各報有「150 個以上」「155 個以上」兩種寫法，稿中採保守的「一百五十個以上」。未找到玩具業者的公開回應，稿中已註明。Data Phoenix 原文：https://dataphoenix.info/news/amazon-ai-enabled-toy-preapproval 。刻意排除：內容聚合站、廣告導購與投資財經站的評論。",
-    "sources": [
-      {
-        "title": "Common Sense Media：These AI toys are no Care Bears（2026-12-03）",
-        "url": "https://commonsenseorg.substack.com/p/these-ai-toys-are-no-care-bears"
-      },
-      {
-        "title": "US PIRG Education Fund：Major retailers to stop sales of problematic AI toys",
-        "url": "https://pirg.org/edfund/media-center/retailers-stop-ai-toy-sales/"
-      },
-      {
-        "title": "The Next Web：Amazon removes AI toys from unapproved brands after safety tests（2026-12-02）",
-        "url": "https://thenextweb.com/news/amazon-removes-ai-toys-unapproved-brands-safety"
-      },
-      {
-        "title": "ConsumerAffairs：Amazon pulls most children's AI toys and tightens rules for sellers（2026-12-04）",
-        "url": "https://www.consumeraffairs.com/news/amazon-pulls-most-childrens-ai-toys-and-tightens-rules-for-sellers-120426.html"
-      },
-      {
-        "title": "Malwarebytes：Amazon cracks down on kids' AI toys（2026-12-04）",
-        "url": "https://www.malwarebytes.com/blog/ai/2026/12/sex-drugs-and-knives-amazon-cracks-down-on-kids-ai-toys"
-      },
-      {
-        "title": "紐約州政府：Governor Hochul signs five-year ban on AI chatbot toys（2026-11-24）",
-        "url": "https://governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
-      }
-    ],
-    "file": "20261205.mp3",
-    "bytes": 7803238,
-    "duration_sec": 650
-  },
-  {
-    "id": "20261206",
-    "number": 11,
-    "title": "EP11｜2026.12.06｜Sanders 在參議院宣告 AI 是「國家緊急狀態」，但他沒有這個法定權力：支持者引專家警告，批評者說會讓美國落後",
-    "pub": "2026-12-06T06:00:00+08:00",
-    "description": "2026 年 12 月 2 日（星期三），美國參議員 Bernie Sanders 在參議院議場演說，呼籲國會把 AI 當成「國家緊急狀態」、採取「立即而大膽的行動」（Al Jazeera、Fortune、Newsweek 12/2）。但依 Fortune 報導，只有總統能依國家緊急狀態法正式宣告，這次演說後也沒有表決。\n背景是他與眾議員 Greg Casar 九月提出的「禁止人工超級智慧法案」：永久禁止超級智慧、暫停最先進 AI 直到聯邦訂出安全規則、須經聯邦核准才能上線（PBS 轉載美聯社）。\n不同看法：ITIF 的 Daniel Castro 與 Gary Marcus 擔心美國落後、範圍過廣（Fox News 9 月）；川普政府不傾向制定 AI 專屬法規（Al Jazeera）；Boston College 學者 Aleksandar Tomic 說只有美國放慢未必擋得住發展。最後談對學校的三點想法：分清「呼籲」與「規定」、面對家長的 AI 焦慮、把資料處理寫進採購規格。本集整理工具包含 Anthropic 的 Claude，而 Anthropic 執行長 Dario Amodei 被 Sanders 引用，請自行判斷。",
-    "verification": "查證說明：Sanders 於 12 月 2 日在參議院演說、稱 AI 為「國家緊急狀態」並要求國會「立即而大膽的行動」，經 Al Jazeera、Fortune、Newsweek 三家各自撰稿的當日報導一致，Common Dreams 亦同；「寧可安全，也不要事後後悔」經 Newsweek 與 Common Dreams 一致。單一來源（稿中已明講出處）：只有總統能正式宣告、演說後無表決、法案卡在商業委員會、明年一月再提（Fortune）；核武比喻、玩具比喻、每年發一千美元（Fortune）；Gallup 百分之七十（Newsweek）；Economist／YouGov 與南加大民調（Al Jazeera 轉述，未見原始問卷）；Tomic 的說法（Al Jazeera）；批評者 Castro、Marcus、Hizkias 的說法來自福斯新聞 9 月報導，不是針對 12 月演說的回應。法案內容引自 PBS 轉載的美聯社 9 月報導；福斯新聞與 PBS 對法案提出日期的敘述不一致，稿中只說「九月」。本次無法直接開啟 Sanders 12 月 2 日演說的原始影片或逐字稿，也未能開啟 Axios 原文；國會紀錄所見只是今年 2 月另一場演說，未使用。未找到白宮或 AI 公司對這場演說的直接回應。刻意排除：聚合站、財經投資站與無作者的轉載文章。",
-    "sources": [
-      {
-        "title": "Al Jazeera：Bernie Sanders calls AI a national emergency, urges bold action（2026-12-02）",
-        "url": "https://aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action"
-      },
-      {
-        "title": "Fortune：Bernie Sanders declared AI a national emergency（2026-12-02）",
-        "url": "https://fortune.com/2026/12/02/bernie-sanders-declared-ai-a-national-emergency-preview-of-what-democrats-plan-for-2027/"
-      },
-      {
-        "title": "Newsweek：Bernie Sanders declares national emergency over AI（2026-12-02）",
-        "url": "https://newsweek.com/bernie-sanders-declares-national-emergency-over-ai-demands-ban-12788176"
-      },
-      {
-        "title": "Common Dreams：Sanders AI national emergency（2026-12-02）",
-        "url": "https://www.commondreams.org/news/sanders-ai-national-emergency"
-      },
-      {
-        "title": "PBS／美聯社：Sen. Bernie Sanders unveils bill to ban artificial superintelligence and create Department of AI",
-        "url": "https://pbs.org/newshour/politics/sen-bernie-sanders-unveils-bill-to-ban-artificial-superintelligence-and-create-department-of-ai"
-      },
-      {
-        "title": "Fox News：China on the AI march: AI giants sound alarm（2026-09-06）",
-        "url": "https://www.foxnews.com/politics/sanders-pushes-death-penalty-crucial-us-industry-critics-advantage-foreign-adversaries"
-      }
-    ],
-    "file": "20261206.mp3",
-    "bytes": 6646849,
-    "duration_sec": 554
-  },
-  {
-    "id": "20261207",
-    "number": 12,
-    "title": "EP12｜2026.12.07｜兩家 AI 公司說 AI 找到了加密數學的弱點：美國 NSA 呼籲立刻改用抗量子加密，但細節沒公開、外界無法驗證",
-    "pub": "2026-12-07T06:00:00+08:00",
-    "description": "十二月二日，美國國家安全局（NSA）要求國家安全系統加快改用抗量子加密，並提到前沿 AI 公司最近揭露的發現；同一天，Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracle 九家公司發表聯合聲明支持。十二月五日，Anthropic 與 OpenAI 聯合聲明，說測試模型時發現密碼學上的數學弱點，已通報美國政府，並把自家系統的轉換提前到二〇二七年上半年。\n\n這一集整理官方與公司的說法，也整理「細節未公開、外界無法獨立驗證」「不代表加密一夜被破解」「有密碼學家推測更嚴重」等不同聲音，最後談對學校資料保存與採購的意義（個人想法，非法律意見）。\n\n揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而 Anthropic 正是本集主角之一，請讀者自行判斷。",
-    "verification": "一手來源：九家公司聯合聲明（OpenAI 官網頁面，十二月二日）確認存在。主軸事實（NSA 十二月二日通告、九家公司聯合聲明、十二月五日 Anthropic 與 OpenAI 聯合聲明、二〇二七年上半年完成自家遷移、不是立即威脅）經 Al Jazeera（引述美聯社與路透社）、Fox Business、CSO Online、MacRumors 等彼此獨立的報導交叉一致。單一來源：Filippo Valsorda 的推測（僅 CSO Online 轉述，NSA 未證實，稿中已標明為個人解讀）、UCSD Daniele Micciancio 與英國 NCSC 的說法（僅 Al Jazeera）、Huntress 與 Exabeam 的評論（僅 CSO Online），稿中均講明出處。未能取得：弱點的技術細節（公司刻意未公開）、NSA 原始通告全文，因此沒有任何報導能獨立驗證弱點本身。刻意排除：無作者的內容農場轉載與加密貨幣站轉載、只有標題的聚合頁。BleepingComputer 與 CNBC 頁面無法讀取，未引用其內文。",
-    "sources": [
-      {
-        "title": "Al Jazeera：OpenAI, Anthropic say speeding up efforts to upgrade encryption systems（2026-12-06）",
-        "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems"
-      },
-      {
-        "title": "Fox Business：OpenAI, Anthropic accelerate encryption overhaul to 2027（2026-12-06）",
-        "url": "https://www.foxbusiness.com/fox-news-tech/openai-anthropic-accelerate-encryption-overhaul-2027-ai-models-uncover-security-flaws"
-      },
-      {
-        "title": "CSO Online：NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs（2026-12-03）",
-        "url": "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html"
-      },
-      {
-        "title": "MacRumors：Apple Backs US Warning Over AI Threat to Encryption（2026-12-03）",
-        "url": "https://www.macrumors.com/2026/12/03/apple-backs-warning-ai-threat-encryption/"
-      },
-      {
-        "title": "Al Jazeera：Tech giants sound alarm over AI threat to encryption（2026-12-04）",
-        "url": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know"
-      },
-      {
-        "title": "OpenAI：Joint statement on post-quantum cryptography（2026-12-02）",
-        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
-      }
-    ],
-    "file": "20261207.mp3",
-    "bytes": 7254040,
-    "duration_sec": 604
-  },
-  {
-    "id": "20261208",
-    "number": 13,
-    "title": "EP13｜2026.12.08｜Claude 新版專案：交代一次，AI 分頭做——怎麼開始、學校行政怎麼用、限制在哪（附一位作者的十分鐘實測）",
-    "pub": "2026-12-08T06:00:00+08:00",
-    "description": "十一月三十日，Anthropic 公布 Claude 專案功能改版（測試版）：每個新專案有一個「協調員」主聊天室，你交代一次，Claude 把工作拆成好幾條工作線同時進行。十二月七日，作者 Michael MacLennan 發表初步實測，三件互不相關的工作約十分鐘一起回來。\n\n這一集是新方向的第一集：講怎麼開始、怎麼寫專案說明、學校行政怎麼用（製作人的想法，非官方做法），也講限制：額度用得更快、專案不能分享、部分組織不能用、不要貼入學生個資或未去識別的公文。Team 方案預設開啟日，官方公告寫十二月九日，最新說明文件寫十二月十七日，兩者並陳，請管理者看組織設定。沒有查台灣法規。\n\n揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而本集談的正是 Anthropic 的產品，請讀者自行判斷。",
-    "verification": "一手來源：Anthropic 公告（claude.com，十一月三十日）、Claude 說明中心「Turn on the new version of projects」、Claude Code 文件「Let Claude coordinate ongoing work with Projects」，三份官方頁面對功能、設定與限制的描述一致。日期矛盾：公告與第三方皆寫 Team 預設十二月九日，說明中心（標示本週更新）寫十二月十七日，稿中兩者並陳。使用者實測為單一獨立來源（Comms With AI 的 Michael MacLennan，十二月七日，自述「第一眼」、未完成），稿中明講是初步經驗。新建專案欄位與專案說明上限（一萬六千字元）來自 Claude Code 文件，該文件偏 Code 分頁情境。二手參考（clauding.de、kju.ai、tutkit.com）只用於交叉確認，其中 kju.ai 自稱銷售培訓，非中立。claude.com 更新日誌頁本次無法直接開啟，改以第三方彙整頁輔助確認日期。學校行政的例子是製作人的建議，非官方做法。未查台灣法規。",
-    "sources": [
-      {
-        "title": "Anthropic：Claude projects now in beta on Team and Enterprise plans（2026-11-30）",
-        "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
-      },
-      {
-        "title": "Claude 說明中心：Turn on the new version of projects for your Team or Enterprise organization",
-        "url": "https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization"
-      },
-      {
-        "title": "Claude Code 文件：Let Claude coordinate ongoing work with Projects",
-        "url": "https://code.claude.com/docs/en/claude-projects"
-      },
-      {
-        "title": "Comms With AI（Michael MacLennan）：Claude Projects coordinator: first look for comms teams（2026-12-07）",
-        "url": "https://www.commswith.ai/applied/claude-projects-coordinator-first-look/"
-      }
-    ],
-    "file": "20261208.mp3",
-    "bytes": 8063104,
-    "duration_sec": 672,
-    "cover": "covers/20261208.jpg"
-  },
-  {
-    "id": "20261209",
-    "number": 14,
-    "title": "EP14｜2026.12.09｜Claude Design 搬進 Claude：怎麼用它做文宣與簡報、學校行政怎麼用，以及十二月十四日前要搬家的五件事",
-    "pub": "2026-12-09T06:00:00+08:00",
-    "description": "十二月一日，Anthropic 在更新日誌公布：Claude Design（視覺設計工具）已搬進 Claude，成為「成果」的一種類型，免費到企業方案都有；獨立網站 claude.ai/design 於十二月十四日關閉。\n這一集講它是什麼、官方列的六個上手步驟、學校行政可以怎麼用（製作人的想法，非官方做法：活動文宣、說明會簡報、宣導影片的前置草圖），以及限制與隱私（額度與其他功能共用、沒有版本紀錄、不要放學生個資與未去識別的公文）。也整理十二月十四日前搬家或下載的重點：只有擁有者能搬、搬了不能復原、對話與留言不會跟著搬。\n不同看法：第三方文章提到的批評沒有標明出處，只當參考；沒有查台灣法規。\n揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而本集談的正是 Anthropic 的產品，請讀者自行判斷。",
-    "verification": "一手來源：Anthropic 更新日誌「Claude Design has moved into Claude」（十二月一日）、Claude 說明中心「Get started with Claude Design」與「Move from standalone Claude Design to Claude」，三份官方頁面對功能、方案、步驟、限制與十二月十四日關閉的描述一致；功能名稱、輸出格式、搬家步驟與限制皆取自這三份頁面，找不到的不寫。二手來源（只用於交叉確認）：Wmedia（無署名，標示十一月十五日，說明搬家步驟與十二月十四日關閉，一致）；Strategized.ai 的 Michael Robichaud（十二月四日，自家行銷文章，非中立，稿中已講明）；blog.mean.ceo（十二月四日，列出未標明出處的批評如無 Figma 原生匯出、用量上限緊，稿中只當參考、未查證）。單一來源：Wmedia 提到的「帳號沒有 Design 類型時得到一般頁面」只是一次測試，且可能是搬家前的情況。沒有找到具名使用者的完整工作流程，所以本集是功能教學型。學校行政的例子是製作人的建議，非官方做法。未查台灣法規；未能直接開啟 claude.com 的更新日誌總頁，改讀該則更新日誌的獨立頁面。刻意排除：聚合站與無法確認內容的頁面。",
-    "sources": [
-      {
-        "title": "Anthropic：Claude Design has moved into Claude（更新日誌，2026-12-01）",
-        "url": "https://claude.com/changelog/claude-design-has-moved-into-claude"
-      },
-      {
-        "title": "Claude 說明中心：Get started with Claude Design",
-        "url": "https://support.claude.com/en/articles/14604416-get-started-with-claude-design"
-      },
-      {
-        "title": "Claude 說明中心：Move from standalone Claude Design to Claude",
-        "url": "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude"
-      },
-      {
-        "title": "Wmedia：Claude Design is shutting down: how to keep using it from Claude Code（標示 2026-11-15）",
-        "url": "https://wmedia.es/en/tips/claude-code-claude-design-shutting-down"
-      },
-      {
-        "title": "Strategized.ai（Michael Robichaud）：Claude Design Moves Into Claude（2026-12-04，自家行銷文章）",
-        "url": "https://strategized.ai/blog/claude-design-moves-into-claude-small-business/"
-      },
-      {
-        "title": "mean.ceo：Claude Design News（2026-12-04）",
-        "url": "https://blog.mean.ceo/claude-design-news-december-2026/"
-      }
-    ],
-    "file": "20261209.mp3",
-    "bytes": 7865932,
-    "duration_sec": 655,
-    "cover": "covers/20261209.jpg"
-  },
-  {
-    "id": "20261210",
-    "number": 15,
-    "title": "EP15｜2026.12.10｜Claude 成果可以安裝成電腦小程式：怎麼做、學校行政怎麼用，以及哪些權限不能亂給",
-    "pub": "2026-12-10T06:00:00+08:00",
-    "description": "十一月二十四日，Anthropic 在官方文章宣布：Claude 桌面版（Mac 與 Windows）新增測試版功能「Install as app」，可以把對話裡做出的成果（Artifacts）安裝成電腦上有自己圖示與視窗的小程式。\n這一集講它是什麼、官方說明中心列的安裝步驟、五種權限（尤其是最高的「完整存取」可以執行程式、修改與刪除檔案）、學校行政可以怎麼用（製作人的想法，非官方做法：會議計時器、案件倒數提醒、活動檢核清單），以及限制與隱私：用量計入方案額度、要連網登入、範本類成果不能安裝、Anthropic 不審查小程式、教育與 K-12 組織可能沒有完整存取，不要放學生個資與未去識別的公文。\n不同看法：外部載入的程式碼可不經新提示改變、完整存取沒有逐項確認；很多需求用手機鬧鐘或行事曆就夠。沒有查台灣法規。\n揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而本集談的正是 Anthropic 的產品，請讀者自行判斷。",
-    "verification": "一手來源：Anthropic 官方文章「Turn artifacts into Mac and Windows apps」（claude.com，十一月二十四日）與 Claude 說明中心「Install an artifact as an app」兩份官方頁面，對功能、安裝步驟、五種權限、權限只適用單一版本、不審查小程式、不可安裝的成果類型與用量計算的描述一致；功能名稱、選單名稱、權限名稱與限制都取自這兩份頁面，找不到的不寫。二手來源（只用於交叉確認）：MacRumors（十一月二十五日）與官方一致；Neowin（無日期）與官方一致；BetaNews（署名不明確）寫推出為分批、Free 稍後，與說明中心寫的「Free 到 Enterprise 皆為測試版」略有出入，稿中兩者並陳；DEV Community 作者 kargatharaaakash 的教學，其「請 Claude 把程式碼寫在小程式內」是作者個人建議，稿中已註明。單一來源或找不到：小程式輸入的資料存在哪裡，官方文件找不到說明，稿中明講並建議不放敏感資料。沒有找到具名使用者的完整工作流程，所以本集是功能教學型。學校行政的例子與「動檔案的工具可能需要最高權限」的推測是製作人的想法，非官方做法。未查台灣法規；claude.com 更新日誌總頁無法直接開啟，改以第三方彙整頁輔助確認日期。刻意排除：聚合站與無法確認內容的頁面。",
-    "sources": [
-      {
-        "title": "Anthropic：Turn artifacts into Mac and Windows apps（2026-11-24）",
-        "url": "https://claude.com/resources/articles/install-as-app"
-      },
-      {
-        "title": "Claude 說明中心：Install an artifact as an app",
-        "url": "https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app"
-      },
-      {
-        "title": "MacRumors：Claude Now Lets You Install Artifacts as Desktop Apps（2026-11-25）",
-        "url": "https://www.macrumors.com/2026/11/25/claude-install-artifacts-desktop-apps/"
-      },
-      {
-        "title": "BetaNews：Claude artifacts can now install as Mac and Windows apps",
-        "url": "https://betanews.com/article/claude-artifacts-mac-windows-apps/"
-      },
-      {
-        "title": "Neowin：Anthropic now allows users to convert their Claude artifacts as Mac and Windows apps",
-        "url": "https://www.neowin.net/news/anthropic-now-allows-users-to-convert-their-claude-artifacts-as-mac-and-windows-apps/"
-      },
-      {
-        "title": "DEV Community：How to turn a Claude artifact into a Mac or Windows app, and lock down its permissions",
-        "url": "https://dev.to/kargatharaaakash/how-to-turn-a-claude-artifact-into-a-mac-or-windows-app-and-lock-down-its-permissions-4fb0"
-      }
-    ],
-    "file": "20261210.mp3",
-    "bytes": 9248018,
-    "duration_sec": 771,
-    "cover": "covers/20261210.jpg"
-  }
+ {
+  "id": "20261129",
+  "number": 1,
+  "title": "EP1｜2026.11.29｜AI 該替人類做決定嗎？Anthropic 執行長：讓 AI 做事可以，交出決定權不行",
+  "pub": "2026-11-29T18:00:00+08:00",
+  "description": "2026 年 11 月 25 日，美國媒體 Axios 報導 Anthropic 內部有「未來應把部分決策交給超級智慧」的看法；執行長阿莫迪當天發長文反駁，主張要區分「把治理交給 AI」和「讓 AI 做好特定工作」，並說不應為了效率或安全犧牲正當性。\n微軟 AI 執行長蘇萊曼表態支持（據 The Next Web 報導）；本集也並陳批評：AI 公司談安全，是否也是品牌與上市的需要。\n最後提供三個問題，幫你判斷工作上哪些事可以交給 AI、哪些應該由人決定。",
+  "sources": [
+   {
+    "title": "Yahoo 財經轉載 Axios：Anthropic CEO pushes back on Axios reporting on AI and free will（2026-11-25）",
+    "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-pushes-back-axios-184139218.html"
+   },
+   {
+    "title": "The Next Web：Anthropic’s Amodei hits back at Axios and rival CEOs over AI and free will",
+    "url": "https://thenextweb.com/news/amodei-free-will-ai-axios-vibes-rival-ceos-suleyman"
+   },
+   {
+    "title": "Mediaite：Anthropic CEO Denies Calling For World to ‘Surrender Human Free Will’ to AI",
+    "url": "https://www.mediaite.com/media/tech/anthropic-ceo-denies-calling-for-world-to-surrender-human-free-will-to-ai/"
+   },
+   {
+    "title": "Fortune：Amodei’s 20,000-word essay is a must-read（2026-01-27）",
+    "url": "https://fortune.com/2026/01/27/anthropic-ceo-dario-amodei-essay-warning-ai-adolescence-test-humanity-risks-remedies/"
+   },
+   {
+    "title": "Semafor：AI researchers say industry is ‘gambling with our lives’（2026-09-09）",
+    "url": "https://www.semafor.com/article/09/09/2026/ai-researchers-say-industry-is-gambling-with-our-lives"
+   }
+  ],
+  "verification": "查證說明：事件主軸（Axios 報導與阿莫迪的回應、引言「不應為了效率或安全犧牲正當性」）經 Axios（雅虎財經轉載）、The Next Web、Mediaite 等多家媒體交叉比對一致。蘇萊曼的發言、亞歷山大．汪與奧特曼的立場目前僅見 The Next Web 轉述 Axios，節目中已註明來源。未採用：僅單一來源的馬斯克留言，以及網域名稱模仿名人、可信度可疑的網站 petertheil.com。",
+  "file": "20261129.mp3",
+  "bytes": 7053522,
+  "duration_sec": 882
+ },
+ {
+  "id": "20261130",
+  "number": 2,
+  "title": "EP2｜2026.11.30｜AI 開始替人刷卡了：黑色星期五首度由購物代理人上陣，但真正由 AI 下單的不到百分之一",
+  "pub": "2026-11-30T18:00:00+08:00",
+  "description": "2026 年 11 月 24 日，沃爾瑪宣布開放 Meta 的 AI 代理人 Muse 直接購買黑色星期五優惠，並讓消費者設定消費上限與逐筆核准；亞馬遜則從 9 月起封鎖 Muse。11 月 26 日感恩節到 11 月 27 日黑色星期五，美國從 AI 導流的購物流量大增，但據貝恩估計，真正由 AI 代理人完成的交易只占全球電商交易約 0.4%。\n本集並陳正反看法：支持者認為這是網路購物的下一步；批評者擔心出錯（Visa 測試失敗率約四成）、責任歸屬不清、退款爭議與推薦偏差。\n最後從學校總務的角度談：授權額度、事前核准、留下紀錄，其實就是讓 AI 進入行政工作的三道門禁。",
+  "verification": "查證說明：沃爾瑪開放 Muse 購物（11/24）以沃爾瑪官方新聞稿為一手來源，並經富比士、Digital Trends 報導一致；Muse 於 9 月推出、亞馬遜 9 月封鎖 Muse，經 The Next Web（引述彭博社）、Digital Trends（引述華爾街日報）、富比士多方一致；感恩節線上消費 71 億美元與 AI 導流數據為 Adobe 統計，經雅虎財經與 The Next Web（引述美聯社）一致。單一來源並已在節目中註明出處者：Visa 購物測試失敗率、貝恩 0.4% 估計、AutoZone 取消訂單（皆據 The Next Web 轉述）、黑色星期五 131 億美元（富比士引述 Adobe）、Stripe 數據（Stripe 員工社群貼文，經 The Decoder 報導）、亞馬遜執行長賈西的用戶數（Digital Trends）。Meta 公布的一千萬使用者與 Forter 的「約一半」比例屬業者自有數據，節目已提醒無法獨立驗證。刻意排除：標題誇大的「AI 代理人替購物者花超過一萬美元」說法（原文僅指單筆金額範圍）、將 Forter 數據誤寫成「全部訂單過半」的報導，以及英國衛報與 CNN 原文（本次無法直接讀取，僅保留經其他媒體轉述的內容）。",
+  "sources": [
+   {
+    "title": "Walmart 官方新聞稿：Walmart’s Black Friday Deals Continue. Meta’s Muse Can Now Shop Them, Too.（2026-11-24）",
+    "url": "https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse"
+   },
+   {
+    "title": "The Next Web：Shoppers ask AI for Black Friday deals, but few let the bots pay（2026-11-27）",
+    "url": "https://thenextweb.com/news/ai-shopping-agents-black-friday-retailers-trust"
+   },
+   {
+    "title": "Forbes：Meta Muse’s Black Friday Test Shows AI Agents Need Retailer Approval（2026-11-29）",
+    "url": "https://www.forbes.com/sites/maureenkerr/2026/11/29/meta-muses-black-friday-test-shows-ai-agents-need-retailer-approval/"
+   },
+   {
+    "title": "Yahoo Finance：Black Friday's hottest new shopper? Artificial intelligence.（2026-11-28）",
+    "url": "https://finance.yahoo.com/markets/stocks/article/black-fridays-hottest-new-shopper-artificial-intelligence-153655882.html"
+   },
+   {
+    "title": "Digital Trends：Amazon is saying bye-bye to Muse while Walmart is rolling out the welcome mat（2026-11-01）",
+    "url": "https://www.digitaltrends.com/computing/amazon-is-saying-bye-bye-to-muse-while-walmart-is-rolling-out-the-welcome-mat-for-metas-shopping-agent/"
+   },
+   {
+    "title": "The Paypers：Black Friday 2026: when the shopper is an AI agent（2026-11-18）",
+    "url": "https://thepaypers.com/payments/expert-views/black-friday-2026-when-the-shopper-is-an-ai-agent"
+   }
+  ],
+  "file": "20261130.mp3",
+  "bytes": 6508503,
+  "duration_sec": 813
+ },
+ {
+  "id": "20261130b",
+  "number": 3,
+  "title": "EP3｜2026.11.30｜Lauren Tan 特別企劃（一）：AI 寫的都是垃圾？SpaceX 工程師：每糾正一次，就變成一道自動檢查",
+  "pub": "2026-11-30T18:10:00+08:00",
+  "description": "2026 年 11 月，SpaceX 旗下 AI 團隊工程師 Lauren Tan 在 AI Engineer CODE 大會發表演講〈所有程式碼都是垃圾，除了我的〉，主辦單位於 11 月 11 日公開文字版。三集特別企劃第一集：她的「倒過來的信任金字塔」——能用設計解決的不用規定，能自動檢查的不靠 AI 自律。\n也並陳批評：她的團隊有專屬框架與資源，成果是自我報告；禁止註解、讓 AI 自行合併修改都有爭議。\n最後談學校行政：與其一再提醒，不如把提醒變成檢核表與好範本。",
+  "verification": "查證說明：演講內容以 AI Engineer 大會官方公開的演講影片與逐字稿為一手來源，並與主辦單位 11 月 11 日公開的文字版、AI Intel Desk（11/19）與 BigGo Finance（11/14）的報導比對，關鍵數字（她個人上月 3,000 個修改、團隊上月 11,000 個修改、10 月 227 位貢獻者、撤回率約 0.5%）各來源一致。這些數字是講者團隊自行公布，非第三方稽核，節目中已說明。講者所屬單位各來源寫法不一（SpaceXSI、SpaceXAI、SpaceX），節目統稱「SpaceX 旗下 AI 團隊」。刻意排除：只出現在單一整理網站、無法對照逐字稿的說法（如「每月四千個修改」「React Compiler 共同作者」）。",
+  "sources": [
+   {
+    "title": "AI Engineer：All Code Is Slop (Except Mine) — Lauren Tan 演講頁面與逐字稿",
+    "url": "https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine"
+   },
+   {
+    "title": "AI Engineer CODE 2026 演講文字版（2026-11-11）",
+    "url": "https://ai.engineer/code/2026/talks/lauren-tan"
+   },
+   {
+    "title": "YouTube：All Code Is Slop (Except Mine) — Lauren Tan",
+    "url": "https://www.youtube.com/watch?v=O_zcc6Xl12g"
+   },
+   {
+    "title": "AI Intel Desk：Worth Watching: Lauren Tan on Why All Code Is Slop（2026-11-19）",
+    "url": "https://aiinteldesk.substack.com/p/worth-watching-lauren-tan-on-why"
+   }
+  ],
+  "file": "20261130b.mp3",
+  "bytes": 5251073,
+  "duration_sec": 656
+ },
+ {
+  "id": "20261130c",
+  "number": 4,
+  "title": "EP4｜2026.11.30｜Lauren Tan 特別企劃（二）：一個月一萬一千個修改、撤回率千分之五？先修好基礎，再談自動化",
+  "pub": "2026-11-30T18:20:00+08:00",
+  "description": "Lauren Tan 在 2026 年 11 月 AI Engineer CODE 大會演講的後半段（文字版 11 月 11 日公開）：AI 做完要交「驗證證據」，她們團隊上個月 11,000 個修改、撤回率約千分之五；以及她最重要的忠告——會產出垃圾的流程，自動化只會產出更多垃圾。\n也拆解這些數字的限制：自我報告、撤回率不等於錯誤率、數量不等於價值。\n最後談學校行政：用 AI 前先想好怎麼驗收，先整理流程再談自動化。",
+  "verification": "查證說明：演講內容以 AI Engineer 大會官方公開的演講影片與逐字稿為一手來源，並與主辦單位 11 月 11 日公開的文字版、AI Intel Desk（11/19）與 BigGo Finance（11/14）的報導比對，關鍵數字（她個人上月 3,000 個修改、團隊上月 11,000 個修改、10 月 227 位貢獻者、撤回率約 0.5%）各來源一致。這些數字是講者團隊自行公布，非第三方稽核，節目中已說明。講者所屬單位各來源寫法不一（SpaceXSI、SpaceXAI、SpaceX），節目統稱「SpaceX 旗下 AI 團隊」。刻意排除：只出現在單一整理網站、無法對照逐字稿的說法（如「每月四千個修改」「React Compiler 共同作者」）。",
+  "sources": [
+   {
+    "title": "AI Engineer：All Code Is Slop (Except Mine) — Lauren Tan 演講頁面與逐字稿",
+    "url": "https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine"
+   },
+   {
+    "title": "AI Engineer CODE 2026 演講文字版（2026-11-11）",
+    "url": "https://ai.engineer/code/2026/talks/lauren-tan"
+   },
+   {
+    "title": "YouTube：All Code Is Slop (Except Mine) — Lauren Tan",
+    "url": "https://www.youtube.com/watch?v=O_zcc6Xl12g"
+   },
+   {
+    "title": "AI Intel Desk：Worth Watching: Lauren Tan on Why All Code Is Slop（2026-11-19）",
+    "url": "https://aiinteldesk.substack.com/p/worth-watching-lauren-tan-on-why"
+   },
+   {
+    "title": "BigGo Finance：11,000 Agent-Written PRs a Month, 0.5% Reverted（2026-11-14）",
+    "url": "https://finance.biggo.com/news/5a6129233f489c0e"
+   }
+  ],
+  "file": "20261130c.mp3",
+  "bytes": 4872193,
+  "duration_sec": 609
+ },
+ {
+  "id": "20261130d",
+  "number": 5,
+  "title": "EP5｜2026.11.30｜Lauren Tan 特別企劃（三）：跟一群有名字的 AI 同事上班，她怎麼決定什麼可以放手？",
+  "pub": "2026-11-30T18:30:00+08:00",
+  "description": "根據 2026 年 9 月 27 日 Behind the Craft 與 11 月 14 日 Lightcone 兩個節目的訪談：Lauren Tan 怎麼和幕僚長、私人助理、工程師等多個 AI 同事一起工作；訂機票這種大額支出，她仍要求 AI 先問她；信任要從觀察開始，一步步放手。\n也並陳她自己的提醒：排程成本、AI 審查 AI 可能失準、還非常早期，以及節目中對「睡一覺就有完美成果」的懷疑。\n最後整理給學校行政的三個建議。",
+  "verification": "查證說明：內容取自 Behind the Craft（2026-09-27，主持人 Peter Yang）與 Lightcone（2026-11-14，主持人 Garry Tan）兩集訪談的機器逐字稿（Real Alpha 網站整理），只採用逐字稿中可讀到的段落；逐字稿缺漏處（如「工程主管 AI」細節）與僅見於網站摘要的說法未採用。節目中一段對 AI 成果的懷疑，因逐字稿未標示說話者，未指名是誰所說。訪談內容屬當事人自述，無法獨立驗證。",
+  "sources": [
+   {
+    "title": "Real Alpha：Lightcone — The Rise Of AI Coworkers（2026-11-14）",
+    "url": "https://realalpha.app/v/y1-9yeYLJUo/"
+   },
+   {
+    "title": "Real Alpha：Behind the Craft — We Built Grok Bot. Here Are Our 14 Best Bots（2026-09-27）",
+    "url": "https://realalpha.app/v/xZ5TEaleUdg/"
+   },
+   {
+    "title": "YouTube：Lightcone — The Rise Of AI Coworkers",
+    "url": "https://www.youtube.com/watch?v=y1-9yeYLJUo"
+   },
+   {
+    "title": "YouTube：Behind the Craft — Peng Zheng & Lauren Tan",
+    "url": "https://www.youtube.com/watch?v=xZ5TEaleUdg"
+   }
+  ],
+  "file": "20261130d.mp3",
+  "bytes": 4160617,
+  "duration_sec": 520
+ },
+ {
+  "id": "20261201",
+  "number": 6,
+  "title": "EP6｜2026.12.01｜難題面前，AI 家教讓學生更拚、真人老師讓學生更安心：Cambridge 大學一百四十九位學生的實驗",
+  "pub": "2026-12-01T18:00:00+08:00",
+  "description": "英國 BBC 於 2026 年 11 月 28 日、Digital Trends 於 11 月 29 日報導，Cambridge 大學並於 11 月 30 日發布研究新聞：149 位 16～18 歲學生做超過 A Level 程度的數學難題，分別由真人老師、AI 家教 Khanmigo Lite 或自行上網協助。AI 組自評最努力，真人老師組覺得題目變簡單最多、壓力最低（有壓力比例 5.8%，AI 組 19.2%，上網組 32%）。\n也並陳不同觀點：研究規模小、未測學習成效；「更努力」可能是好事；Khan Academy 自稱持續改進；美國 Tennessee 州研究發現學生其實不太用 AI 家教。\n最後談對台灣補救教學、數位學習工具採購與家長的意義。",
+  "verification": "查證說明：研究的核心事實（149 位 16～18 歲學生、三組隨機分派、題目超過 A Level、AI 組自評努力較高、壓力比例 5.8%／19.2%／32%、刊於 British Journal of Educational Technology）由 Cambridge 大學官網研究新聞與教育學院頁面（一手來源）及 BBC（11/28）交叉確認；Digital Trends（11/29）獨立報導，確認樣本、分組、不給答案的設定與努力程度結果，並補充研究限制（單一學校、單一老師、未測答對率與學習成效）。BBC 稱真人組「解出更多題」，但 Digital Trends 指研究未測答對率、校方頁面只寫「嘗試題數較多」，稿中採保守的「嘗試題數較多」。Khan Academy 改進數據為其官方部落格自述（2026/5），稿中註明無法獨立驗證；Tennessee 州實驗依 Hechinger Report（2026/9）報導、Stanford 學者看法依 The 74 報導，均註明出處。未直接讀到論文全文（出版社網站無法連線）；僅有 AI 摘要的聚合網站（如 hn.today、superpowerdaily 等）未採用為依據。",
+  "sources": [
+   {
+    "title": "University of Cambridge：AI tutor kept students working on difficult maths – but real teachers made it feel easier（2026-11-30）",
+    "url": "https://www.cam.ac.uk/research/news/ai-tutor-kept-students-working-on-difficult-maths-but-real-teachers-made-it-feel-easier"
+   },
+   {
+    "title": "BBC：Human tutors beat AI at difficult maths teaching（2026-11-28）",
+    "url": "https://www.bbc.com/news/articles/c6pw47q19kngo"
+   },
+   {
+    "title": "Digital Trends：Human teachers beat AI tutors at helping students through difficult maths（2026-11-29）",
+    "url": "https://www.digitaltrends.com/computing/human-teachers-beat-ai-tutors/"
+   },
+   {
+    "title": "論文：British Journal of Educational Technology（DOI 10.1111/bjet.70100）",
+    "url": "https://doi.org/10.1111/bjet.70100"
+   },
+   {
+    "title": "Hechinger Report／KQED：Students Didn't Get Answers From Khanmigo. They Didn't Want Its Questions, Either（2026-09-21）",
+    "url": "https://www.kqed.org/mindshift/66662/students-didnt-get-answers-from-khanmigo-they-didnt-want-its-questions-either"
+   },
+   {
+    "title": "Khan Academy Blog：How Khan Academy Is Building a Better AI Tutor（2026-05-01）",
+    "url": "https://blog.khanacademy.org/how-khan-academy-is-building-a-better-ai-tutor-our-most-recent-learnings/"
+   }
+  ],
+  "file": "20261201.mp3",
+  "bytes": 5992115,
+  "duration_sec": 749
+ },
+ {
+  "id": "20261202b",
+  "number": 7,
+  "title": "EP7｜2026.12.02｜AI 兩強同一天喊踩煞車：Anthropic 延後新模型至少六週、OpenAI 主張替超級智慧設限，是真心還是策略？",
+  "pub": "2026-12-02T13:20:00+08:00",
+  "description": "2026 年 11 月 30 日（美國時間），Anthropic 執行長 Dario Amodei 發表長文〈We Must Pace the Frontier, Part 2〉，宣布下一代模型預訓練延後至少六週（11 月延到明年 1 月），調動上百位技術人員轉做安全，並提出五項聯邦立法原則，包括 60～90 天的「自我改進速限」。同一天，OpenAI 的 Sam Altman 與 Greg Brockman 也發文主張替超級智慧設下限制。\n本集並陳批評：Center for AI Safety 聯署聲明（11/18）指 Anthropic 說一套做一套；METR 評估 Anthropic 研發速度約為一年前兩倍（AP 11/5）；分析師與前官員質疑這是講給投資人聽、替大公司築護城河、稽核規則自己訂。\n最後談對台灣學校導入 AI 工具的三點啟示：先評估再上線、不只聽廠商自評、留給人看懂的緩衝期。本集整理工具包含 Anthropic 的 Claude。",
+  "verification": "查證說明：主軸事實（11/30 發文、預訓練延後至少六週由 11 月延至 1 月、非因安全事故、可能再延、數十人轉調且將再調 100 多人、修復逾 18,000 個資安問題、自訂 14 天規則、五項立法原則含 60～90 天等待期）由 Amodei 原文（一手來源）確認，並經財星雜誌（Fortune，11/30）與 The Next Web（11/30）兩家獨立媒體一致報導；OpenAI 同日發文及內容由 OpenAI 官網原文確認，Insurance Journal（12/1）亦報導兩家同日發文。股價漲幅兩家說法不同（Fortune：開盤約 7%；Insurance Journal：當日逾 10%），稿中並列並註明出處。Google DeepMind 負責人談自我改進一事為 The Next Web 轉述 Financial Times，稿中註明出處；Amodei 支持三項晶片出口管制法案依 Insurance Journal 報導並與原文提及 MATCH 等法案相符。批評部分：CAIS 聲明依 The Next Web（11/19）、METR 評估依美聯社（11/5）、Rolfes 與 Stosz 看法依美聯社（9/27）、Albergotti 評論依 Semafor（9/16），皆在稿中註明出處；抗議與研究人員離職依 Fortune。刻意排除：加密貨幣新聞站轉載的創投人士批評（原始出處非主流媒體且無直接引言）、各類 AI 摘要聚合站與內容農場（如 newsy-today、que.com 等），以及週末流傳的「AI 破解加密」傳言（未獲證實，與本集主軸無關）。TechCrunch 原文無法連線讀取，未採用。",
+  "sources": [
+   {
+    "title": "Dario Amodei：We Must Pace the Frontier, Part 2（2026-11-30）",
+    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+   },
+   {
+    "title": "OpenAI：People must remain in control of the future（2026-11-30）",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+   },
+   {
+    "title": "Fortune：Anthropic delays next AI model for safety, shares rise（2026-11-30）",
+    "url": "https://fortune.com/2026/11/30/anthropic-delays-next-ai-model-safety-shares-rise-dario-amodei/"
+   },
+   {
+    "title": "The Next Web：Anthropic delays its next model and asks Congress for an AI speed limit（2026-11-30）",
+    "url": "https://thenextweb.com/news/anthropic-next-model-delay-amodei-speed-limit-congress"
+   },
+   {
+    "title": "Insurance Journal：Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems（2026-12-01）",
+    "url": "https://www.insurancejournal.com/news/national/2026/12/01/893999.htm"
+   },
+   {
+    "title": "AP：Anthropic and OpenAI sound the alarm on AI safety — and seek to shape how it's controlled（2026-09-27）",
+    "url": "https://www.hawaiinewsnow.com/2026/09/27/anthropic-openai-sound-alarm-ai-safety-seek-shape-how-its-controlled/"
+   }
+  ],
+  "file": "20261202b.mp3",
+  "bytes": 6427107,
+  "duration_sec": 536
+ },
+ {
+  "id": "20261203",
+  "number": 8,
+  "title": "EP8｜2026.12.03｜微軟 AI 掌門人畫兩條紅線：管不住的 AI 不要做、別讓 AI 以為自己有感覺，還點名 Anthropic「非常危險」",
+  "pub": "2026-12-03T06:00:00+08:00",
+  "description": "2026 年 12 月 1 日，微軟 AI 執行長 Mustafa Suleyman 接連在 The Axios Show（主持人 Ina Fried）與 Forward Future（主持人 Matthew Berman）兩段專訪中表示：「如果沒辦法讓它對齊，就不應該做」，主張先圍堵、再對齊，模型上線前要由技術型監管單位測試，並說 AI 協助研發下一代 AI 的循環「絕對已經開始」。\n他也批評 Anthropic 照顧 Claude「福祉」的做法（憲法中的道德地位不確定、可當良心拒絕者、Opus 3 退役訪談、11/12 起禁止持續辱罵 Claude 的使用政策）「完全誤入歧途、非常危險」，認為會讓 AI 更難控制。本集並陳 Anthropic 的立場：從未宣稱 Claude 有意識，而是在不確定下採取預防措施；並提到 Suleyman 本身是競爭對手、開源社群對其開放權重主張的批評，以及他承認未來五到十年貧富差距可能惡化。\n最後談對學校的三點啟示：導入 AI 先確認關得住（權限、停用、紀錄）、教孩子分辨 AI 很會說話不等於有人在乎、要求第三方檢驗。本集整理工具包含 Anthropic 的 Claude。",
+  "verification": "查證說明：主軸內容直接取自兩段一手影片的字幕逐字稿——Axios 官方 YouTube 頻道的 The Axios Show 專訪（Axios 網站 12/1 刊出、YouTube 12/2 上架）與 Forward Future／Matthew Berman 公開版訪談（YouTube 標示 12/1；另有 11 月下旬的頻道會員搶先版），「If we can't align it, we should not build it」「Not while I'm around」「completely misguided／very dangerous」「seeing demons in the models」「10 times harder to turn off」等引言均與逐字稿核對無誤。主軸事實經 Business Insider（12/1，經 AOL 轉載）、The Next Web（12/2）、Windows Latest（12/2）三家獨立媒體一致報導。Anthropic 一方的說法以一手來源核對：Claude 憲法原文（道德地位「deeply uncertain」、可作為 conscientious objector、提及 compensation 與 consent、退役訪談承諾）；11/12 生效的使用政策依 The Register（10/9）報導，並與 Business Insider、Windows Latest 描述一致。Suleyman 9/18 的 Project Syndicate 評論以原文確認。單一來源者在稿中註明出處：微軟與 OpenAI 已公開能力指標一事為 Suleyman 本人說法；網友對開放權重的批評依 Windows Latest 整理；Amanda Askell 的說法依 Business Insider。刻意排除：訪談中提到但未另行查證的事件（Hugging Face 事件、PHP 漏洞修補、Nvidia 執行長去留）不在稿中陳述；加密貨幣新聞站、AI 摘要聚合站與內容農場（如 newsy-today、archynewsy、world-today-journal、cryptopolitan、coinotag 等）的轉述不採用；Axios 網站文字頁因安全驗證無法讀取，改以 Axios 官方影片逐字稿為準。",
+  "sources": [
+   {
+    "title": "The Axios Show：Microsoft AI CEO Mustafa Suleyman（YouTube，2026-12-02 上架）",
+    "url": "https://www.youtube.com/watch?v=-IHgoWzVN2U"
+   },
+   {
+    "title": "Forward Future：Microsoft AI Chief: AI Self-Improvement, Anthropic Competition, Risks, and more（2026-12-01）",
+    "url": "https://www.youtube.com/watch?v=DWQWq-mfA7Q"
+   },
+   {
+    "title": "Business Insider（AOL 轉載）：Microsoft's AI CEO says Anthropic's efforts to protect Claude's feelings are 'very dangerous'（2026-12-01）",
+    "url": "https://www.aol.com/articles/microsoft-ai-ceo-says-anthropic-051101000.html"
+   },
+   {
+    "title": "The Next Web：Microsoft's Suleyman calls Anthropic's Claude welfare work 'very dangerous'（2026-12-02）",
+    "url": "https://thenextweb.com/news/suleyman-anthropic-claude-welfare-very-dangerous"
+   },
+   {
+    "title": "Anthropic：Claude's Constitution",
+    "url": "https://www.anthropic.com/constitution"
+   },
+   {
+    "title": "The Register：Anthropic asks users to stop being mean to Claude（2026-10-09）",
+    "url": "https://www.theregister.com/ai-and-ml/2026/10/09/anthropic-asks-users-to-stop-being-mean-to-claude/5302218"
+   }
+  ],
+  "file": "20261203.mp3",
+  "bytes": 8526098,
+  "duration_sec": 710
+ },
+ {
+  "id": "20261204",
+  "number": 9,
+  "title": "EP9｜2026.12.04｜微軟邀請六萬人離職、美國員工十二月九日截止：微軟說跟 AI 無關，Nadella 卻說人人都將管理 AI；李開復則說，四成「非常保守」",
+  "pub": "2026-12-04T06:00:00+08:00",
+  "description": "2026 年 10 月 26 日，微軟人力長 Amy Coleman 宣布「自願離職方案」，約 6 萬名員工（約占全球 22.3 萬人的 27%，涵蓋美國、英國、加拿大、印度）符合資格；非美國員工 12 月 1 日截止，美國員工 12 月 9 日截止，接受者 12 月 31 日離開。據 CNBC，微軟預期接受者不到 5%（不到三千人）；4 月的提前退休方案則約三成符合資格者接受。\n微軟否認此方案由 AI 造成；執行長 Nadella 11 月中旬在 DealBook 高峰會說，採自願方式是為了讓人有主導權，並預測未來每位用電腦工作的人都會變成管理 AI 代理人的人；Gartner 認為是把人才與資金導向 AI，The Register 則暗示偏向成本考量。\n另依 Fortune 報導（單一來源，本集明講），李開復 12 月 2 日在澳門 Brainstorm Tech International 的預錄訪談中表示，他 2019 年預測的「十五年內取代全球約四成工作」現在看來「非常保守」，並強調 AI 無法負責，重要工作必須有人監督；麥肯錫九月報告（經 Fortune 引述）則估計美國 2035 年前新增約 4,100 萬個工作、被取代約 3,600 萬個，但被取代者僅約七分之一能順利轉職。最後談對學校行政的三點啟示：重新設計職務、簽章與責任留在人身上、顧及同仁的焦慮。",
+  "verification": "查證說明：微軟離職方案的主軸事實（10/26 公布、約六萬人、美英加印、副總裁以下、各部門自行決定是否參加、條件近似標準資遣、微軟否認與 AI 有關、4 月提前退休方案、七月裁員約 4,800 人、六月底員工約 22.3 萬人）經三家彼此獨立的媒體一致報導：The Register（10/26）、KUOW／OPB（10/26–27）、CNBC（10/26 與 12/3，經 StockAnalysis 12/3 整理引用）；GeekWire 的內容亦經上述報導引用。12/9 美國員工截止、不到 5% 預期接受率、各部門名單與 Gartner 評論、Amy Coleman 「補人或重新設計職務」的說法，來源為 CNBC 12/3 報導，本次因 CNBC 頁面無法直接開啟，改依 StockAnalysis 對該報導的整理，屬二手引用，稿中均註明「根據 CNBC」。Nadella 在 DealBook 的說法依 Moneywise（Yahoo Finance 11/20 轉載，引用 TechCrunch 11/18）報導，未能直接查看影片，稿中註明出處。李開復的說法目前只有 Fortune（12/2）一家原創報導，其他網站皆為轉載或聚合摘要，且找不到完整影片，因此在稿中明講「只有 Fortune 報導、請當成轉述」；麥肯錫數據亦是經 Fortune 引述，未直接核對原報告。刻意排除：內容聚合與轉載站、加密貨幣與股市分析站的評論，以及任何股價或投資判斷。",
+  "sources": [
+   {
+    "title": "The Register：Microsoft offers parachutes to 60K employees（2026-10-26）",
+    "url": "https://theregister.com/cxo/2026/10/26/microsoft-offers-parachutes-to-60k-employees-if-they-jump-by-the-end-of-the-year/5305538"
+   },
+   {
+    "title": "KUOW／OPB：Microsoft offers voluntary buyouts to a quarter of its workforce（2026-10-27）",
+    "url": "https://www.opb.org/article/2026/10/27/microsoft-offers-voluntary-buyouts-to-quarter-of-its-workforce/"
+   },
+   {
+    "title": "StockAnalysis（整理 CNBC 12/3 報導）：Microsoft's buyout offer closes December 9 in the US（2026-12-03）",
+    "url": "https://stockanalysis.com/news/microsoft-buyout-offer-deadline-60000-employees/"
+   },
+   {
+    "title": "Moneywise／Yahoo Finance：Microsoft CEO explains why the company asked 60K workers to quit（2026-11-20）",
+    "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-explains-why-company-100000431.html"
+   },
+   {
+    "title": "Fortune：Kai-Fu Lee now thinks AI will take far more than 40% of jobs（2026-12-02）",
+    "url": "https://fortune.com/2026/12/02/kai-fu-lee-ai-take-more-than-40-percent-of-jobs/"
+   }
+  ],
+  "file": "20261204.mp3",
+  "bytes": 7924864,
+  "duration_sec": 660
+ },
+ {
+  "id": "20261205",
+  "number": 10,
+  "title": "EP10｜2026.12.05｜Amazon 下架大部分兒童 AI 玩具、賣家須先通過核准：五款受測玩具全數未過關，但 PIRG 說這離系統性解方還很遠",
+  "pub": "2026-12-05T06:00:00+08:00",
+  "description": "2026 年 12 月 2 日，兒童權益團體 Fairplay 表示，Amazon 已下架大部分賣給兒童的 AI 聊天玩具；Amazon 並表示，賣家今後須事先通過核准、符合額外的安全與隱私要求（The Next Web 12/2、Malwarebytes 12/4、ConsumerAffairs 12/4）。\n背景是 Common Sense Media 旗下 Youth AI Safety Institute 11 月 24 日公布的測試：五款在 Amazon 販售的 AI 玩具、六百多次對話，全數未通過安全檢查，Amazon 五天內全數下架；US PIRG 也測出兩款玩具防護失靈，11 月 23 日更有 150 個以上團體與專家聯名要求 Amazon 與 eBay 暫停銷售。\n不同看法：PIRG 說下架是好的一步，但遠非系統性解方；Malwarebytes 指出核准制不等於安全保證；紐約州 11 月 24 日則簽署五年禁令。最後談對學校的三點想法：家長溝通、採購規格與驗收、別把通路核准當成安全認證。",
+  "verification": "查證說明：Amazon 下架與核准制的主軸事實，經 Fairplay 12/2 說法（經 Malwarebytes、ConsumerAffairs、Data Phoenix 轉述）、The Next Web（12/2，引述 Amazon 向 Mashable 的證實）、PIRG 新聞稿三方一致；Common Sense Media 的測試結果以其自家文章（12/3）為一手來源，並與 Data Phoenix（12/3）、ConsumerAffairs（12/4）交叉確認五款玩具、六百次對話與五天內下架；紐約五年禁令以州長辦公室新聞稿確認（11/24 簽署、九十天後生效）。單一來源的說法（加州類似法律一月生效、家長調查比例、各玩具的個別回應細節）在稿中明講出處或請聽眾當參考。Amazon 的詳細規則（生效日期、執行方式）未見其公開政策全文，僅來自媒體整理，稿中已說明。本次無法直接開啟 The Verge、NBC News、Mashable、Fairplay 原文與 Data Phoenix 以外的部分頁面（Quartz 無法讀取），屬二手引用。11 月 23 日聯名信團體數，各報有「150 個以上」「155 個以上」兩種寫法，稿中採保守的「一百五十個以上」。未找到玩具業者的公開回應，稿中已註明。Data Phoenix 原文：https://dataphoenix.info/news/amazon-ai-enabled-toy-preapproval 。刻意排除：內容聚合站、廣告導購與投資財經站的評論。",
+  "sources": [
+   {
+    "title": "Common Sense Media：These AI toys are no Care Bears（2026-12-03）",
+    "url": "https://commonsenseorg.substack.com/p/these-ai-toys-are-no-care-bears"
+   },
+   {
+    "title": "US PIRG Education Fund：Major retailers to stop sales of problematic AI toys",
+    "url": "https://pirg.org/edfund/media-center/retailers-stop-ai-toy-sales/"
+   },
+   {
+    "title": "The Next Web：Amazon removes AI toys from unapproved brands after safety tests（2026-12-02）",
+    "url": "https://thenextweb.com/news/amazon-removes-ai-toys-unapproved-brands-safety"
+   },
+   {
+    "title": "ConsumerAffairs：Amazon pulls most children's AI toys and tightens rules for sellers（2026-12-04）",
+    "url": "https://www.consumeraffairs.com/news/amazon-pulls-most-childrens-ai-toys-and-tightens-rules-for-sellers-120426.html"
+   },
+   {
+    "title": "Malwarebytes：Amazon cracks down on kids' AI toys（2026-12-04）",
+    "url": "https://www.malwarebytes.com/blog/ai/2026/12/sex-drugs-and-knives-amazon-cracks-down-on-kids-ai-toys"
+   },
+   {
+    "title": "紐約州政府：Governor Hochul signs five-year ban on AI chatbot toys（2026-11-24）",
+    "url": "https://governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
+   }
+  ],
+  "file": "20261205.mp3",
+  "bytes": 7803238,
+  "duration_sec": 650
+ },
+ {
+  "id": "20261206",
+  "number": 11,
+  "title": "EP11｜2026.12.06｜Sanders 在參議院宣告 AI 是「國家緊急狀態」，但他沒有這個法定權力：支持者引專家警告，批評者說會讓美國落後",
+  "pub": "2026-12-06T06:00:00+08:00",
+  "description": "2026 年 12 月 2 日（星期三），美國參議員 Bernie Sanders 在參議院議場演說，呼籲國會把 AI 當成「國家緊急狀態」、採取「立即而大膽的行動」（Al Jazeera、Fortune、Newsweek 12/2）。但依 Fortune 報導，只有總統能依國家緊急狀態法正式宣告，這次演說後也沒有表決。\n背景是他與眾議員 Greg Casar 九月提出的「禁止人工超級智慧法案」：永久禁止超級智慧、暫停最先進 AI 直到聯邦訂出安全規則、須經聯邦核准才能上線（PBS 轉載美聯社）。\n不同看法：ITIF 的 Daniel Castro 與 Gary Marcus 擔心美國落後、範圍過廣（Fox News 9 月）；川普政府不傾向制定 AI 專屬法規（Al Jazeera）；Boston College 學者 Aleksandar Tomic 說只有美國放慢未必擋得住發展。最後談對學校的三點想法：分清「呼籲」與「規定」、面對家長的 AI 焦慮、把資料處理寫進採購規格。本集整理工具包含 Anthropic 的 Claude，而 Anthropic 執行長 Dario Amodei 被 Sanders 引用，請自行判斷。",
+  "verification": "查證說明：Sanders 於 12 月 2 日在參議院演說、稱 AI 為「國家緊急狀態」並要求國會「立即而大膽的行動」，經 Al Jazeera、Fortune、Newsweek 三家各自撰稿的當日報導一致，Common Dreams 亦同；「寧可安全，也不要事後後悔」經 Newsweek 與 Common Dreams 一致。單一來源（稿中已明講出處）：只有總統能正式宣告、演說後無表決、法案卡在商業委員會、明年一月再提（Fortune）；核武比喻、玩具比喻、每年發一千美元（Fortune）；Gallup 百分之七十（Newsweek）；Economist／YouGov 與南加大民調（Al Jazeera 轉述，未見原始問卷）；Tomic 的說法（Al Jazeera）；批評者 Castro、Marcus、Hizkias 的說法來自福斯新聞 9 月報導，不是針對 12 月演說的回應。法案內容引自 PBS 轉載的美聯社 9 月報導；福斯新聞與 PBS 對法案提出日期的敘述不一致，稿中只說「九月」。本次無法直接開啟 Sanders 12 月 2 日演說的原始影片或逐字稿，也未能開啟 Axios 原文；國會紀錄所見只是今年 2 月另一場演說，未使用。未找到白宮或 AI 公司對這場演說的直接回應。刻意排除：聚合站、財經投資站與無作者的轉載文章。",
+  "sources": [
+   {
+    "title": "Al Jazeera：Bernie Sanders calls AI a national emergency, urges bold action（2026-12-02）",
+    "url": "https://aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action"
+   },
+   {
+    "title": "Fortune：Bernie Sanders declared AI a national emergency（2026-12-02）",
+    "url": "https://fortune.com/2026/12/02/bernie-sanders-declared-ai-a-national-emergency-preview-of-what-democrats-plan-for-2027/"
+   },
+   {
+    "title": "Newsweek：Bernie Sanders declares national emergency over AI（2026-12-02）",
+    "url": "https://newsweek.com/bernie-sanders-declares-national-emergency-over-ai-demands-ban-12788176"
+   },
+   {
+    "title": "Common Dreams：Sanders AI national emergency（2026-12-02）",
+    "url": "https://www.commondreams.org/news/sanders-ai-national-emergency"
+   },
+   {
+    "title": "PBS／美聯社：Sen. Bernie Sanders unveils bill to ban artificial superintelligence and create Department of AI",
+    "url": "https://pbs.org/newshour/politics/sen-bernie-sanders-unveils-bill-to-ban-artificial-superintelligence-and-create-department-of-ai"
+   },
+   {
+    "title": "Fox News：China on the AI march: AI giants sound alarm（2026-09-06）",
+    "url": "https://www.foxnews.com/politics/sanders-pushes-death-penalty-crucial-us-industry-critics-advantage-foreign-adversaries"
+   }
+  ],
+  "file": "20261206.mp3",
+  "bytes": 6646849,
+  "duration_sec": 554
+ },
+ {
+  "id": "20261207",
+  "number": 12,
+  "title": "EP12｜2026.12.07｜兩家 AI 公司說 AI 找到了加密數學的弱點：美國 NSA 呼籲立刻改用抗量子加密，但細節沒公開、外界無法驗證",
+  "pub": "2026-12-07T06:00:00+08:00",
+  "description": "十二月二日，美國國家安全局（NSA）要求國家安全系統加快改用抗量子加密，並提到前沿 AI 公司最近揭露的發現；同一天，Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracle 九家公司發表聯合聲明支持。十二月五日，Anthropic 與 OpenAI 聯合聲明，說測試模型時發現密碼學上的數學弱點，已通報美國政府，並把自家系統的轉換提前到二〇二七年上半年。\n\n這一集整理官方與公司的說法，也整理「細節未公開、外界無法獨立驗證」「不代表加密一夜被破解」「有密碼學家推測更嚴重」等不同聲音，最後談對學校資料保存與採購的意義（個人想法，非法律意見）。\n\n揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而 Anthropic 正是本集主角之一，請讀者自行判斷。",
+  "verification": "一手來源：九家公司聯合聲明（OpenAI 官網頁面，十二月二日）確認存在。主軸事實（NSA 十二月二日通告、九家公司聯合聲明、十二月五日 Anthropic 與 OpenAI 聯合聲明、二〇二七年上半年完成自家遷移、不是立即威脅）經 Al Jazeera（引述美聯社與路透社）、Fox Business、CSO Online、MacRumors 等彼此獨立的報導交叉一致。單一來源：Filippo Valsorda 的推測（僅 CSO Online 轉述，NSA 未證實，稿中已標明為個人解讀）、UCSD Daniele Micciancio 與英國 NCSC 的說法（僅 Al Jazeera）、Huntress 與 Exabeam 的評論（僅 CSO Online），稿中均講明出處。未能取得：弱點的技術細節（公司刻意未公開）、NSA 原始通告全文，因此沒有任何報導能獨立驗證弱點本身。刻意排除：無作者的內容農場轉載與加密貨幣站轉載、只有標題的聚合頁。BleepingComputer 與 CNBC 頁面無法讀取，未引用其內文。",
+  "sources": [
+   {
+    "title": "Al Jazeera：OpenAI, Anthropic say speeding up efforts to upgrade encryption systems（2026-12-06）",
+    "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems"
+   },
+   {
+    "title": "Fox Business：OpenAI, Anthropic accelerate encryption overhaul to 2027（2026-12-06）",
+    "url": "https://www.foxbusiness.com/fox-news-tech/openai-anthropic-accelerate-encryption-overhaul-2027-ai-models-uncover-security-flaws"
+   },
+   {
+    "title": "CSO Online：NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs（2026-12-03）",
+    "url": "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html"
+   },
+   {
+    "title": "MacRumors：Apple Backs US Warning Over AI Threat to Encryption（2026-12-03）",
+    "url": "https://www.macrumors.com/2026/12/03/apple-backs-warning-ai-threat-encryption/"
+   },
+   {
+    "title": "Al Jazeera：Tech giants sound alarm over AI threat to encryption（2026-12-04）",
+    "url": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know"
+   },
+   {
+    "title": "OpenAI：Joint statement on post-quantum cryptography（2026-12-02）",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+   }
+  ],
+  "file": "20261207.mp3",
+  "bytes": 7254040,
+  "duration_sec": 604
+ },
+ {
+  "id": "20261208",
+  "number": 13,
+  "title": "EP13｜2026.12.08｜Claude 新版專案：交代一次，AI 分頭做——怎麼開始、學校行政怎麼用、限制在哪（附一位作者的十分鐘實測）",
+  "pub": "2026-12-08T06:00:00+08:00",
+  "description": "十一月三十日，Anthropic 公布 Claude 專案功能改版（測試版）：每個新專案有一個「協調員」主聊天室，你交代一次，Claude 把工作拆成好幾條工作線同時進行。十二月七日，作者 Michael MacLennan 發表初步實測，三件互不相關的工作約十分鐘一起回來。\n\n這一集是新方向的第一集：講怎麼開始、怎麼寫專案說明、學校行政怎麼用（製作人的想法，非官方做法），也講限制：額度用得更快、專案不能分享、部分組織不能用、不要貼入學生個資或未去識別的公文。Team 方案預設開啟日，官方公告寫十二月九日，最新說明文件寫十二月十七日，兩者並陳，請管理者看組織設定。沒有查台灣法規。\n\n揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而本集談的正是 Anthropic 的產品，請讀者自行判斷。",
+  "verification": "一手來源：Anthropic 公告（claude.com，十一月三十日）、Claude 說明中心「Turn on the new version of projects」、Claude Code 文件「Let Claude coordinate ongoing work with Projects」，三份官方頁面對功能、設定與限制的描述一致。日期矛盾：公告與第三方皆寫 Team 預設十二月九日，說明中心（標示本週更新）寫十二月十七日，稿中兩者並陳。使用者實測為單一獨立來源（Comms With AI 的 Michael MacLennan，十二月七日，自述「第一眼」、未完成），稿中明講是初步經驗。新建專案欄位與專案說明上限（一萬六千字元）來自 Claude Code 文件，該文件偏 Code 分頁情境。二手參考（clauding.de、kju.ai、tutkit.com）只用於交叉確認，其中 kju.ai 自稱銷售培訓，非中立。claude.com 更新日誌頁本次無法直接開啟，改以第三方彙整頁輔助確認日期。學校行政的例子是製作人的建議，非官方做法。未查台灣法規。",
+  "sources": [
+   {
+    "title": "Anthropic：Claude projects now in beta on Team and Enterprise plans（2026-11-30）",
+    "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+   },
+   {
+    "title": "Claude 說明中心：Turn on the new version of projects for your Team or Enterprise organization",
+    "url": "https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization"
+   },
+   {
+    "title": "Claude Code 文件：Let Claude coordinate ongoing work with Projects",
+    "url": "https://code.claude.com/docs/en/claude-projects"
+   },
+   {
+    "title": "Comms With AI（Michael MacLennan）：Claude Projects coordinator: first look for comms teams（2026-12-07）",
+    "url": "https://www.commswith.ai/applied/claude-projects-coordinator-first-look/"
+   }
+  ],
+  "file": "20261208.mp3",
+  "bytes": 8063104,
+  "duration_sec": 672,
+  "cover": "covers/20261208.jpg"
+ },
+ {
+  "id": "20261209",
+  "number": 14,
+  "title": "EP14｜2026.12.09｜Claude Design 搬進 Claude：怎麼用它做文宣與簡報、學校行政怎麼用，以及十二月十四日前要搬家的五件事",
+  "pub": "2026-12-09T06:00:00+08:00",
+  "description": "十二月一日，Anthropic 在更新日誌公布：Claude Design（視覺設計工具）已搬進 Claude，成為「成果」的一種類型，免費到企業方案都有；獨立網站 claude.ai/design 於十二月十四日關閉。\n這一集講它是什麼、官方列的六個上手步驟、學校行政可以怎麼用（製作人的想法，非官方做法：活動文宣、說明會簡報、宣導影片的前置草圖），以及限制與隱私（額度與其他功能共用、沒有版本紀錄、不要放學生個資與未去識別的公文）。也整理十二月十四日前搬家或下載的重點：只有擁有者能搬、搬了不能復原、對話與留言不會跟著搬。\n不同看法：第三方文章提到的批評沒有標明出處，只當參考；沒有查台灣法規。\n揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而本集談的正是 Anthropic 的產品，請讀者自行判斷。",
+  "verification": "一手來源：Anthropic 更新日誌「Claude Design has moved into Claude」（十二月一日）、Claude 說明中心「Get started with Claude Design」與「Move from standalone Claude Design to Claude」，三份官方頁面對功能、方案、步驟、限制與十二月十四日關閉的描述一致；功能名稱、輸出格式、搬家步驟與限制皆取自這三份頁面，找不到的不寫。二手來源（只用於交叉確認）：Wmedia（無署名，標示十一月十五日，說明搬家步驟與十二月十四日關閉，一致）；Strategized.ai 的 Michael Robichaud（十二月四日，自家行銷文章，非中立，稿中已講明）；blog.mean.ceo（十二月四日，列出未標明出處的批評如無 Figma 原生匯出、用量上限緊，稿中只當參考、未查證）。單一來源：Wmedia 提到的「帳號沒有 Design 類型時得到一般頁面」只是一次測試，且可能是搬家前的情況。沒有找到具名使用者的完整工作流程，所以本集是功能教學型。學校行政的例子是製作人的建議，非官方做法。未查台灣法規；未能直接開啟 claude.com 的更新日誌總頁，改讀該則更新日誌的獨立頁面。刻意排除：聚合站與無法確認內容的頁面。",
+  "sources": [
+   {
+    "title": "Anthropic：Claude Design has moved into Claude（更新日誌，2026-12-01）",
+    "url": "https://claude.com/changelog/claude-design-has-moved-into-claude"
+   },
+   {
+    "title": "Claude 說明中心：Get started with Claude Design",
+    "url": "https://support.claude.com/en/articles/14604416-get-started-with-claude-design"
+   },
+   {
+    "title": "Claude 說明中心：Move from standalone Claude Design to Claude",
+    "url": "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude"
+   },
+   {
+    "title": "Wmedia：Claude Design is shutting down: how to keep using it from Claude Code（標示 2026-11-15）",
+    "url": "https://wmedia.es/en/tips/claude-code-claude-design-shutting-down"
+   },
+   {
+    "title": "Strategized.ai（Michael Robichaud）：Claude Design Moves Into Claude（2026-12-04，自家行銷文章）",
+    "url": "https://strategized.ai/blog/claude-design-moves-into-claude-small-business/"
+   },
+   {
+    "title": "mean.ceo：Claude Design News（2026-12-04）",
+    "url": "https://blog.mean.ceo/claude-design-news-december-2026/"
+   }
+  ],
+  "file": "20261209.mp3",
+  "bytes": 7865932,
+  "duration_sec": 655,
+  "cover": "covers/20261209.jpg"
+ },
+ {
+  "id": "20261210",
+  "number": 15,
+  "title": "EP15｜2026.12.10｜Claude 成果可以安裝成電腦小程式：怎麼做、學校行政怎麼用，以及哪些權限不能亂給",
+  "pub": "2026-12-10T06:00:00+08:00",
+  "description": "十一月二十四日，Anthropic 在官方文章宣布：Claude 桌面版（Mac 與 Windows）新增測試版功能「Install as app」，可以把對話裡做出的成果（Artifacts）安裝成電腦上有自己圖示與視窗的小程式。\n這一集講它是什麼、官方說明中心列的安裝步驟、五種權限（尤其是最高的「完整存取」可以執行程式、修改與刪除檔案）、學校行政可以怎麼用（製作人的想法，非官方做法：會議計時器、案件倒數提醒、活動檢核清單），以及限制與隱私：用量計入方案額度、要連網登入、範本類成果不能安裝、Anthropic 不審查小程式、教育與 K-12 組織可能沒有完整存取，不要放學生個資與未去識別的公文。\n不同看法：外部載入的程式碼可不經新提示改變、完整存取沒有逐項確認；很多需求用手機鬧鐘或行事曆就夠。沒有查台灣法規。\n揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而本集談的正是 Anthropic 的產品，請讀者自行判斷。",
+  "verification": "一手來源：Anthropic 官方文章「Turn artifacts into Mac and Windows apps」（claude.com，十一月二十四日）與 Claude 說明中心「Install an artifact as an app」兩份官方頁面，對功能、安裝步驟、五種權限、權限只適用單一版本、不審查小程式、不可安裝的成果類型與用量計算的描述一致；功能名稱、選單名稱、權限名稱與限制都取自這兩份頁面，找不到的不寫。二手來源（只用於交叉確認）：MacRumors（十一月二十五日）與官方一致；Neowin（無日期）與官方一致；BetaNews（署名不明確）寫推出為分批、Free 稍後，與說明中心寫的「Free 到 Enterprise 皆為測試版」略有出入，稿中兩者並陳；DEV Community 作者 kargatharaaakash 的教學，其「請 Claude 把程式碼寫在小程式內」是作者個人建議，稿中已註明。單一來源或找不到：小程式輸入的資料存在哪裡，官方文件找不到說明，稿中明講並建議不放敏感資料。沒有找到具名使用者的完整工作流程，所以本集是功能教學型。學校行政的例子與「動檔案的工具可能需要最高權限」的推測是製作人的想法，非官方做法。未查台灣法規；claude.com 更新日誌總頁無法直接開啟，改以第三方彙整頁輔助確認日期。刻意排除：聚合站與無法確認內容的頁面。",
+  "sources": [
+   {
+    "title": "Anthropic：Turn artifacts into Mac and Windows apps（2026-11-24）",
+    "url": "https://claude.com/resources/articles/install-as-app"
+   },
+   {
+    "title": "Claude 說明中心：Install an artifact as an app",
+    "url": "https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app"
+   },
+   {
+    "title": "MacRumors：Claude Now Lets You Install Artifacts as Desktop Apps（2026-11-25）",
+    "url": "https://www.macrumors.com/2026/11/25/claude-install-artifacts-desktop-apps/"
+   },
+   {
+    "title": "BetaNews：Claude artifacts can now install as Mac and Windows apps",
+    "url": "https://betanews.com/article/claude-artifacts-mac-windows-apps/"
+   },
+   {
+    "title": "Neowin：Anthropic now allows users to convert their Claude artifacts as Mac and Windows apps",
+    "url": "https://www.neowin.net/news/anthropic-now-allows-users-to-convert-their-claude-artifacts-as-mac-and-windows-apps/"
+   },
+   {
+    "title": "DEV Community：How to turn a Claude artifact into a Mac or Windows app, and lock down its permissions",
+    "url": "https://dev.to/kargatharaaakash/how-to-turn-a-claude-artifact-into-a-mac-or-windows-app-and-lock-down-its-permissions-4fb0"
+   }
+  ],
+  "file": "20261210.mp3",
+  "bytes": 9248018,
+  "duration_sec": 771,
+  "cover": "covers/20261210.jpg"
+ },
+ {
+  "id": "20261211",
+  "number": 16,
+  "title": "EP16｜2026.12.11｜別人做好的 Claude 小工具，一鍵變成你的：Explore 頁面怎麼用、學校行政怎麼借力，以及複本帶資料的風險",
+  "pub": "2026-12-11T06:00:00+08:00",
+  "description": "十二月九日，Anthropic 在官方文章宣布 Claude 新增 Explore 頁面（測試版，網頁與桌面版）：可以找到別人分享的 Artifact，按「Make your own」得到私人複本，再請 Claude 改成自己的版本。\n這一集講它是什麼、官方列的使用步驟、Team 與 Enterprise 的公司頁面與管理設定（Team 預設開、Enterprise 預設關）、學校行政可以怎麼借力（製作人的想法，非官方做法：設備清點表、報修登記、新人上手），以及限制與隱私：複本可能帶著原本的檔案與已儲存資料、Anthropic 未逐一驗證成果、公開頁面在歐盟與英國不可用、教育與 K-12 組織可能沒有標籤與推薦，不要放學生個資與未去識別的公文。\n不同看法：多數報導照官方說法整理、沒有獨立評測；共用雲端硬碟放範本資料夾也能達到類似效果。沒有查台灣法規。\n揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而本集談的正是 Anthropic 的產品，請讀者自行判斷。",
+  "verification": "一手來源：Anthropic 官方文章「Find and build on artifacts your coworkers share」（claude.com，十二月九日）與 Claude 說明中心「Artifacts admin guide for Team and Enterprise plans」。功能名稱、側邊欄 Explore、Make your own、Show on Explore、Team 預設開與 Enterprise 預設關、HIPAA 與歐盟英國限制、複本可能帶原檔案與已儲存資料、公開頁面複本不帶資料、Anthropic 未驗證成果、管理員置頂、Ultra 使用者名稱不可更改，皆取自官方文章，並與 TestingCatalog（十二月十日）一致；教育與 K-12 組織可能沒有標籤與推薦取自官方管理員指南。單一來源：「Claude 每日推薦計入用量、可關閉」只見於 Android Authority 轉述，官方文章未提，稿中已明講。二手報導沒有獨立批評或評測，稿中已明說。Digital Trends 頁面無法開啟，未採用；TechGenyz 只轉述 Android Authority，僅供參考。沒有找到具名使用者的完整工作流程，所以本集是功能教學型。學校行政用法與管理建議是製作人的想法，非官方做法。未查台灣法規。",
+  "sources": [
+   {
+    "title": "Anthropic：Find and build on artifacts your coworkers share（2026-12-09）",
+    "url": "https://claude.com/resources/articles/explore-artifacts"
+   },
+   {
+    "title": "Claude 說明中心：Artifacts admin guide for Team and Enterprise plans",
+    "url": "https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans"
+   },
+   {
+    "title": "TestingCatalog：Claude launches Explore for sharing and remixing artifacts（2026-12-10）",
+    "url": "https://www.testingcatalog.com/claude-launches-explore-for-sharing-and-remixing-artifacts/"
+   },
+   {
+    "title": "Android Authority：Claude's new Explore page lets you find artifacts others have built（2026-12-10）",
+    "url": "https://www.androidauthority.com/claude-explore-page-artifacts-3744948/"
+   },
+   {
+    "title": "TechGenyz：Anthropic Launches Claude Explore（2026-12-10）",
+    "url": "https://techgenyz.com/artificial-intelligence/claude-explore-ai-discovery/"
+   }
+  ],
+  "file": "20261211.mp3",
+  "bytes": 8169684,
+  "duration_sec": 681,
+  "audio": "release",
+  "cover": "covers/20261211.jpg"
+ }
 ]
