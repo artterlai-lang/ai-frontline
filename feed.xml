@@ -17,6 +17,33 @@
     <itunes:type>episodic</itunes:type>
     <copyright>總務碎碎念</copyright>
     <item>
+      <title>EP17｜2026.12.12｜會主動先做事的 AI 助理 Claude Duet 正式開放：怎麼開始、學校行政怎麼試，以及信箱、付款與 Team 十二月十七日自動開啟的風險</title>
+      <description><![CDATA[<p>十二月十日，Anthropic 宣布 Claude Duet 結束研究預覽、不用候補（研究預覽於十月二十一日開放）。它是獨立 App（iPhone、Android、Mac、網頁 claude.ai/duet），會看你連接的信箱、行事曆，先做草稿、每天早上傳簡報，重要動作先問你。</p><p>這一集講它是什麼、官方列的四個開始步驟、「允許一次」與常設規則、學校行政可以怎麼試（製作人的想法，非官方做法：每週未回信清單、回信草稿、會議前重點），以及限制與風險：可能被網頁或信件裡藏的指令誤導、雲端瀏覽器交還控制後看得到未送出的輸入、可能誤判緊急程度、與 Claude 共用額度，Team 方案十二月十七日自動開啟，不要連有學生個資或未去識別公文的信箱。</p><p>不同看法：獨立評論多為研究預覽時期（DataCamp 轉述的使用者反應、TechPP 的實測）；也可以只用一般 Claude、自己貼去識別後的內容。沒有查台灣法規。</p><p>揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而本集談的正是 Anthropic 的產品，請讀者自行判斷。</p><p>資料來源：</p><ul><li><a href="https://claude.com/changelog/claude-duet-out-of-research-preview">Anthropic：Claude Duet is out of research preview（changelog，2026-12-10）</a></li><li><a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted">Anthropic：Work has a new rhythm with Claude Duet（2026-12-10）</a></li><li><a href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet">Claude 說明中心：Get started with Claude Duet</a></li><li><a href="https://claude.com/resources/articles/claude-duet">Anthropic：Introducing Claude Duet（2026-10-21，12-10 更新）</a></li><li><a href="https://www.datacamp.com/blog/claude-duet">DataCamp：Claude Duet（2026-10-25）</a></li><li><a href="https://techpp.com/2026/12/11/how-to-use-claude-duet-guide/">TechPP：How to Use Claude Duet（2026-12-11）</a></li></ul><p>來源與查證說明（草稿）：
+一手來源（Anthropic 官方）：
+1. 官方公告「Claude Duet is out of research preview」（claude.com/changelog，2026-12-10）：不用候補；iOS、Android、Mac、網頁；Pro/Max/Ultra/Team；EEA、英國、瑞士尚不支援；Team 方案 12/17 自動開啟，擁有者可提早開或保持關閉；重要動作如寄信、購買前會先確認，但排程工作不一定每次都問；Enterprise 可申請私測。
+2. 官方文章「Work has a new rhythm with Claude Duet」（claude.com/resources/articles/claude-duet-waitlist-lifted，2026-12-10）：自己的雲端電腦與瀏覽器；每早簡報；預設 Claude Opus 5.5；150 多國；與 Claude、Claude Code 共用額度；較少詢問 email/日曆/文件類動作，可設常設規則；付款與刪除等高風險動作仍要核准；連接 Claude Marketplace 超過一萬五千個連接器與外掛；分類器檢查重要動作；可刪歷史、重設記憶。
+3. 官方說明中心「Get started with Claude Duet」（support.claude.com/en/articles/17631495，擷取日 2026-12-11）：設定四步（取得 App 或 claude.ai/duet、登入、連接 email/日曆等、告訴它要什麼）；Settings &gt; Rules 設常設規則；允許一次；付款一律需核准；買賣證券、帳戶間轉錢、存取他人帳號即使核准也不做；小動作如存草稿可能不問；背景工作計入每週額度但不計五小時額度；可能被提示注入；雲端瀏覽器交還控制後 Claude 看得到未送出的輸入與 cookie；可能誤讀信件串、誤判緊急程度；隔一段時間才檢查帳號；不能打電話或傳簡訊；Team 十二月十七日自動啟用（部分組織排除）；國家清單含 Taiwan；以帳單所在國為準。
+4. 官方文章「Introducing Claude Duet」（claude.com/resources/articles/claude-duet，2026-10-21，2026-12-10 更新）：研究預覽於 10/21 開放，早期對象為小型企業主與創業者；範例任務；安全設計。
+獨立／二手來源：
+- Venture Atlas（2026-12-10）、GIGAZINE（2026-12-11）：報導離開研究預覽、平台、方案、Opus 5.5，與官方一致（可能整理自官方，非獨立評測）。
+- DataCamp（2026-10-25，研究預覽時期）：作者 Khalid Abdelaty，整理官方資料與其他測試者反應；轉述 Claire Vo「試過後就忘了」、Dan Shipper 認為郵件草稿較弱（稿中只用 Claire Vo 一句，標明是 DataCamp 轉述，未查到本人原文）；建議從低風險重複任務開始。
+- TechPP（2026-12-11，作者 Ramesh Reddy）：使用指南與實測：獨立 App、介面一開始混亂、部分網站擋 AI 代理（Amazon India 無法存取）、最後結帳仍須自己付款、Pro 方案要注意背景任務用量。
+排除：沒有找到具名使用者的完整工作流程原文，所以本集是功能教學型；官方文章中的使用者推薦語屬廠商宣傳，未採用。未查台灣法規。
+審稿修正：付款核准一句只留官方有寫的「付款一定要同意」；Team 期限改為「十二月十七日，下個星期四以前」。</p><p>本節目由 AI 選題、整理，旁白以主持人聲音經 AI 合成，內容僅供學習參考；重要資訊請以原始出處為準。</p>]]></description>
+      <itunes:summary>十二月十日，Anthropic 宣布 Claude Duet 結束研究預覽、不用候補（研究預覽於十月二十一日開放）。它是獨立 App（iPhone、Android、Mac、網頁 claude.ai/duet），會看你連接的信箱、行事曆，先做草稿、每天早上傳簡報，重要動作先問你。
+這一集講它是什麼、官方列的四個開始步驟、「允許一次」與常設規則、學校行政可以怎麼試（製作人的想法，非官方做法：每週未回信清單、回信草稿、會議前重點），以及限制與風險：可能被網頁或信件裡藏的指令誤導、雲端瀏覽器交還控制後看得到未送出的輸入、可能誤判緊急程度、與 Claude 共用額度，Team 方案十二月十七日自動開啟，不要連有學生個資或未去識別公文的信箱。
+不同看法：獨立評論多為研究預覽時期（DataCamp 轉述的使用者反應、TechPP 的實測）；也可以只用一般 Claude、自己貼去識別後的內容。沒有查台灣法規。
+揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而本集談的正是 Anthropic 的產品，請讀者自行判斷。</itunes:summary>
+      <enclosure url="https://github.com/artterlai-lang/ai-frontline/releases/download/ep-20261212/20261212.mp3" length="7203571" type="audio/mpeg"/>
+      <guid isPermaLink="false">zongwu-ai-frontline-20261212</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 +0800</pubDate>
+      <itunes:duration>600</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://artterlai-lang.github.io/ai-frontline/covers/20261212.jpg"/>
+    </item>
+    <item>
       <title>EP16｜2026.12.11｜別人做好的 Claude 小工具，一鍵變成你的：Explore 頁面怎麼用、學校行政怎麼借力，以及複本帶資料的風險</title>
       <description><![CDATA[<p>十二月九日，Anthropic 在官方文章宣布 Claude 新增 Explore 頁面（測試版，網頁與桌面版）：可以找到別人分享的 Artifact，按「Make your own」得到私人複本，再請 Claude 改成自己的版本。</p><p>這一集講它是什麼、官方列的使用步驟、Team 與 Enterprise 的公司頁面與管理設定（Team 預設開、Enterprise 預設關）、學校行政可以怎麼借力（製作人的想法，非官方做法：設備清點表、報修登記、新人上手），以及限制與隱私：複本可能帶著原本的檔案與已儲存資料、Anthropic 未逐一驗證成果、公開頁面在歐盟與英國不可用、教育與 K-12 組織可能沒有標籤與推薦，不要放學生個資與未去識別的公文。</p><p>不同看法：多數報導照官方說法整理、沒有獨立評測；共用雲端硬碟放範本資料夾也能達到類似效果。沒有查台灣法規。</p><p>揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而本集談的正是 Anthropic 的產品，請讀者自行判斷。</p><p>資料來源：</p><ul><li><a href="https://claude.com/resources/articles/explore-artifacts">Anthropic：Find and build on artifacts your coworkers share（2026-12-09）</a></li><li><a href="https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans">Claude 說明中心：Artifacts admin guide for Team and Enterprise plans</a></li><li><a href="https://www.testingcatalog.com/claude-launches-explore-for-sharing-and-remixing-artifacts/">TestingCatalog：Claude launches Explore for sharing and remixing artifacts（2026-12-10）</a></li><li><a href="https://www.androidauthority.com/claude-explore-page-artifacts-3744948/">Android Authority：Claude&#x27;s new Explore page lets you find artifacts others have built（2026-12-10）</a></li><li><a href="https://techgenyz.com/artificial-intelligence/claude-explore-ai-discovery/">TechGenyz：Anthropic Launches Claude Explore（2026-12-10）</a></li></ul><p>一手來源：Anthropic 官方文章「Find and build on artifacts your coworkers share」（claude.com，十二月九日）與 Claude 說明中心「Artifacts admin guide for Team and Enterprise plans」。功能名稱、側邊欄 Explore、Make your own、Show on Explore、Team 預設開與 Enterprise 預設關、HIPAA 與歐盟英國限制、複本可能帶原檔案與已儲存資料、公開頁面複本不帶資料、Anthropic 未驗證成果、管理員置頂、Ultra 使用者名稱不可更改，皆取自官方文章，並與 TestingCatalog（十二月十日）一致；教育與 K-12 組織可能沒有標籤與推薦取自官方管理員指南。單一來源：「Claude 每日推薦計入用量、可關閉」只見於 Android Authority 轉述，官方文章未提，稿中已明講。二手報導沒有獨立批評或評測，稿中已明說。Digital Trends 頁面無法開啟，未採用；TechGenyz 只轉述 Android Authority，僅供參考。沒有找到具名使用者的完整工作流程，所以本集是功能教學型。學校行政用法與管理建議是製作人的想法，非官方做法。未查台灣法規。</p><p>本節目由 AI 選題、整理，旁白以主持人聲音經 AI 合成，內容僅供學習參考；重要資訊請以原始出處為準。</p>]]></description>
       <itunes:summary>十二月九日，Anthropic 在官方文章宣布 Claude 新增 Explore 頁面（測試版，網頁與桌面版）：可以找到別人分享的 Artifact，按「Make your own」得到私人複本，再請 Claude 改成自己的版本。
