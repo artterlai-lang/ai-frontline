@@ -594,5 +594,44 @@
   "cover": "covers/20261212.jpg",
   "bytes": 7203571,
   "duration_sec": 600
+ },
+ {
+  "id": "20261213",
+  "number": 18,
+  "title": "EP18｜2026.12.13｜Claude 搬上 Apple Watch：怎麼設定、手錶上能做和不能做什麼、學校行政怎麼用，以及「Always allow」與手錶遺失的風險",
+  "pub": "2026-12-13T06:00:00+08:00",
+  "description": "十二月一日，Anthropic 在官方發布說明宣布 Claude for Apple Watch 正式推出：用語音在手錶上和 Claude 對話，登入後有 Wi-Fi 或行動網路就不需要 iPhone 在旁。\n這一集講它的需求（watchOS 二十六以上、最新版 Claude for iOS）、官方的四個設定步驟、核准卡片（Allow once、Always allow、Decline）、手錶上做不到的事（不能建立或修改行事曆與提醒事項、行事曆要全選才讀得到、Team 與 Enterprise 沒有位置功能），以及學校行政可以怎麼試（製作人的想法，非官方做法：邊走邊口述、會議前暖身、口語練習），還有限制與風險：不要在公共場所講學生或家長資料、手錶上的「Always allow」會套用到所有使用 Claude 的地方、Auto 對話可能不經核准、手錶遺失怎麼處理。\n不同看法：分析師 Vanja Petreski 反對手錶上的全帳號 Always allow（他自述未實際使用）；替代做法是先用手錶內建語音備忘錄。官方沒有列出支援哪些語言，中文表現請自行試用。沒有查台灣法規。\n揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而本集談的正是 Anthropic 的產品，請讀者自行判斷。",
+  "verification": "來源與查證說明（供審查）：\n一手來源（Anthropic 官方）：\n1. 官方發布說明「Claude is now available on Apple Watch」（claude.com/changelog/claude-comes-to-apple-watch，2026-12-01，標示 Generally available）：手錶上語音對話、可開始新語音對話或核准動作；範例：走路時問晚餐煮什麼；先更新 iPhone 的 Claude、手錶靠近 iPhone 開啟、找不到就在 iPhone 的 Watch App 安裝；Free/Pro/Max/Ultra/Team/Enterprise；Enterprise 推出時預設關閉由擁有者開啟；部分組織（含啟用 HIPAA）不可用；頁面未提費用與用量。\n2. Claude 說明中心「Use Claude for Apple Watch」（support.claude.com/en/articles/18637277，頁面只寫 Updated over a week ago，無具體日期）：watchOS 26 以上、配對 iPhone 與最新版 Claude for iOS；四步設定；手錶自動登入、新增手錶會寄通知信；約每 14 天需 iPhone 靠近重新登入；New session／最近對話；語音狀態顯示（聆聽、思考、說話）；可靜音、音量、結束對話；設定可改聲音、語言、語速、模型；Resume；Wi-Fi 或行動網路下不需 iPhone 在旁；工具核准卡片 Show details／Allow once／Always allow／Decline；位置、行事曆、提醒事項只有 Allow once 與 Decline；英文介面可口頭回答 yes/no（位置、行事曆、提醒事項除外）；不能在手錶上建立或變更行事曆事件與提醒事項；位置功能不適用 Team 與 Enterprise；只勾部分行事曆則手錶讀不到任何行事曆，需在 iPhone Claude 設定選所有行事曆；Auto 對話部分動作可能不經核准；不適用 Claude for Intune、HIPAA、CMEK、FERPA 設定、關閉 Chat、封鎖 Claude Mobile 的組織；「對已連接工具選 Always allow 會套用到所有使用 Claude 的地方」；iPhone 登出 Claude 則手錶登出；遺失手錶：claude.ai Settings > Account 終止 session，並用 Find My；Log out of all devices 在 Settings > Account；頁面未提費用。語言支援清單：官方頁只說設定可改語言，未列出支援哪些語言（稿中已誠實說沒查到）。\n獨立／二手來源：\n- Gizmochina（2026-12-02）、AppleMagazine（2026-12-02，作者 Hannah，引用 Anthropic 12/1 發布說明）、Nokiamob（2026-12-02）：發布與需求、限制與官方一致（多為整理官方資料，非獨立評測）。AppleMagazine 單獨說：免費方案語音對話計入一般用量上限（單一來源，稿中已標明並請以官方為準）。\n- vanja.io（Vanja Petreski，2026-12）：分析文章，自述未實際使用，依據官方說明、發布說明、App Store 頁面與一篇實測；反對手錶上的全帳號 Always allow，建議只用 Allow once；單一來源的細節（逐字稿存入 iPhone 聊天紀錄、語音模式不支援 Fable）稿中未採用。\n排除：未採用內容農場的功能預測；沒有找到具名使用者的完整工作流程原文，所以本集為功能教學型；學校行政用法為製作人想法，已在稿中聲明；未查台灣法規。\n\n補充（審稿後）：連接器 Always／Ask／Never 設定見說明中心「Use Claude for Apple Watch」；Vanja Petreski 的「核准卡片設計方向正確」「特別是可替他人傳訊息的連接器」「持久授權留到手機或電腦」皆見其文章摘要。審稿修正：刪除「先講清楚」口頭禪、替代做法標明是製作人的想法、改掉無依據的設定名稱說法。\n",
+  "sources": [
+   {
+    "title": "Anthropic：Claude is now available on Apple Watch（發布說明，2026-12-01）",
+    "url": "https://claude.com/changelog/claude-comes-to-apple-watch"
+   },
+   {
+    "title": "Claude 說明中心：Use Claude for Apple Watch",
+    "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
+   },
+   {
+    "title": "Gizmochina（2026-12-02）",
+    "url": "https://www.gizmochina.com/2026/12/02/claude-apple-watch-voice/"
+   },
+   {
+    "title": "AppleMagazine（2026-12-02）",
+    "url": "https://applemagazine.com/claude-for-apple-watch-voice-app/"
+   },
+   {
+    "title": "Nokiamob（2026-12-02）",
+    "url": "https://nokiamob.net/2026/12/02/claude-just-landed-on-the-apple-watch-and-you-dont-even-need-your-iphone-nearby-to-talk-to-it/"
+   },
+   {
+    "title": "Vanja Petreski：Claude for Apple Watch 分析（2026-12）",
+    "url": "https://vanja.io/claude-apple-watch/"
+   }
+  ],
+  "file": "20261213.mp3",
+  "audio": "release",
+  "cover": "covers/20261213.jpg",
+  "bytes": 7834271,
+  "duration_sec": 653
  }
 ]
