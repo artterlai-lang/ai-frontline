@@ -17,6 +17,31 @@
     <itunes:type>episodic</itunes:type>
     <copyright>總務碎碎念</copyright>
     <item>
+      <title>EP19｜2026.12.14｜Claude Tag 在 Slack 正式推出：交辦工作要先講好「做到什麼才算完成」，怎麼開始、怎麼寫、學校行政怎麼借用，以及限制與風險</title>
+      <description><![CDATA[<p>十二月八日，Anthropic 宣布 Claude Tag 在 Slack 正式推出（六月二十三日路透社曾報導測試版）：在討論串裡點名 Claude 交辦工作，它在同一條討論串裡做，結果公開給頻道成員。</p><p>這一集講官方文件的開始步驟（管理員配對工作區與支出上限、邀請 Claude 進頻道、先問它能存取什麼）、交辦的寫法（講結果不講動作、訂完成的標準、先講哪些決定要回來問你、固定報告指定格式）、排程工作，以及 Carvana 的案例（數字為 Anthropic 自述、單一來源）。學校行政用法是製作人的想法，非官方做法；官方文件只講 Slack。</p><p>限制與風險：僅 Team 與 Enterprise 方案、用量計費、頻道內容公開給成員、預設可搜尋公開頻道、部分組織不適用、任務中的規則只是引導而非限制、AI 會出錯。我讀到的官方文件是十月測試版存檔，細節請以最新頁面為準。沒有查台灣法規。</p><p>揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而本集談的正是 Anthropic 的產品，請讀者自行判斷。</p><p>資料來源：</p><ul><li><a href="https://claude.com/blog/claude-tag-generally-available-in-slack">Anthropic：Claude Tag is now generally available in Slack（官方部落格，2026-12-08）</a></li><li><a href="https://claude.com/changelog/claude-tag-in-slack-is-generally-available">Anthropic：Claude Tag in Slack is generally available（發布說明，2026-12-08）</a></li><li><a href="https://claude.com/docs/claude-tag/users/getting-started">Claude Tag 官方文件：Get started</a></li><li><a href="https://claude.com/docs/claude-tag/users/good-habits.md">Claude Tag 官方文件：Good habits</a></li><li><a href="https://claude.com/docs/claude-tag/users/proactivity.md">Claude Tag 官方文件：Set up routines</a></li><li><a href="https://finance.yahoo.com/technology/ai/articles/anthropic-launches-claude-tag-research-170206065.html">Reuters：Anthropic launches Claude Tag in Slack with plans for wider rollout（2026-06-23，Yahoo Finance 轉載）</a></li></ul><p>【來源與查證說明（供審查）】
+一手（Anthropic）：
+1. 部落格「Claude Tag is now generally available in Slack」（2026-12-08）：Slack 內討論串 @Claude 交辦或監看頻道；2026-06 測試版轉正式；每週超過兩萬個組織、一百多國（公司自述）；新增個人連接器、群組 DM、Slack Connect（管理員開啟）；Enterprise 有委派管理與 Claude Tag API（beta）；Carvana 工程與分析資深副總 Alex Devkar：從生產警報到調查、PR、人工審查、解決；零售科學頻道警報量下降 56%（單一來源，Anthropic 自述）；約五分之四事件調查非人工 @ 觸發（公司自述，稿中未用）；Owner 配對工作區並設支出上限，Team 要先買用量額度；僅 Team 與 Enterprise；加入 Slack 本身不收每席費，頻道與群組 DM 用量計費受支出上限約束，一對一 DM 計入該成員席位；零資料保留、客戶自管加密金鑰、HIPAA 設定不適用，不支援資料落地，不在 BAA 內；預設可搜尋未加入的公開頻道（Owner 可限制，不含私人頻道）；工作區內任何人可 @Claude 直到 Owner 限制。
+2. 發布說明（2026-12-08）：GA，僅 Team／Enterprise，需 Owner 設定。
+3. 官方文件（claude.com/docs/claude-tag，抓到的是存檔副本，頁面日期 2026-10，仍標 public beta）：getting-started（/invite @Claude，不能在討論串內送；問「what can you access from this channel?」確認；頻道工作公開、成員可回覆調整；一對一 DM 用自己帳號；頻道記憶 remember for this channel；結果要依重要性閱讀）；good-habits（講結果不講動作；definition of done 四種；哪些決定回來問你；重複報告要指定格式；新工作開新 thread；任務中的規則是引導、不是限制，要用對話外的控制；Claude 不會 @channel/@here/@everyone）；proactivity（排程以 UTC 執行、未指定時區用 Slack 個人資料時區、!routines 列出）；use-cases（把討論串變成文件與工單、對照清單審文件、週摘要等）。
+獨立：
+- Reuters（Jeffrey Dastin，2026-06-23，經 Yahoo Finance 轉載）：Claude Tag 測試版推出；Slack 總經理 Rob Seaman 稱「making AI multiplayer」；管理員控制的說法主要來自 Anthropic 與 Slack。
+- 二手聚合（OpenTools 2026-12-10 等）僅用於交叉確認 GA 日期與方案，未採用其價格數字。
+未找到獨立的第三方實測；Carvana 數字為單一來源。學校行政用法為製作人想法；官方文件只講 Slack。未查台灣法規。
+</p><p>本節目由 AI 選題、整理，旁白以主持人聲音經 AI 合成，內容僅供學習參考；重要資訊請以原始出處為準。</p>]]></description>
+      <itunes:summary>十二月八日，Anthropic 宣布 Claude Tag 在 Slack 正式推出（六月二十三日路透社曾報導測試版）：在討論串裡點名 Claude 交辦工作，它在同一條討論串裡做，結果公開給頻道成員。
+這一集講官方文件的開始步驟（管理員配對工作區與支出上限、邀請 Claude 進頻道、先問它能存取什麼）、交辦的寫法（講結果不講動作、訂完成的標準、先講哪些決定要回來問你、固定報告指定格式）、排程工作，以及 Carvana 的案例（數字為 Anthropic 自述、單一來源）。學校行政用法是製作人的想法，非官方做法；官方文件只講 Slack。
+限制與風險：僅 Team 與 Enterprise 方案、用量計費、頻道內容公開給成員、預設可搜尋公開頻道、部分組織不適用、任務中的規則只是引導而非限制、AI 會出錯。我讀到的官方文件是十月測試版存檔，細節請以最新頁面為準。沒有查台灣法規。
+揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而本集談的正是 Anthropic 的產品，請讀者自行判斷。</itunes:summary>
+      <enclosure url="https://github.com/artterlai-lang/ai-frontline/releases/download/ep-20261214/20261214.mp3" length="8548668" type="audio/mpeg"/>
+      <guid isPermaLink="false">zongwu-ai-frontline-20261214</guid>
+      <pubDate>Mon, 14 Dec 2026 06:00:00 +0800</pubDate>
+      <itunes:duration>712</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://artterlai-lang.github.io/ai-frontline/covers/20261214.jpg"/>
+    </item>
+    <item>
       <title>EP18｜2026.12.13｜Claude 搬上 Apple Watch：怎麼設定、手錶上能做和不能做什麼、學校行政怎麼用，以及「Always allow」與手錶遺失的風險</title>
       <description><![CDATA[<p>十二月一日，Anthropic 在官方發布說明宣布 Claude for Apple Watch 正式推出：用語音在手錶上和 Claude 對話，登入後有 Wi-Fi 或行動網路就不需要 iPhone 在旁。</p><p>這一集講它的需求（watchOS 二十六以上、最新版 Claude for iOS）、官方的四個設定步驟、核准卡片（Allow once、Always allow、Decline）、手錶上做不到的事（不能建立或修改行事曆與提醒事項、行事曆要全選才讀得到、Team 與 Enterprise 沒有位置功能），以及學校行政可以怎麼試（製作人的想法，非官方做法：邊走邊口述、會議前暖身、口語練習），還有限制與風險：不要在公共場所講學生或家長資料、手錶上的「Always allow」會套用到所有使用 Claude 的地方、Auto 對話可能不經核准、手錶遺失怎麼處理。</p><p>不同看法：分析師 Vanja Petreski 反對手錶上的全帳號 Always allow（他自述未實際使用）；替代做法是先用手錶內建語音備忘錄。官方沒有列出支援哪些語言，中文表現請自行試用。沒有查台灣法規。</p><p>揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而本集談的正是 Anthropic 的產品，請讀者自行判斷。</p><p>資料來源：</p><ul><li><a href="https://claude.com/changelog/claude-comes-to-apple-watch">Anthropic：Claude is now available on Apple Watch（發布說明，2026-12-01）</a></li><li><a href="https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch">Claude 說明中心：Use Claude for Apple Watch</a></li><li><a href="https://www.gizmochina.com/2026/12/02/claude-apple-watch-voice/">Gizmochina（2026-12-02）</a></li><li><a href="https://applemagazine.com/claude-for-apple-watch-voice-app/">AppleMagazine（2026-12-02）</a></li><li><a href="https://nokiamob.net/2026/12/02/claude-just-landed-on-the-apple-watch-and-you-dont-even-need-your-iphone-nearby-to-talk-to-it/">Nokiamob（2026-12-02）</a></li><li><a href="https://vanja.io/claude-apple-watch/">Vanja Petreski：Claude for Apple Watch 分析（2026-12）</a></li></ul><p>來源與查證說明（供審查）：
 一手來源（Anthropic 官方）：
