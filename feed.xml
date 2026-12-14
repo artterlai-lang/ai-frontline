@@ -17,6 +17,31 @@
     <itunes:type>episodic</itunes:type>
     <copyright>總務碎碎念</copyright>
     <item>
+      <title>EP20｜2026.12.15｜Claude Cowork 的 Dispatch 退役、改用雲端排程：資料怎麼匯出、例行工作怎麼設定、學校行政怎麼用，以及限制與風險</title>
+      <description><![CDATA[<p>十二月十一日，Anthropic 在官方更新日誌宣布 Cowork 裡的 Dispatch（用手機指揮電腦的測試功能）對所有人退役；記憶與對話不會自動搬家，要自己匯出。</p><p>這一集照官方說明中心講：怎麼匯出（Claude Desktop 設定 &gt; Desktop app，複製到專案或下載檔案）、怎麼用 Scheduled &gt; New task 設定雲端排程（電腦睡著或 Claude Desktop 關掉也照跑；選了資料夾則要電腦醒著且 Desktop 開著）、本機任務搬到雲端的說法差異（官方與 datastudios 不完全一致，稿中並陳）。學校行政用法是製作人的想法，非官方做法。</p><p>限制與風險：排程無人在旁、不要放入學生個資、連接器核准可能讓任務停住、不能用個人理財連結帳戶、用量計入方案、刪除保護有缺口、任務數與次數上限官方頁面未寫。功能細節皆出自 Anthropic 自家文件，未找到獨立實測。揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而本集談的正是 Anthropic 的產品，請讀者自行判斷。沒有查台灣法規。</p><p>資料來源：</p><ul><li><a href="https://claude.com/changelog/dispatch-is-now-retired">Anthropic：Dispatch in Claude Cowork is now retired（更新日誌，2026-12-11）</a></li><li><a href="https://support.claude.com/en/articles/13947068-assign-tasks-to-claude-from-anywhere-in-cowork">Claude 說明中心：What happened to Dispatch in Claude Cowork</a></li><li><a href="https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork">Claude 說明中心：Schedule recurring tasks in Claude Cowork</a></li><li><a href="https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude">Claude 說明中心：Claude Cowork and chat are one Claude</a></li><li><a href="https://thenewstack.io/claude-cowork-cloud-mobile/">The New Stack：Claude Cowork moves to the cloud and mobile（2026-07-07）</a></li><li><a href="https://www.datastudios.org/post/claude-retires-dispatch-cowork-save-chats-memory-30-days">datastudios：Claude retires Dispatch in Cowork（2026-12）</a></li></ul><p>【來源與查證說明（供審查）】
+一手（Anthropic，皆已實際讀到）：
+1. 更新日誌 claude.com/changelog/dispatch-is-now-retired（2026-12-11，標 Deprecated）：Dispatch in Claude Cowork 對所有人退役；不能再傳訊息；Dispatch 建的排程任務不再在電腦上執行；Cowork 可在雲端跑，可從網頁、桌面、手機開始與查看；改用 Cowork 雲端或 Projects（beta）；記憶與對話不會自動搬，匯出入口在 Settings &gt; Desktop app；匯出至少保留 30 天，無明確截止日。
+2. 說明中心 support.claude.com/en/articles/13947068：Dispatch 是有限度 beta，手機傳訊息、在電腦上做事；匯出：Claude Desktop &gt; Settings &gt; Desktop app 的「Dispatch is going away」卡片；Copy to project（僅 Pro/Max/Ultra，建立私人專案「Claude Dispatch」）、Download files（除 HIPAA 設定組織外各方案，存 zip 到 Downloads）；Team/Enterprise/Free/零資料保留只能下載；存的內容：記憶、聊天紀錄、排程任務清單（一次性任務不列）；長對話只留最新（複製 20 MiB、下載 64 MiB）；停止項目含配對新手機、通知、本機排程（雲端任務繼續）、手機 Dispatch 分頁唯讀；替代：Projects（beta、逐步推出）、Cowork 雲端（用到本機檔案/App/瀏覽器需開 Desktop）、Remote Control 不受影響；官方自承替代品不是一對一。
+3. 說明中心 support.claude.com/en/articles/13854387「Schedule recurring tasks in Claude Cowork」：左側欄 Scheduled &gt; New task &gt; Create with Claude 或 Set up manually（名稱、指示、核准模式、頻率：每小時/每天/每週/平日/手動，選填模型與資料夾）&gt; Schedule/Save；遠端執行，電腦睡著或 Desktop 關閉也跑，每次獨立 session；選資料夾則 Require this computer 打開，只在電腦醒著且 Desktop 開著時跑，且僅開啟電腦存取的組織提供；本機任務在 Pro/Max/Ultra 自動搬到雲端，Team/Enterprise 要開啟雲端 Cowork；排程任務各付費方案皆有；網頁/手機 Cowork：Pro/Max/Ultra/Team（Team beta），Enterprise 由擁有者開啟；連接器設 Always ask 或組織要求核准，任務可能等待或少了該工具就完成；不能用 Personal Finance 的連結帳戶；Scheduled 頁可看執行、編輯、暫停、繼續、刪除、立即執行；未說明：任務數上限、次數上限、逾時。
+4. 說明中心 support.claude.com/en/articles/16761823「Claude Cowork and chat are one Claude」：雲端任務關掉筆電仍繼續；用量計入方案；記憶會用在任務；刪除前預設會問但不涵蓋電腦操作與任務自留檔案；Auto/Manual 模式。
+獨立／二手：
+- The New Stack（Frederic Lardinois，2026-07-07）：Cowork 擴大到網頁與手機、任務移到雲端；當時 Max 先 beta；既有排程不會自動搬；微軟 Copilot Cowork 三月已在雲端。（七月舊報導，方案資訊以現行官方說明為準）
+- datastudios.org（2026-12 文章）：確認 12/11 退役與匯出步驟；建議把重複本機任務重建為雲端排程（與官方「自動搬」說法不完全一致，稿中已並陳並建議自行查看 Scheduled 頁）。
+單一來源：所有功能細節皆出自 Anthropic 自家文件；未找到獨立第三方實測。學校行政用法為製作人想法。未查台灣法規。
+</p><p>本節目由 AI 選題、整理，旁白以主持人聲音經 AI 合成，內容僅供學習參考；重要資訊請以原始出處為準。</p>]]></description>
+      <itunes:summary>十二月十一日，Anthropic 在官方更新日誌宣布 Cowork 裡的 Dispatch（用手機指揮電腦的測試功能）對所有人退役；記憶與對話不會自動搬家，要自己匯出。
+這一集照官方說明中心講：怎麼匯出（Claude Desktop 設定 &gt; Desktop app，複製到專案或下載檔案）、怎麼用 Scheduled &gt; New task 設定雲端排程（電腦睡著或 Claude Desktop 關掉也照跑；選了資料夾則要電腦醒著且 Desktop 開著）、本機任務搬到雲端的說法差異（官方與 datastudios 不完全一致，稿中並陳）。學校行政用法是製作人的想法，非官方做法。
+限制與風險：排程無人在旁、不要放入學生個資、連接器核准可能讓任務停住、不能用個人理財連結帳戶、用量計入方案、刪除保護有缺口、任務數與次數上限官方頁面未寫。功能細節皆出自 Anthropic 自家文件，未找到獨立實測。揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而本集談的正是 Anthropic 的產品，請讀者自行判斷。沒有查台灣法規。</itunes:summary>
+      <enclosure url="https://github.com/artterlai-lang/ai-frontline/releases/download/ep-20261215/20261215.mp3" length="7502621" type="audio/mpeg"/>
+      <guid isPermaLink="false">zongwu-ai-frontline-20261215</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0800</pubDate>
+      <itunes:duration>625</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://artterlai-lang.github.io/ai-frontline/covers/20261215.jpg"/>
+    </item>
+    <item>
       <title>EP19｜2026.12.14｜Claude Tag 在 Slack 正式推出：交辦工作要先講好「做到什麼才算完成」，怎麼開始、怎麼寫、學校行政怎麼借用，以及限制與風險</title>
       <description><![CDATA[<p>十二月八日，Anthropic 宣布 Claude Tag 在 Slack 正式推出（六月二十三日路透社曾報導測試版）：在討論串裡點名 Claude 交辦工作，它在同一條討論串裡做，結果公開給頻道成員。</p><p>這一集講官方文件的開始步驟（管理員配對工作區與支出上限、邀請 Claude 進頻道、先問它能存取什麼）、交辦的寫法（講結果不講動作、訂完成的標準、先講哪些決定要回來問你、固定報告指定格式）、排程工作，以及 Carvana 的案例（數字為 Anthropic 自述、單一來源）。學校行政用法是製作人的想法，非官方做法；官方文件只講 Slack。</p><p>限制與風險：僅 Team 與 Enterprise 方案、用量計費、頻道內容公開給成員、預設可搜尋公開頻道、部分組織不適用、任務中的規則只是引導而非限制、AI 會出錯。我讀到的官方文件是十月測試版存檔，細節請以最新頁面為準。沒有查台灣法規。</p><p>揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而本集談的正是 Anthropic 的產品，請讀者自行判斷。</p><p>資料來源：</p><ul><li><a href="https://claude.com/blog/claude-tag-generally-available-in-slack">Anthropic：Claude Tag is now generally available in Slack（官方部落格，2026-12-08）</a></li><li><a href="https://claude.com/changelog/claude-tag-in-slack-is-generally-available">Anthropic：Claude Tag in Slack is generally available（發布說明，2026-12-08）</a></li><li><a href="https://claude.com/docs/claude-tag/users/getting-started">Claude Tag 官方文件：Get started</a></li><li><a href="https://claude.com/docs/claude-tag/users/good-habits.md">Claude Tag 官方文件：Good habits</a></li><li><a href="https://claude.com/docs/claude-tag/users/proactivity.md">Claude Tag 官方文件：Set up routines</a></li><li><a href="https://finance.yahoo.com/technology/ai/articles/anthropic-launches-claude-tag-research-170206065.html">Reuters：Anthropic launches Claude Tag in Slack with plans for wider rollout（2026-06-23，Yahoo Finance 轉載）</a></li></ul><p>【來源與查證說明（供審查）】
 一手（Anthropic）：
