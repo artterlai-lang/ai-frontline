@@ -750,5 +750,44 @@
     "cover": "covers/20261216.jpg",
     "bytes": 6134327,
     "duration_sec": 511
+  },
+  {
+    "id": "20261217",
+    "number": 22,
+    "title": "EP22｜2026.12.17｜Claude 可以把舊聊天搬進專案：怎麼做、學校行政怎麼用，以及「搬了不能還原、原稿只是封存」的限制與風險",
+    "pub": "2026-12-17T06:00:00+08:00",
+    "description": "十二月十四日，Anthropic 在官方更新日誌公布測試版功能：Pro、Max、Ultra 方案的使用者，可以把自己的聊天搬進自己的私人專案（逐步開放，你的帳號不一定看得到）。\n這一集依官方更新日誌與 Claude Code 官方文件講：怎麼做（先挑對話、先寫專案說明、搬之前先存摘要、選單裡的 Move to project、搬完檢查）、搬了之後原本的聊天會被封存而且不能取消封存、學校行政可借用的想法（製作人的想法，非官方做法）。\n限制與風險：官方寫明搬了不能還原；訊息與檔案會複製進專案，原稿只是封存，個資兩份都要處理；專案比單一工作階段更快用完額度；新版專案不能分享、一條對話只屬於一個專案；搬進去的舊對話是否寫入專案記憶，官方文件沒說。不同看法：不搬、改開新對話貼摘要；選單名稱 Move to project 與說明中心的 Add to project 是不同的功能，不要搞混。製作人沒有親自實測，也沒有查台灣法規。揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而本集談的正是 Anthropic 的產品，請讀者自行判斷。",
+    "verification": "一手（Anthropic，已讀全文）：更新日誌 Move chats into projects（2026-12-14，Beta，個人帳號 Pro/Max/Ultra，步驟為聊天選單的 Move to project，「Moving a chat can't be undone」）；Claude Code 官方文件 Projects 頁（Move a chat or cloud session into a project：複本、原稿封存且不能取消封存、刪除規則；專案說明上限一萬六千字元；專案不能分享、一條對話只屬於一個專案；專案較快用完額度）；Claude 說明中心專案頁（舊版專案的 Add to project 選單）。第三方（皆轉述官方、未實測）：adaptd.ai 2026-12-16 文章、台灣 Teepr 2026-12-15 報導，兩者與官方步驟與方案一致。說明：官方的兩份一手來源同屬 Anthropic，沒有完全獨立的第三方實測；搬進去的舊對話是否寫入專案記憶、中文介面實際名稱，皆查不到，稿中已明講沒查到。已排除：只有截圖或無原文的社群貼文。",
+    "sources": [
+      {
+        "title": "Anthropic 更新日誌：Move chats into projects（2026-12-14）",
+        "url": "https://claude.com/changelog/move-chats-into-projects"
+      },
+      {
+        "title": "Claude Code 文件：Let Claude coordinate ongoing work with Projects",
+        "url": "https://code.claude.com/docs/en/claude-projects"
+      },
+      {
+        "title": "Claude 說明中心：How can I create and manage projects?",
+        "url": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects"
+      },
+      {
+        "title": "Claude 說明中心：What are projects?",
+        "url": "https://support.claude.com/en/articles/9519177-what-are-projects"
+      },
+      {
+        "title": "adaptd.ai：Claude adds Move to project for chats (beta)（2026-12-16）",
+        "url": "https://adaptd.ai/updates/claude-move-chats-into-projects/"
+      },
+      {
+        "title": "Teepr：Claude對話怎麼移到專案（2026-12-15）",
+        "url": "https://www.teepr.com/1968593/teepr/claude-move-chats-to-project/"
+      }
+    ],
+    "file": "20261217.mp3",
+    "audio": "release",
+    "bytes": 6332126,
+    "duration_sec": 528,
+    "cover": "covers/20261217.jpg"
   }
 ]
