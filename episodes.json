@@ -851,5 +851,36 @@
   "bytes": 6935241,
   "duration_sec": 578,
   "cover": "covers/20261219.jpg"
+ },
+ {
+  "id": "20261220",
+  "number": 25,
+  "title": "EP25｜2026.12.20｜Claude Sheets 正式推出、免費方案也能用：一句話做出有公式的表，怎麼開始、學校行政怎麼借用，以及隱私與數字要自己核對的限制",
+  "pub": "2026-12-20T06:00:00+08:00",
+  "description": "Anthropic 在二〇二六年十二月十七日的官方更新日誌宣布，Claude Sheets（Claude 裡的試算表功能）正式推出，所有方案都有，包括免費方案；測試版是十一月十日推出。在任何聊天向 Claude 要追蹤表、預算表或模型，就會得到有分頁、有公式的試算表，可與團隊繼續和 Claude 一起編輯。正式版新增：連結資料的表、可拉滑桿的動態試算表、自訂圖表、導覽、樞紐分析表、篩選檢視、更多函數與更大的表。\n開始的方式依 Anthropic 說明中心「Get started with Claude Sheets」（頁面無更新日期）：聊天中要求，或到 Artifacts 分頁選 Sheets；可匯入 CSV、Google 試算表、Excel，匯出 xlsx 或 CSV；新表預設私人；說明中心寫一張表最多一百萬個有內容的格子。學校行政可借用的做法（活動預算表、借用與盤點表、案件進度表、滑桿試情境）是製作人的想法，不是官方做法，也沒有找到學校實測資料。\n限制與風險：不要貼入學生個資或未去識別的公文；連結資料的表，能開啟的人都看得到載入的資料；HIPAA-ready 組織不可用；不支援巨集、VBA、Power Query、DAX、列印版面；AI 做的表要人工核對金額、日期與公式。單一來源：十二月十七日正式版內容主要來自 Anthropic 自己的日誌與說明中心，沒有找到獨立媒體對正式版的報導。不同看法：本來就在 Excel 或 Google 試算表的檔案不一定要搬；別家工具製作人沒有查。揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而本集談的正是 Claude 的功能，請當成參考，不是推銷。",
+  "verification": "一手：Anthropic 官方更新日誌 2026-12-17「Claude Sheets is now generally available」（已讀）：所有方案含 Free、新增功能清單、Enterprise 1/6 預設開啟；Anthropic 說明中心「Get started with Claude Sheets」（無更新日期；以摘要方式讀取，非逐字）：建立、匯入匯出、分享權限、一百萬格上限、連結資料可見性、HIPAA／CMEK／ZDR 限制、不支援項目；Anthropic 2026-11-10 測試版公告與日誌。第三方：aiweekly.co 轉述 Engadget／The Next Web 報導 Nicholas Lin 對測試版的評語（轉述的轉述，僅供參考）；兩個第三方網站寫測試版上限十萬格，與現行官方一百萬格不同，稿中已提醒以官方為準。單一來源：正式版內容只有 Anthropic 自己的日誌與說明中心，找不到獨立媒體對十二月十七日正式版的報導，稿中已明講。沒有做：沒有實測、沒有比較別家、沒有查台灣法規。排除：未使用只轉載官方內容的第三方整理文章作為獨立來源。",
+  "sources": [
+   {
+    "title": "Anthropic：Claude Sheets is now generally available（更新日誌，2026-12-17）",
+    "url": "https://claude.com/changelog/claude-sheets-is-generally-available"
+   },
+   {
+    "title": "Anthropic 說明中心：Get started with Claude Sheets",
+    "url": "https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets"
+   },
+   {
+    "title": "Anthropic：Claude Sheets 測試版（更新日誌，2026-11-10）",
+    "url": "https://claude.com/changelog/claude-sheets-beta"
+   },
+   {
+    "title": "Anthropic：Introducing Claude Whiteboards, Claude Sheets, and Claude Data（2026-11-10）",
+    "url": "https://claude.com/blog/sheets-whiteboards-data"
+   }
+  ],
+  "file": "20261220.mp3",
+  "audio": "release",
+  "bytes": 8490676,
+  "duration_sec": 708,
+  "cover": "covers/20261220.jpg"
  }
 ]
