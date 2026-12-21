@@ -921,5 +921,44 @@
   "bytes": 10071189,
   "duration_sec": 839,
   "cover": "covers/20261221.jpg"
+ },
+ {
+  "id": "20261222",
+  "number": 27,
+  "title": "EP27｜2026.12.22｜Claude Whiteboards 正式推出、免費方案也能用：手繪流程圖丟給它變白板，怎麼開始、學校行政怎麼借用，以及免費版不能分享、K-12 條款不提供的限制",
+  "pub": "2026-12-22T06:00:00+08:00",
+  "description": "Anthropic 在二〇二六年十二月十七日的官方更新日誌宣布，Claude Whiteboards（共用白板）從十一月十日的測試版轉為正式推出，開放給 Free、Pro、Max、Ultra、Team、Enterprise 方案；免費方案的白板不能用連結或邀請分享。依 Anthropic 說明中心：可從聊天或 Artifacts 分頁的「Whiteboard」範本開啟，Claude 能把想法、文字或草圖整理成流程圖與分組、依主題重排或排成時間線、建議缺少的步驟、針對框選區域回答，並可轉成文件或簡報、匯出 PNG，或用「Send to」送到 Lucid、Miro、Zoho Vani。\n限制：每塊白板最多三千個物件、約三點五 MB，並算進方案用量；說明中心寫明 HIPAA 相關設定、K-12 條款與混合部署不提供、Claude for Teachers 尚未提供；Claude 加到白板的內容，所有能開啟的人都看得到；「Ask Claude」在網頁版與桌面版有、手機應用程式沒有。\n使用者實測（單一個人、測試版時期）：作者 Ben Thirlby 在十二月二日的文章中，把手繪流程圖拍照上傳請 Claude 變白板，Claude 發現漏了一條分支，但也自己加了一句他沒要的標語。學校行政怎麼借用（製作人的想法，非官方做法）：活動籌備時間線、會後意見分組、流程草圖；產出只是初稿，日期、分工與採購程序要自己對照規定覆核，不要放學生個資或未去識別的公文。不同看法：官方自己提供 Send to Miro／Lucid、eesel（自家賣 AI 產品，測試版時期）認為還不能取代 Miro、PricingSaaS 說兩者仍在測試版（與官方日誌不一致）。揭露：本集選題、整理與旁白皆由 AI 完成；整理工具包含 Anthropic 的 Claude，而本集談的正是 Claude 的功能，請當成參考，不是推銷。本集沒有查台灣法規。",
+  "verification": "一手：Anthropic 更新日誌 2026-12-17「Claude Whiteboards is now generally available」（已讀：正式推出、六種方案、免費版不能用連結或邀請分享、Team 預設開、Enterprise 一月六日預設開）與 2026-11-10 測試版日誌（已讀）；Anthropic 說明中心 18324319「Get started with Claude Whiteboards」（已讀：開啟步驟、Claude 能做的事、Share／Export／Send to、三千個物件與約三點五 MB、HIPAA／K-12／混合部署不提供、Claude for Teachers 尚未有、隱私與手機限制；說明頁只寫「這週更新」，無日期）。注意：官方網頁是以摘要工具讀取，非逐字，K-12 條款那句我無法確認它指的是組織方案還是個人帳號，稿中已寫成「我不確定台灣學校帳號怎麼分類」。第三方：Ben Thirlby（exploreaitogether.com，2026-12-02，測試版時期的個人實測，單一來源，稿中已註明）；eesel（2026-11-11，自家賣 AI 產品，非中立）；SD Times 與 Unite.AI 只用於確認十一月十日測試版推出（Unite.AI 該文本身標示為 AI 生成，不引用細節）；Justin McKelvey 部落格只確認他沒有實測；PricingSaaS（2026-12-18）報導免費方案功能清單新增但寫「仍在測試版」，與官方日誌矛盾，稿中兩者並陳並以官方為準。單一來源：十二月十七日正式推出這件事只有 Anthropic 自己的日誌與說明中心，沒有找到獨立大媒體報導；功能細節皆來自官方。沒有做：沒有實測（帳號可能看不到逐步開放的功能）、沒有查台灣法規與學校帳號規定。 補充：審查員標為待查的介面名稱與細節（Comment on an area、New／More templates／Whiteboard、Keep disabled、Email invitations outside your organization、PNG／Lucid／Miro／Zoho Vani、免費版白板為私人、算入使用額度、手機沒有 Ask Claude、組織外受邀者多半沒有 Ask Claude）均在說明中心頁面的摘要讀取結果中找到；測試版日誌有「會後檢討」例子；eesel 文中有「還不能取代 Miro」結論；「不讀連接的應用程式」eesel 與 Ben Thirlby 都有寫，官方頁面未明寫，稿中已註明。已刪除稿中對 Ben 個人病症的描述；「Send to 等於承認」改為製作人推測並註明。",
+  "sources": [
+   {
+    "title": "Anthropic：Claude Whiteboards is now generally available（更新日誌，2026-12-17）",
+    "url": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available"
+   },
+   {
+    "title": "Anthropic 說明中心：Get started with Claude Whiteboards",
+    "url": "https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards"
+   },
+   {
+    "title": "Anthropic：Claude Whiteboards 測試版（更新日誌，2026-11-10）",
+    "url": "https://claude.com/changelog/claude-whiteboards-beta"
+   },
+   {
+    "title": "Ben Thirlby：Claude Whiteboards: Turn a Paper Sketch Into a Board（2026-12-02）",
+    "url": "https://exploreaitogether.com/claude-whiteboards-guide/"
+   },
+   {
+    "title": "eesel：Claude Whiteboards: what it does, who gets it, and where it stops（2026-11-11）",
+    "url": "https://www.eesel.ai/blog/claude-whiteboards"
+   },
+   {
+    "title": "PricingSaaS：Anthropic opened Claude Sheets and Whiteboards to Free plan users（2026-12-18）",
+    "url": "https://pricingsaas.com/news/article/anthropic-opened-claude-sheets-and-whiteboards-to-free-plan-users"
+   }
+  ],
+  "file": "20261222.mp3",
+  "audio": "release",
+  "cover": "covers/20261222.jpg",
+  "bytes": 9290440,
+  "duration_sec": 581
  }
 ]
