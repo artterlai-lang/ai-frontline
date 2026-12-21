@@ -11,6 +11,7 @@ import argparse, base64, json, os, struct, sys, time, urllib.error, urllib.reque
 API = "https://generativelanguage.googleapis.com/v1beta/interactions"
 STYLE = ("台灣人說國語的自然口音，像跟同事聊天一樣親切、輕鬆，語速自然，不要播音腔。"
          "一字不差照稿唸，不要自己加或刪任何字，包括語助詞。"
+         "多音字和兩岸讀音不同的字，一律用台灣教育部國語辭典的讀音（例如星期的期念二聲、企業的企念四聲、垃圾念ㄌㄜˋㄙㄜˋ）。"
          "你是 Podcast 裡坐在主持人旁邊的來賓，用好奇、真誠的語氣接話或提問")
 
 
