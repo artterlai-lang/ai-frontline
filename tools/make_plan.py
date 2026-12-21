@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """把「標註稿」變成：逐字稿、混音計畫 plan.json、送去配音站的逐行工作檔與一鍵寫入指令。
 標註稿每行：  H|文字      主持人（皓韋複製聲音）
-              M|文字      第二聲音（只給短句：聽眾會問的問題、改寫引述的大意）
+              M|文字      第二聲音（只給短句：聽眾會問的問題、改寫引述的大意）；2026-12-21 起用 Gemini 語音（Sulafat）
 行尾可加標記（可多個，用空白隔開）：@trans 轉場音效  @sting 提示音  @outro 收尾音效  @jingle 這行之前先播片頭音樂  @gap=0.5 前面停頓秒數
-用法：python3 make_plan.py <標註稿.txt> <YYYYMMDD> <輸出資料夾> [--seeds 56789,1337,777]
+用法：python3 make_plan.py <標註稿.txt> <YYYYMMDD> <輸出資料夾> [--m-engine gemini|magpie] [--takes 2] [--seeds 56789,1337,777]
+  第二聲音預設 gemini：每行 --takes 個候選，工作檔 <date>_NN_g<k>.gemini；改回 BlueMagpie 用 --m-engine magpie（--seeds 種子）
 輸出：<資料夾>/<date>.txt（逐字稿，一行一段）、plan.json、push_jobs.sh（在 Mac 上執行即建立待配音工作檔）
 """
 import sys, re, json, os, argparse
 ap = argparse.ArgumentParser(); ap.add_argument("annot"); ap.add_argument("date"); ap.add_argument("out"); ap.add_argument("--seeds", default="56789,1337,777")
+ap.add_argument("--m-engine", default="gemini", choices=["gemini", "magpie"]); ap.add_argument("--takes", type=int, default=2)
 a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
 seeds = a.seeds.split(","); plan = []; jobs = []
 for ln in open(a.annot, encoding="utf-8").read().splitlines():
@@ -18,6 +20,7 @@ for ln in open(a.annot, encoding="utf-8").read().splitlines():
     gap = next((float(t[4:]) for t in tags if t.startswith("gap=")), 0.0 if i == 1 else 0.35)
     plan.append({"i": i, "v": v, "text": txt, "gap": gap, "sfx": sfx, "jingle": "jingle" in tags, "chars": len(txt)})
     if v == "H": jobs.append((f"{a.date}_{i:02d}.haowei", txt))
+    elif a.m_engine == "gemini": jobs += [(f"{a.date}_{i:02d}_g{k}.gemini", txt) for k in range(1, a.takes + 1)]
     else: jobs += [(f"{a.date}_{i:02d}_s{s}.mag{s}", txt) for s in seeds]
 json.dump(plan, open(f"{a.out}/plan.json", "w"), ensure_ascii=False, indent=1)
 open(f"{a.out}/{a.date}.txt", "w", encoding="utf-8").write("\n".join(x["text"] for x in plan) + "\n")
