@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""第二聲音（BlueMagpie）每句都有開頭撞擊聲、有時尾巴多出幻覺音節。這支程式：
+"""第二聲音每句的頭尾清理與挑候選。BlueMagpie 每句都有開頭撞擊聲、有時尾巴多出幻覺音節；
+Gemini（2026-12-21 起的預設）沒有撞擊聲，但句尾偶爾自己多加「欸／喔」，同樣靠辨識時間點切掉。這支程式：
 1. 用語音辨識的字詞時間點，只留「第一個字前 0.13 秒～最後一個字後一點」，之外全部切掉；
 2. 80Hz 高通＋淡入淡出；
 3. 同一行有多個候選（不同種子）時，挑辨識最吻合、前後半音色最一致的一個。
 用法（要在聽寫員資料夾 ~/asr 內執行，因為要載入辨識模型）：
   cd /home/claude/asr && python3 clean_m.py <plan.json> --src <成品資料夾> --date YYYYMMDD --out <cl資料夾>
-候選檔名：<date>_<行號2位>_s<種子>.mag<種子>.mp3；輸出 <out>/seg<行號>.wav 與 <out>/best.json。
+候選檔名：Gemini <date>_<行號2位>_g<k>.gemini.mp3，或 BlueMagpie <date>_<行號2位>_s<種子>.mag<種子>.mp3；輸出 <out>/seg<行號>.wav 與 <out>/best.json。
 """
 import sys, glob, os, re, json, subprocess, difflib, argparse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -60,7 +61,7 @@ def consist(x):  # 前半與後半的音色差距，越小越一致
 best = {}; low = []
 for x in json.load(open(a.plan)):
     if x["v"] != "M": continue
-    n = x["i"]; cands = sorted(glob.glob(f"{a.src}/{a.date}_{n:02d}_s*.mag*.mp3")); res = []
+    n = x["i"]; cands = sorted(glob.glob(f"{a.src}/{a.date}_{n:02d}_g*.gemini.mp3") + glob.glob(f"{a.src}/{a.date}_{n:02d}_s*.mag*.mp3")); res = []
     for f in cands:
         y, sc, t1, t2 = cut(load(f), x["text"])
         if y is None: continue
