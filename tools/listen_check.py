@@ -92,6 +92,9 @@ class K:
 
 
 def compare(script_line, heard):
+    # 辨識器的大陸慣用詞：稿子寫「登入」，聽寫常寫成「登录」，不算念錯
+    if "登入" in script_line and "登錄" not in script_line:
+        heard = heard.replace("登录", "登入").replace("登錄", "登入")
     a, b = tokens(script_line), tokens(heard, conv=True)
     ka = [K(k) for _, k in a]
     kb = [K(k) for _, k in b]
@@ -102,6 +105,8 @@ def compare(script_line, heard):
             continue
         sa = "".join(t for t, _ in a[i1:i2])
         sb = "".join(t for t, _ in b[j1:j2])
+        if sa == sb:   # 聽寫是同一個字，只是拼音套件依前後文查到不同讀音：不是念錯（也不能證明多音字念對，見 多音字校對.py）
+            continue
         eng = all(t.isascii() for t, _ in a[i1:i2] + b[j1:j2]) or (sa and all(t.isascii() for t, _ in a[i1:i2]))
         issues.append({"位置": [i1, max(i2, i1 + 1)], "稿": sa, "聽到": sb,
                        "稿讀音": " ".join(x.k for x in ka[i1:i2]), "聽到讀音": " ".join(x.k for x in kb[j1:j2]),
