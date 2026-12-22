@@ -20,6 +20,7 @@ a = ap.parse_args()
 PARTNER = ""                # 對談搭檔的名字；皓韋還沒定，留空＝只報角色不報名字。定案後填這裡，並改 每日流程.md「對談搭檔」一節
 REJECTED = ["小美"]          # 皓韋明講不要的名字（2026-12-23），稿子裡出現就要改
 WHO = PARTNER or "搭檔"
+MUST_SAY = {"20261224": ["還沒有被定義", "留言"]}   # 皓韋指定某一天搭檔自我介紹要講到的話（EP29 向聽眾徵名）
 INTRO = re.compile(r"語音模型")   # 自我介紹每集都有，不算重複句，也不算「AI 製作」說明
 AI_SELF = re.compile(r"AI\s*(完成|整理|製作|做的|選題|合成)|(由|是|靠|用)\s*AI\s*(幫忙|來)?(做|整理|選題|製作|完成)")
 DATE = re.compile(r"[〇零一二三四五六七八九十]+年|[一二三四五六七八九十]+月[一二三四五六七八九十]+日|星期[一二三四五六日]")
@@ -122,6 +123,8 @@ if raw:
         notes.append("開頭沒有主持人的自我介紹（賴皓韋的語音模型）")
     if not any(l[0] == "M" and re.search(r"\s@hi\b", l) and PARTNER in l for l in head):
         notes.append(f"開頭沒有{WHO}的自我介紹（行尾加 @hi）")
+    hi_text = "".join(l for l in raw[:12] if l[0] == "M" and re.search(r"\s@hi\b", l))
+    notes += [f"搭檔的自我介紹要講到「{w}」（皓韋指定）" for w in MUST_SAY.get(today, []) if w not in hi_text]
     for i, l in enumerate(raw, 1):
         notes += [f"第 {i} 行用了皓韋不要的名字「{w}」" for w in REJECTED if w in l]
     if not 10 <= len(pos) <= 14:
