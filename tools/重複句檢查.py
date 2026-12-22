@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""送配音前檢查：這一集有沒有和最近幾集重複的固定句（2026-12-22 皓韋指示：不要太制式）。
+"""送配音前檢查（皓韋 2026-12-22、12-23 指示）：
+1. 有沒有和最近幾集重複的固定句。
+2. 「依、根據、按照」這類連接詞有沒有一直用同一個，「依」前後有沒有念起來像「一一」的疊音。
 用法：python3 tools/重複句檢查.py <今天的稿.annot.txt 或 .txt> [--scripts scripts] [--last 7]
 有「✗ 要改寫」時結束碼為 1。
 """
-import argparse, difflib, re, sys
+import argparse, collections, difflib, random, re, sys
 from pathlib import Path
 
 ap = argparse.ArgumentParser()
@@ -50,9 +52,46 @@ for n, s, k in sentences(draft):
         bad += 1
         print(f"✗ 要改寫　第 {n} 行：{s}\n    　像 {'、'.join(sorted(past[m[0]][1]))}：{past[m[0]][0]}")
 
+# --- 連接詞：「依」家族與疊音 ---
+FIXED = r"依(?!賴|然|舊|序|靠|附|法|依|偎|戀|存|歸|稀)"          # 這些是固定詞，不算連接詞
+SRC = re.compile(rf"依照|依據|根據|按照|{FIXED}")
+YI = "一壹依醫衣伊已以亦易益意義議譯億藝異疑宜移遺怡乙椅"       # 念起來是「一」的常見字（不分聲調）
+GAP = r"[\s，、：；「」『』《》]*"
+CLASH = re.compile(rf"[{YI}EeIi]{GAP}{FIXED}|依{GAP}[{YI}]|依{GAP}[A-Za-z]|{FIXED}[^。？！]{{0,24}}\bE[A-Z]+\b")
+POOL = ["根據 X 的報導", "X 報導", "X 提到", "按照 X 的說法", "X 的整理是", "照 X 的講法",
+        "從 X 的報導來看", "我看到 X 這樣寫", "這是 X 某月某日的報導（放句尾）", "依據 X 的資料", "翻開 X 的報告"]
+
+def tip():
+    return "　可以試：" + "／".join(random.sample(POOL, 3)) + "（換了要念一次，意思要通）"
+
+same = bad
+used, last_seen = collections.Counter(), {}
+print()
+for n, l in draft:
+    for m in CLASH.finditer(l):
+        bad += 1
+        print(f"✗ 要改寫　第 {n} 行：「{m.group().strip()}」念起來容易變成「一一」或黏在一起\n   " + tip())
+    for m in SRC.finditer(l):
+        w = m.group()
+        used[w] += 1
+        limit = 1 if w == "依" else 3
+        if used[w] > limit:
+            bad += 1
+            print(f"✗ 要改寫　第 {n} 行：這集第 {used[w]} 次用「{w}」（上限 {limit}）：…{l[m.start():m.start()+16]}…\n   " + tip())
+        elif n - last_seen.get(w, -99) <= 3:
+            bad += 1
+            print(f"✗ 要改寫　第 {n} 行：「{w}」和第 {last_seen[w]} 行靠太近\n   " + tip())
+        last_seen[w] = n
+print("交代來源的連接詞次數：" + ("、".join(f"{w} {c}" for w, c in used.most_common()) or "無"))
+
+START = re.compile(r"^(不過|可是|但是|但|所以|而且|另外|接著|其實|然後|因為|如果|還有|最後)")
+starts = collections.Counter(m.group(1) for _, l in draft for x in re.split(r"[。？！]", l) if (m := START.match(x.strip())))
+many = [f"{w} {c}" for w, c in starts.most_common() if c > 4]
+print("句子開頭用太多次的詞（超過四次，挑幾句換掉）：" + ("、".join(many) or "無"))
+
 hit = [(n, l) for n, l in draft if AI_SELF.search(l)]
 recent = [p.stem for p in old if any(AI_SELF.search(l) for _, l in lines(p))]
-print(f"\n比對了 {len(old)} 集（{old[0].stem}～{old[-1].stem}），重複或太像的句子 {bad} 句。")
+print(f"\n比對了 {len(old)} 集（{old[0].stem}～{old[-1].stem}），重複或太像的句子 {same} 句；連同連接詞，要改寫的共 {bad} 處。")
 print("提到「AI 製作」的行（人工看一下，談別人用 AI 的不算）：" + ("、".join(f"第 {n} 行" for n, _ in hit) or "無"))
 print("最近提過的集數：" + ("、".join(recent) or "無"))
 sys.exit(1 if bad else 0)
