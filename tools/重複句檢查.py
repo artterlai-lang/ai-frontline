@@ -3,6 +3,7 @@
 """送配音前檢查（皓韋 2026-12-22、12-23 指示）：
 1. 有沒有和最近幾集重複的固定句。
 2. 「依、根據、按照」這類連接詞有沒有一直用同一個，「依」前後有沒有念起來像「一一」的疊音。
+3. 對談搭檔（M 行）的出場次數、字數比例、工作種類（標註稿才檢查）。
 用法：python3 tools/重複句檢查.py <今天的稿.annot.txt 或 .txt> [--scripts scripts] [--last 7]
 有「✗ 要改寫」時結束碼為 1。
 """
@@ -16,6 +17,8 @@ ap.add_argument("--last", type=int, default=7)
 ap.add_argument("--ratio", type=float, default=0.75)
 a = ap.parse_args()
 
+PARTNER = "小美"            # 對談搭檔的名字，和 每日流程.md「對談搭檔」一節一致
+INTRO = re.compile(rf"語音模型|我是{PARTNER}|{PARTNER}在這")   # 自我介紹每集都有，不算重複句，也不算「AI 製作」說明
 AI_SELF = re.compile(r"AI\s*(完成|整理|製作|做的|選題|合成)|(由|是|靠|用)\s*AI\s*(幫忙|來)?(做|整理|選題|製作|完成)")
 DATE = re.compile(r"[〇零一二三四五六七八九十]+年|[一二三四五六七八九十]+月[一二三四五六七八九十]+日|星期[一二三四五六日]")
 
@@ -23,7 +26,7 @@ def lines(p):
     out = []
     for n, l in enumerate(Path(p).read_text(encoding="utf-8").splitlines(), 1):
         l = re.sub(r"^[HM]\|", "", l.strip())
-        out.append((n, re.sub(r"\s@[a-z]+(=[\d.]+)?", "", l)))
+        out.append((n, re.sub(r"\s@\S+", "", l)))
     return out
 
 def sentences(ls):
@@ -48,7 +51,7 @@ bad = 0
 draft = lines(a.draft)
 for n, s, k in sentences(draft):
     m = difflib.get_close_matches(k, past, n=1, cutoff=a.ratio)
-    if m:
+    if m and not INTRO.search(s):
         bad += 1
         print(f"✗ 要改寫　第 {n} 行：{s}\n    　像 {'、'.join(sorted(past[m[0]][1]))}：{past[m[0]][0]}")
 
@@ -89,9 +92,54 @@ starts = collections.Counter(m.group(1) for _, l in draft for x in re.split(r"[�
 many = [f"{w} {c}" for w, c in starts.most_common() if c > 4]
 print("句子開頭用太多次的詞（超過四次，挑幾句換掉）：" + ("、".join(many) or "無"))
 
+# --- 對談搭檔（M 行）---
+raw = [l.strip() for l in Path(a.draft).read_text(encoding="utf-8").splitlines() if re.match(r"[HM]\|", l.strip())]
+if raw:
+    clean = lambda l: re.sub(r"\s@\S+", "", l[2:]).strip()
+    JOBS = {"ask": "提問", "sum": "總結", "re": "換句話說", "ex": "舉一反三"}
+    role, pos, notes = collections.Counter(), [], []
+    for i, l in enumerate(raw, 1):
+        if l[0] != "M":
+            continue
+        tags = re.findall(r"\s@(\w+)", l)
+        if "hi" in tags:
+            role["hi"] += 1
+            continue
+        pos.append(i)
+        if len(clean(l)) > 50:
+            notes.append(f"第 {i} 行超過 50 字，拆成兩行")
+        k = next((t for t in tags if t in JOBS), None)
+        role[k] += 1
+        if k is None:
+            notes.append(f"第 {i} 行沒有標 @ask／@sum／@re／@ex")
+    total = sum(len(clean(l)) for l in raw)
+    share = sum(len(clean(l)) for l in raw if l[0] == "M") / max(total, 1)
+    head = [l for l in raw[:12]]
+    if not any(l[0] == "H" and "語音模型" in l for l in head):
+        notes.append("開頭沒有主持人的自我介紹（賴皓韋的語音模型）")
+    if not any(l[0] == "M" and PARTNER in l for l in head):
+        notes.append(f"開頭沒有{PARTNER}的自我介紹（行尾加 @hi）")
+    if not 10 <= len(pos) <= 14:
+        notes.append(f"出場 {len(pos)} 次，要 10～14 次（自我介紹不算）")
+    if share > 0.15:
+        notes.append(f"字數佔 {share:.0%}，超過一成五")
+    if sum(1 for k in JOBS if role[k]) < 3:
+        notes.append("四種工作用不到三種")
+    if pos and role["ask"] * 2 > len(pos):
+        notes.append(f"提問 {role['ask']} 次，超過一半")
+    if role["sum"] < 2:
+        notes.append(f"總結只有 {role['sum']} 次，要二到三次")
+    for x, y in zip([0] + pos, pos + [len(raw) + 1]):
+        if y - x - 1 > 10:
+            notes.append(f"第 {x + 1}～{y - 1} 行連續 {y - x - 1} 行沒有{PARTNER}")
+    print(f"\n{PARTNER}出場 {len(pos)} 次，字數佔 {share:.1%}；" + "、".join(f"{v} {role[k]}" for k, v in JOBS.items()))
+    for x in notes:
+        bad += 1
+        print("✗ 要改　" + x)
+
 hit = [(n, l) for n, l in draft if AI_SELF.search(l)]
 recent = [p.stem for p in old if any(AI_SELF.search(l) for _, l in lines(p))]
-print(f"\n比對了 {len(old)} 集（{old[0].stem}～{old[-1].stem}），重複或太像的句子 {same} 句；連同連接詞，要改寫的共 {bad} 處。")
+print(f"\n比對了 {len(old)} 集（{old[0].stem}～{old[-1].stem}），重複或太像的句子 {same} 句；連同連接詞與對談搭檔，要改的共 {bad} 處。")
 print("提到「AI 製作」的行（人工看一下，談別人用 AI 的不算）：" + ("、".join(f"第 {n} 行" for n, _ in hit) or "無"))
 print("最近提過的集數：" + ("、".join(recent) or "無"))
 sys.exit(1 if bad else 0)
