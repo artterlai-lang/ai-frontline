@@ -17,8 +17,10 @@ ap.add_argument("--last", type=int, default=7)
 ap.add_argument("--ratio", type=float, default=0.75)
 a = ap.parse_args()
 
-PARTNER = "小美"            # 對談搭檔的名字，和 每日流程.md「對談搭檔」一節一致
-INTRO = re.compile(rf"語音模型|我是{PARTNER}|{PARTNER}在這")   # 自我介紹每集都有，不算重複句，也不算「AI 製作」說明
+PARTNER = ""                # 對談搭檔的名字；皓韋還沒定，留空＝只報角色不報名字。定案後填這裡，並改 每日流程.md「對談搭檔」一節
+REJECTED = ["小美"]          # 皓韋明講不要的名字（2026-12-23），稿子裡出現就要改
+WHO = PARTNER or "搭檔"
+INTRO = re.compile(r"語音模型")   # 自我介紹每集都有，不算重複句，也不算「AI 製作」說明
 AI_SELF = re.compile(r"AI\s*(完成|整理|製作|做的|選題|合成)|(由|是|靠|用)\s*AI\s*(幫忙|來)?(做|整理|選題|製作|完成)")
 DATE = re.compile(r"[〇零一二三四五六七八九十]+年|[一二三四五六七八九十]+月[一二三四五六七八九十]+日|星期[一二三四五六日]")
 
@@ -48,10 +50,11 @@ for p in old:
         past.setdefault(k, (s, set()))[1].add(p.stem)
 
 bad = 0
+hi_lines = {n for n, l in enumerate(Path(a.draft).read_text(encoding="utf-8").splitlines(), 1) if re.search(r"\s@hi\b", l)}
 draft = lines(a.draft)
 for n, s, k in sentences(draft):
     m = difflib.get_close_matches(k, past, n=1, cutoff=a.ratio)
-    if m and not INTRO.search(s):
+    if m and not INTRO.search(s) and n not in hi_lines:
         bad += 1
         print(f"✗ 要改寫　第 {n} 行：{s}\n    　像 {'、'.join(sorted(past[m[0]][1]))}：{past[m[0]][0]}")
 
@@ -117,8 +120,10 @@ if raw:
     head = [l for l in raw[:12]]
     if not any(l[0] == "H" and "語音模型" in l for l in head):
         notes.append("開頭沒有主持人的自我介紹（賴皓韋的語音模型）")
-    if not any(l[0] == "M" and PARTNER in l for l in head):
-        notes.append(f"開頭沒有{PARTNER}的自我介紹（行尾加 @hi）")
+    if not any(l[0] == "M" and re.search(r"\s@hi\b", l) and PARTNER in l for l in head):
+        notes.append(f"開頭沒有{WHO}的自我介紹（行尾加 @hi）")
+    for i, l in enumerate(raw, 1):
+        notes += [f"第 {i} 行用了皓韋不要的名字「{w}」" for w in REJECTED if w in l]
     if not 10 <= len(pos) <= 14:
         notes.append(f"出場 {len(pos)} 次，要 10～14 次（自我介紹不算）")
     if share > 0.15:
@@ -131,8 +136,8 @@ if raw:
         notes.append(f"總結只有 {role['sum']} 次，要二到三次")
     for x, y in zip([0] + pos, pos + [len(raw) + 1]):
         if y - x - 1 > 10:
-            notes.append(f"第 {x + 1}～{y - 1} 行連續 {y - x - 1} 行沒有{PARTNER}")
-    print(f"\n{PARTNER}出場 {len(pos)} 次，字數佔 {share:.1%}；" + "、".join(f"{v} {role[k]}" for k, v in JOBS.items()))
+            notes.append(f"第 {x + 1}～{y - 1} 行連續 {y - x - 1} 行沒有{WHO}")
+    print(f"\n{WHO}出場 {len(pos)} 次，字數佔 {share:.1%}；" + "、".join(f"{v} {role[k]}" for k, v in JOBS.items()))
     for x in notes:
         bad += 1
         print("✗ 要改　" + x)
