@@ -1044,5 +1044,45 @@
     "file": "20261224.mp3",
     "bytes": 8481271,
     "duration_sec": 530
+  },
+  {
+    "id": "20261225",
+    "number": 30,
+    "title": "EP30｜2026.12.25｜雲林工廠老闆夏綾那：一本沒人翻的客服手冊，用 NotebookLM 變成搜尋就有答案，但員工少兩成是她的自述、八十人以上可能不適用",
+    "pub": "2026-12-25T06:00:00+08:00",
+    "description": "二〇二五年十月二日，商業周刊刊出報導：雲林斗六寵物除臭品牌「臭味滾」創辦人夏綾那，最高學歷國中，拿 NotebookLM 把一本沒人翻的客服訓練手冊，變成員工搜尋就有答案，客服從兩到三人變一人；她還把約三成工作拆成最小單位。\n報導說員工少兩成、營收增加約百分之二十一，這些都是她與記者的說法，沒有第三方查核；她自己也說，八十人以上的公司可能不適用。NotebookLM 已在二〇二六年七月十六日改名 Gemini Notebook。本集照官方說明整理新增來源的步驟、每個來源五十萬字與免費五十個來源的上限，以及個人帳號與標準等級以上方案在回饋、人工審閱和訓練上的差別。\n學校新人交接手冊、家長常問問題的應用，是製作人的推想，沒有報導說有學校這樣做；本集沒有查個資法與教育部、新北市規定。學生個資與未去識別的公文，不要放進 AI 工具。",
+    "verification": "主軸是使用者實例：夏綾那（艾穎實業／臭味滾創辦人）接受商業周刊採訪，〈AI取代2成人力，營收反增逾20%！她國中畢業自學AI戰勝缺工〉，高士閔，商周第1977期，2025-10-02（原文有付費牆，只讀到導語；全文細節取自Yahoo新聞商周授權版2025-10-03，並與數位時代轉載2025-10-08核對，三者同一篇、不算獨立來源）。逐句核到原文：臭味滾並非沒有訓練手冊但厚厚一本沒人願意翻閱；她拿NotebookLM做訓練手冊、員工搜尋就能找到答案、客服部門如今只需一人（原本兩到三人）；約三成工作完全拆分；員工少兩成、營收由一億四千萬增至一億七千萬（約21%，2024年）；八十人以上可能不適用；沒有IT人員、經常往返台北上課；引言『鐵達尼號想轉向…』『以前我們一定要找一個會Excel的人』。員工與營收數字、客服人數等皆為她與記者的自述，沒有第三方查核，稿中已講明；報導沒說員工少兩成是離職未補或其他原因、客服後來去向，稿中講明不替它補。公司背景（2012年創立、年營收破億、外銷20餘國）與今周刊2023-07-04報導一致（獨立來源）。孫弘岳教授看法只講『他說』。NotebookLM已於2026-07-16改名Gemini Notebook：Google官方部落格與Workspace Updates公告一致，Tech Times獨立報導；既有共享筆記本與連結自動轉址。功能與步驟：新增來源、可用來源類型、每來源50萬字、檔案200MB、免費最多50個來源、答案不在來源就不回答且附行內引用、基本等級除非提供回饋否則不用於訓練（回饋時Google可審閱該次互動）、標準等級以上不由人工審閱也不用於改進模型、免費版用量為標準額度約每5小時刷新至每週上限，皆取自Google說明中心頁面；用量次數官方未列，稿中不寫。學校應用（新人交接手冊、家長常問問題）是製作人推想，並無學校這樣做的報導。商周報導為一年多前，沒有找到公司之後的更新。沒有查個資法與教育部、新北市規定。刻意不用：匿名貼文與業配式文章。",
+    "sources": [
+      {
+        "title": "商業周刊第1977期：AI取代2成人力，營收反增逾20%！她國中畢業自學AI戰勝缺工（高士閔，2025-10-02，付費牆）",
+        "url": "https://www.businessweekly.com.tw/Archive/Article?StrId=7013178"
+      },
+      {
+        "title": "Yahoo新聞（商業周刊授權刊載，2025-10-03）：同篇全文版",
+        "url": "https://tw.news.yahoo.com/ai%E5%8F%96%E4%BB%A32%E6%88%90%E4%BA%BA%E5%8A%9B-%E7%87%9F%E6%94%B6%E5%8F%8D%E5%A2%9E%E9%80%BE20-%E5%A5%B9%E5%9C%8B%E4%B8%AD%E7%95%A2%E6%A5%AD%E8%87%AA%E5%AD%B8ai%E6%88%B0%E5%8B%9D%E7%BC%BA%E5%B7%A5-070136672.html"
+      },
+      {
+        "title": "今周刊：臭味滾創業11年滾出破億營收、成功外銷20幾國（2023-07-04，公司背景交叉確認）",
+        "url": "https://www.businesstoday.com.tw/article/category/183016/post/202307040048/"
+      },
+      {
+        "title": "Google 官方部落格：NotebookLM is now Gemini Notebook（2026-07-16）",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/"
+      },
+      {
+        "title": "Tech Times：Google Names NotebookLM 'Gemini Notebook'（2026-07-16，獨立媒體）",
+        "url": "https://www.techtimes.com/articles/320779/20260716/google-names-notebooklm-gemini-notebook-lets-search-write-third-party-apps.htm"
+      },
+      {
+        "title": "Google 說明中心：Add or discover new sources for your notebook（Gemini Notebook）",
+        "url": "https://support.google.com/gemininotebook/answer/16215270"
+      }
+    ],
+    "topic_type": "user_story",
+    "cover": "covers/20261225.jpg",
+    "audio": "release",
+    "file": "20261225.mp3",
+    "bytes": 9036321,
+    "duration_sec": 565
   }
 ]
