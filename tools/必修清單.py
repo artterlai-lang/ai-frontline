@@ -2,9 +2,11 @@
 """從聆聽校對的報告挑出「一定要重配」的地方，不讓審查員直接當成誤判。2026-12-24
 
 用法：python3 必修清單.py <listen_check 的報告.json> <日期.注音.txt> --out 必修.json
-規則：兩位聽寫員在同一處，都聽成「同一個」和台灣注音不同的音（含聲調），就列為必修。
-      只差 ㄓㄗ、ㄔㄘ、ㄕㄙ、ㄣㄥ 的不列（台灣口音常見，兩個大陸模型本來就容易聽錯）。
-限制：聽寫員會偏好常見詞，必修不等於真的念錯；它的用途是強制重配再聽一次，不是下結論。
+規則：兩位聽寫員在同一處，都聽成「同一個」聲母或韻母不同的音，就列為必修。
+      只差聲調的不列：皓韋 12-24 聽 EP29，只差聲調的 7 處（韋位罰聰資資格）其實都念對。
+      只差 ㄓㄗ、ㄔㄘ、ㄕㄙ、ㄣㄥ 的也不列（台灣口音常見，兩個大陸模型本來就容易聽錯）。
+限制：必修不等於真的念錯，用途是強制重配再聽一次。聽寫員會照意思寫字，念錯也可能寫對：
+      EP29 的「機關」念成ㄍㄟ，兩位都寫「机关」，這支抓不到。
 兩位聽成不同的音、或只有一位聽錯，仍照原本流程交給老師判讀。有必修就 exit 1。
 """
 import argparse, json, os, re, sys
@@ -12,7 +14,7 @@ from pypinyin import Style, lazy_pinyin
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from listen_check import TOK, compare, t2s
 
-ACCENT = str.maketrans("ㄓㄔㄕㄥ", "ㄗㄘㄙㄣ")
+LOOSE = str.maketrans("ㄓㄔㄕㄥ", "ㄗㄘㄙㄣ", "ˊˇˋ˙")  # 口音不分、不看聲調
 LISTENERS = ("SenseVoice", "Paraformer")
 
 
@@ -42,8 +44,7 @@ def must_fix(result, row):
         a, b = (zhuyin(f[pos]["聽到"]) for f in found)
         want = row[pos[0]:pos[1]]
         if a != b or not a: continue
-        if len(a) == len(want) and all(not w or h in w or h.translate(ACCENT) in {x.translate(ACCENT) for x in w} or "˙" in "".join(w) + h
-                                       for h, (_, w) in zip(a, want)): continue
+        if len(a) == len(want) and all(not w or h.translate(LOOSE) in {x.translate(LOOSE) for x in w} for h, (_, w) in zip(a, want)): continue
         out.append({"字": "".join(c for c, _ in want), "應念": " ".join("/".join(sorted(w)) for _, w in want), "兩位都聽成": found[0][pos]["聽到"], "聽到的音": " ".join(a)})
     return out
 
