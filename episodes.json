@@ -1084,5 +1084,37 @@
     "file": "20261225.mp3",
     "bytes": 9036321,
     "duration_sec": 565
+  },
+  {
+    "id": "20261226",
+    "number": 31,
+    "title": "EP31｜2026.12.26｜AI 省下的時間，誰拿走了？美國普查局、東北大學、Indeed 三份調查：約百分之九的人占了一半，但全是自己估的，也沒有台灣數字",
+    "pub": "2026-12-26T06:00:00+08:00",
+    "description": "二〇二六年八月十一日，美國普查局發表上班族用 AI 的調查（九月二十四日修訂）；十二月初，Digital Trends 等媒體報導東北大學的調查；十二月二十二日，Indeed Hiring Lab 發表八國調查。三份放在一起看：用 AI 的人變多了，好處卻分得不平均。\n東北大學調查（媒體整理）說，約百分之九的美國上班族，占了 AI 省下時間的大約一半；Indeed 調查裡，用的人多了九個百分點，覺得有效率的只多不到兩個百分點。省了多少時間都是受訪者自己估的，三份調查都不是在台灣做的，沒有台灣數字，也沒有學校的數字。\n學校行政怎麼想、校慶開學前省下的時間歸誰，是製作人的推想，不是調查的結論；本集沒有查法規。試用時不要放學生個資或未去識別的公文。",
+    "verification": "主軸是三份獨立機構的調查：①美國普查局（Renee Stepler，2026-08-11，2026-09-24 以更新權重修訂；一手，資料為 2026 年三月家戶調查）：百分之五十六的工作者用 AI 做過至少一項工作；上週有用 AI 者自估省時（不到一小時 25%、一到兩小時 31%、三到四小時 15%、超過四小時 15%、沒省到 10%、更花時間 4%）；各項任務比例與學歷、性別、年齡差異，皆取自該文。②Indeed Hiring Lab（Abby Hiller、Yusuke Aoki，2026-12-22；一手）：YouGov 八國網路調查，2025 第二季 80,936 人、2026 第二季 82,762 人，兩年不同受訪者；工作用 AI 44%→53%，覺得有效率 48%→50%，用的人增加九個百分點、覺得有效率只增 1.8 個百分點，各項差距與擔心比例皆取自該文，並已註明因問法不同、不可直接與去年比的題目。③東北大學調查（2026-06-21 至 08-11，38,375 位成人、20,275 位工作者）：研究團隊原始報告沒有讀到，只讀到 Digital Trends（2026-12-09）與 Let's Data Science（2026-12-10）兩家整理，數字一致但同樣衍生自同一研究，不算獨立驗證，稿中已講明；『約百分之九的人占約一半』各報導寫法略有出入（有寫約一半、有寫過半），稿中只說大約一半；男性 38%、女性 27% 只有 Let's Data Science 一家且未說明門檻，稿中註明只找到一家。Lazer 的說法只引用報導中查得到的『受益者較多是高學歷、高收入、較常是男性，差距可能縮小但目前看起來在拉大』。三份調查的省時數字皆為受訪者自估，東北大學的報導另說明樣本為非隨機網路樣本、未計入 AI 可能多耗掉的時間。刻意排除：轉述 Indeed 的低品質網站、無法核實的說法。沒有台灣數據，也沒有學校數據。",
+    "sources": [
+      {
+        "title": "美國普查局：About a Third of Workers Who Used AI in the Last Week Said They Completed Tasks One to Two Hours Faster（Renee Stepler，2026-08-11）",
+        "url": "https://www.census.gov/library/stories/2026/08/ai-use-at-work.html"
+      },
+      {
+        "title": "Indeed Hiring Lab：Two Workforces, One Year Later（Abby Hiller、Yusuke Aoki，2026-12-22）",
+        "url": "https://hiringlab.indeed.com/2026/12/22/ai-use-is-spreading-so-are-expectations-and-concerns/"
+      },
+      {
+        "title": "Digital Trends：東北大學調查報導（2026-12-09）",
+        "url": "https://digitaltrends.com/computing/ai-seems-to-save-workers-time-but-one-small-group-is-getting-the-lions-share"
+      },
+      {
+        "title": "Let's Data Science：Northeastern survey finds few workers capture about half of AI time savings（2026-12-10）",
+        "url": "https://letsdatascience.com/news/northeastern-survey-finds-few-workers-capture-about-half-of-8e41ca6c"
+      }
+    ],
+    "topic_type": "field_news",
+    "cover": "covers/20261226.jpg",
+    "audio": "release",
+    "file": "20261226.mp3",
+    "bytes": 9751031,
+    "duration_sec": 609
   }
 ]
