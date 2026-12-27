@@ -1156,5 +1156,33 @@
   "file": "20261227.mp3",
   "bytes": 9511541,
   "duration_sec": 594
+ },
+ {
+  "id": "20261228",
+  "number": 33,
+  "title": "EP33｜2026.12.28｜紀錄片製作人 Tim McAleer：兩萬張老照片讓 AI 寫初稿，但找不到證據就停下來問人，這是他的自述，沒有省時間的數字",
+  "pub": "2026-12-28T06:00:00+08:00",
+  "description": "這一集讀的是兩份資料：PBS Standards 網站今年五月二十六日刊出的問答，以及 Claire Vo 主持的節目 How I AI 去年十一月十七日那一集。主角是 Ken Burns 的製作公司 Florentine Films 的製作人 Tim McAleer：他們拍 Muhammad Ali 時有大約兩萬張照片、一百多個小時的影片，他怎麼讓 AI 先寫描述的初稿、怎麼設計「只根據證據、找不到就停下來問人、AI 寫的只是初稿」的規則，以及他不用 AI 生成片中內容的界線。\n\n這些都是他自己的說法加節目頁面的整理，沒有省了多少時間的數字，我也沒找到第三方驗證。學校的轉換（校史照片、舊照片整理）是製作人的推想；學生的臉和姓名屬於個資，傳到外部 AI 服務之前要先問校內資安與個資規定，這集沒有查法規條文。\n\n今天的小實驗：找五張沒有人物的舊照片，每張先寫年份、地點、活動，比較「只給照片」和「補上三行資料」兩種描述的差別。",
+  "verification": "主軸是 Tim McAleer 的自述，兩個來源彼此獨立：①PBS Standards「Five Questions with Tim McAleer」（2026-05-26，Marcia Apperson）：2015 年加入 Florentine Films；不用 AI 生成片中內容；Breadcrumbs 與 AutoLog 的設計（只根據證據、缺證據停下來請人補、約兩頁系統提示、AI 欄位是初稿、人名日期地點人工核實）；Muhammad Ali 約兩萬張照片、一百多小時影片、三十五場訪談；OCR 可能編造；給地方公視製作人的建議。②How I AI 節目（Claire Vo，2025-11-17）及其節目頁（Lenny's Newsletter、ChatPRD；ChatPRD 是主持人自己的公司，非獨立）：照片描述從貼進 ChatGPT 改成程式送 API、附上檔案內嵌資料後變具體；影片每五秒取一張；Flip Flop 與 OCR Party；一千四百張照片。兩者在規模、證據原則、人工核實上一致。限制：全是自述或節目頁整理，沒有省時間的數字，也沒有第三方驗證；How I AI 是約一年前的節目，但 PBS 問答（今年五月）仍描述同一套做法；團隊在美國，與台灣學校條件不同。刻意排除：wave.co 的 AI 自動筆記（非逐字稿，其中的引句稿中未使用）；筆記裡姓名拼成 McLear，採 PBS 與 Lenny 的 McAleer。學校應用是製作人推想，已用「我猜」標明；未查詢或引用任何法規條文。",
+  "sources": [
+   {
+    "title": "PBS Standards：Five Questions with Tim McAleer, Producer with Florentine Films（2026-05-26）",
+    "url": "https://www.pbs.org/standards/blogs/standards-articles/five-questions-with-tim-mcaleer-producer-with-florentine-films/"
+   },
+   {
+    "title": "Lenny's Newsletter：How I AI 該集頁面（2025-11-17）",
+    "url": "https://www.lennysnewsletter.com/p/nobody-wanted-to-do-this-work-how"
+   },
+   {
+    "title": "ChatPRD：How I AI，Tim McAleer 的紀錄片 AI 工作流程（節目主持人自家頁面）",
+    "url": "https://www.chatprd.ai/how-i-ai/ai-workflows-for-documentary-filmmaking"
+   }
+  ],
+  "topic_type": "user_story",
+  "cover": "covers/20261228.jpg",
+  "audio": "release",
+  "file": "20261228.mp3",
+  "bytes": 10147675,
+  "duration_sec": 634
  }
 ]
