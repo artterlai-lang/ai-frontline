@@ -1220,5 +1220,37 @@
     "file": "20261230.mp3",
     "bytes": 10374208,
     "duration_sec": 648
+  },
+  {
+    "id": "20261231",
+    "number": 35,
+    "title": "EP35｜2026.12.31｜十六位主管公開自己的 AI 失誤：太慢導入，員工改用個人帳號繞過去，但這是他們的自述，沒有可驗證的數字",
+    "pub": "2026-12-31T06:00:00+08:00",
+    "description": "十二月十四日，Fast Company 刊出《16 AI mistakes that changed how leaders work》，署名 Fast Company Impact Council，是十六位主管用第一人稱寫的 AI 失誤自述。這集挑出幾位：Work for America 的 Caitlin Lewis 因擔心隱私延後讓團隊用 Claude 連接器，同事改用個人帳號；High Vibe PR 的 Kalie Moore、Brooklinen 的 Billy May、UNICEF USA 的 Michele Walsh、Rokt 的 Elizabeth Buchanan、Fantasy 的 Firdosh Tangri 等人的經驗，並對照 Microsoft 與 LinkedIn（2024-05-08）、Fasoo AI（2026-10-28）兩份有侷限的調查。\n\n這十六段是邀請制主管社群的投稿，全部是自述，沒有可驗證的前後數字；兩份調查一份是兩年半前、一份是賣資安產品的公司做的小樣本。學校與行政的段落是製作人的推想；這集沒有查個資法與學校資安規定。\n\n今天的小任務：找一位同事問「你實際上都怎麼用 AI」，不問有沒有違規，問卡在哪裡。",
+    "verification": "主軸是 Fast Company 2026-12-14 刊出的《16 AI mistakes that changed how leaders work》，署名 Fast Company Impact Council；該社群為邀請制，成員可與編輯合作投稿（fcimpactcouncil.com），所以十六段都是本人自述的投稿，不是記者採訪，成效與經過都沒有第三方驗證，也沒有可驗證的前後數字；稿中逐段標明『她說、他說』。文章是透過網頁摘要工具讀取，稿中只轉述、不引用原文長句。獨立資料只用來說明『這種狀況不是單一個案』：①Microsoft 與 LinkedIn 2024-05-08 新聞稿：三萬一千人、三十一國，78% 的 AI 使用者自帶工具上班（兩年半前、做報告的是 AI 廠商、不一定是個人帳號）；②Fasoo AI（南韓資安公司，賣資安產品）2026-10-28 調查，經首爾經濟日報報導：受訪151位大型機構資訊與資安人員，明令禁止生成式 AI 的機構占14.6%（約22人，為製作人自己換算），其中77.3%說仍有個人帳號使用（報導未說清是自己或看到同事）；全體88.7%說工作上用過個人帳號、只有19.2%的機構有追蹤或管控、最擔心內部資料被拿去訓練第三方模型28.3%；樣本小、自評、廠商調查。報導來自英文機器翻譯頁面。沒有查個資法與學校資安規定；學校相關段落都是製作人的推想。連接器、代理人兩個名詞稿中只做大意說明，沒有查官方文件。",
+    "sources": [
+      {
+        "title": "Fast Company Impact Council：16 AI mistakes that changed how leaders work（2026-12-14，會員投稿，第一人稱自述）",
+        "url": "https://www.fastcompany.com/91654293/16-ai-mistakes-that-changed-how-leaders-work"
+      },
+      {
+        "title": "Fast Company Impact Council 說明頁（邀請制主管社群，會員可與編輯合作投稿）",
+        "url": "https://fcimpactcouncil.com/"
+      },
+      {
+        "title": "Microsoft 與 LinkedIn 2024 Work Trend Index 新聞稿（2024-05-08，三萬一千人、三十一國，78% 的 AI 使用者自帶工具上班）",
+        "url": "https://news.microsoft.com/source/2024/05/08/microsoft-and-linkedin-release-the-2024-work-trend-index-on-the-state-of-ai-at-work/"
+      },
+      {
+        "title": "首爾經濟日報：Fasoo AI 調查（2026-10-28，151位受訪，廠商調查）",
+        "url": "https://en.sedaily.com/technology/2026/10/28/77-percent-use-personal-ai-accounts-even-where-firms-ban-it"
+      }
+    ],
+    "topic_type": "opinion",
+    "audio": "release",
+    "cover": "covers/20261231.jpg",
+    "bytes": 9969206,
+    "duration_sec": 623,
+    "file": "20261231.mp3"
   }
 ]
