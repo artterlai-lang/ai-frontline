@@ -20,6 +20,7 @@ OWNER = {"括": "ㄎㄨㄛˋ", "聘": "ㄆㄧㄣˋ", "液": "ㄧˋ"}
 COMMON = dict(zip("個要有那提只請上放家不法比從哪被百把思些正查於屬委單員句六見衝作",
                   "ㄍㄜˋ ㄧㄠˋ ㄧㄡˇ ㄋㄚˋ ㄊㄧˊ ㄓˇ ㄑㄧㄥˇ ㄕㄤˋ ㄈㄤˋ ㄐㄧㄚ ㄅㄨˋ ㄈㄚˇ ㄅㄧˇ ㄘㄨㄥˊ ㄋㄚˇ ㄅㄟˋ ㄅㄞˇ ㄅㄚˇ ㄙ ㄒㄧㄝ ㄓㄥˋ "
                   "ㄔㄚˊ ㄩˊ ㄕㄨˇ ㄨㄟˇ ㄉㄢ ㄩㄢˊ ㄐㄩˋ ㄌㄧㄡˋ ㄐㄧㄢˋ ㄔㄨㄥ ㄗㄨㄛˋ".split()))
+COMMON["台"] = "ㄊㄞˊ"
 COMMON["和"] = "ㄏㄜˊ"  # 連接詞念 ㄏㄢˋ 也對
 
 
@@ -37,7 +38,9 @@ def load_dict(path):
         for w, b, *_ in json.load(f):
             w = re.sub(r"[，。、；：！？\s]", "", w)
             r = tuple(norm(x) for x in (re.sub("[^ㄅ-ㄩˊˇˋ˙]", "", p) for p in (b or "").split()) if x)
-            if len(w) == len(r): words.setdefault(w, set()).add(r)
+            # 簡編本用正體「臺」，稿子寫「台」；沒對上會查到單字「台」的ㄧˊ（12-30 發現「台灣」被標錯）
+            if len(w) == len(r):
+                for k in {w, w.replace("臺", "台")}: words.setdefault(k, set()).add(r)
     return words
 
 
