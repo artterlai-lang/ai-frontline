@@ -1252,5 +1252,37 @@
     "bytes": 9969206,
     "duration_sec": 623,
     "file": "20261231.mp3"
+  },
+  {
+    "id": "20270101",
+    "number": 36,
+    "title": "EP36｜2027.01.01｜加州老師學 AI，培訓像抽籤：一位教了三十一年的老師靠同事學，州調查只有約兩成回覆，兩篇報導對報告重點的說法還不一樣",
+    "pub": "2027-01-01T06:00:00+08:00",
+    "description": "十二月二十一日，加州地方報 Palo Alto Online、Mountain View Voice、The Almanac 刊出同一篇客座投稿：加州想搶先布局 AI，老師的培訓卻像抽籤。這集整理文章裡 Gwen Minor（自述沒上過正式 AI 培訓）等人的說法、州調查與報告建議（About Chromebooks 十二月二十二日報導的排序與投稿不同），並對照 Gallup 與 Walton Family Foundation 十月十四日公布的全美教育人員調查（1,952 人，自評）。\n\n加州州調查的數字與報告建議，都是投稿轉述，製作人沒有讀到報告本文；Minor 的省時間估計是她自述。學校與行政的段落是製作人的推想；這集沒有查台灣的個資法與學校資安規定，也沒有台灣數字。",
+    "verification": "主軸是 2026-12-21 在 Palo Alto Online、Mountain View Voice、The Almanac 三家地方報同日刊出的客座投稿（同一篇，只算一個來源；作者為史丹佛研究生）。加州州調查與報告建議、Gwen Minor（Redwood City 六年級英文老師、教三十一年）與 Bob Bauer、Marti Lane、Sarah Levine 的說法（5月寄出2,375人、回覆523人、約三分之一為課堂老師、10%完全沒用AI、55%用於行政工作）與報告建議內容，都是這篇投稿轉述，製作人沒有讀到加州教育廳報告本文；About Chromebooks（2026-12-22）獨立報導同一份報告，確認小組50人、回覆超過520份，但對建議的排序不同（培訓排第三、最優先是把地方政策變強制），且兩篇都只說報告在「十一月」發布、年份無法確認，稿中兩者並陳。Gwen Minor 的做法與省時間的估計都是她本人自述，沒有第三方驗證。全美數字來自 Gallup 與 Walton Family Foundation 2026-10-14 一手頁面：1,952位教育人員，2026-07-28至08-14網路填答，59%在2025-26學年用過AI，使用者中13%多出很多時間、51%多出一些、29%沒影響、7%更花時間，皆為自評。加州教育廳2026-11-09新聞稿只用來確認峰會與工作小組存在，沒有提到報告內容與教師培訓。回覆率約22%與7%、年齡數字為製作人依來源數字自己換算或轉述；學校行政段落是製作人的推想；沒有查台灣個資法與學校資安規定；沒有台灣數字。 本集稿件經兩位獨立審查（內容、字音）與聽寫校對後修改；搭檔的換句話說已改成不超出主持人原話。",
+    "sources": [
+      {
+        "title": "客座投稿〈California wanted to get ahead of the curve on AI. For teachers, training is still a “lottery.”〉（2026-12-21，Palo Alto Online、Mountain View Voice、The Almanac 同文刊出）",
+        "url": "https://www.paloaltoonline.com/education/2026/12/21/california-wanted-to-get-ahead-of-the-curve-on-ai-for-teachers-training-is-still-a-lottery/"
+      },
+      {
+        "title": "About Chromebooks：California Report Finds AI Use In Schools Is Outpacing Rules And Teacher Training（2026-12-22）",
+        "url": "https://www.aboutchromebooks.com/california-report-finds-ai-use-in-schools-is-outpacing-rules-and-teacher-training/"
+      },
+      {
+        "title": "Gallup：Teachers Using AI Say It Frees Up Time for What Matters Most（2026-10-14，Walton Family Foundation 合作，1,952 位 K-12 教育人員，自評）",
+        "url": "https://news.gallup.com/poll/715364/teachers-using-say-frees-up-time-for-what-matters-most.aspx"
+      },
+      {
+        "title": "加州教育廳新聞稿 #26-46：SSPI Thurmond Convenes AI in Education Summit（2026-11-09）",
+        "url": "https://www.cde.ca.gov/nr/ne/yr26/yr26rel46.asp"
+      }
+    ],
+    "topic_type": "field_news",
+    "audio": "release",
+    "cover": "covers/20270101.jpg",
+    "file": "20270101.mp3",
+    "bytes": 8277725,
+    "duration_sec": 517
   }
 ]
